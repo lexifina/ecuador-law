@@ -1,0 +1,1 @@
+ARTICULO 2.- Si debido a las condiciones del mercado bursátil, no existen alternativas de inversión para cumplir con los límites establecidos en el artículo anter.;or, la Superintendencia de Bancos y Seguro~. previa solicitud por escrito, autorizará al Instituto Eéuaturiano de Seguridad Social que sobrepase los límites estableddos.
