@@ -1,0 +1,1 @@
+Art. 4.- Agréguese el Art. 29 que dirá: “Para efectos de la recaudación la Municipalidad Instalará los siguientes puestos de recaudación: a) El Puente Internacional para los vehículos que ingresen desde la República del Perú; b) El Control Integrado de la Policía para los que ingresen desde el Interior del País, se pagará una sola vez solo por el ingreso no por la salida”.
