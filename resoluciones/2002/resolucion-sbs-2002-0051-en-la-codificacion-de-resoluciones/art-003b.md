@@ -1,0 +1,1 @@
+ARTICULO 3.- No pueden ser miembros del Consejo Directivo del Instituto Ecuatoriano de Seguridad Social (IESS), los que se hallaren incursos en las prohibiciones señaladas en las letras a), b), c), d), e) y f) del inciso segundo, del artículo 29 de la Ley de Seguridad Social.
