@@ -1,0 +1,1 @@
+ARTICULO 5.- Las instituciones financieras, incluidas las off-shore, podrán negociar cartera de crédito con instituciones públicas o privadas, a las que en consecuencia corresponderán todos los derechos de cobro inherentes a dicha cartera, los que ejercerán en la vía de ejecución que a dichas instituciones correspondan, incluida la coactiva, si fuere del caso.

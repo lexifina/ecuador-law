@@ -1,0 +1,1 @@
+ARTICULO 3.- Al suscribir el convenio de reestructuración con el deudor, el comité de acreedores lo comunicará a la Unidad de Reestructuración de Créditos adjuntando una copia del acuerdo suscrito y el detalle de las operaciones reestructuradas, en los términos que constan en el anexo 2.

@@ -1,0 +1,1 @@
+ARTICULO 4.- Las operaciones que conforme el artículo anterior deban ser ejecutadas, se recalificarán en la categoría E. Las nuevas operaciones concedidas a tales deudores mantendrán la calificación de E, con el 100% de provisión.

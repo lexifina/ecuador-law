@@ -1,0 +1,3 @@
+ARTICULO 2.- El acuerdo de reestructuración será consecuencia del análisis caso por caso de la viabilidad de la actividad económica y de la capacidad de pago de cada deudor, en el cual el comité de acreedores y el deudor podrán estipular la constitución de nuevas garantías; modificaciones en los plazos y/o las tasas de interés; y, en general, la aplicación de mecanismos financieros de mercado y transaccionales que permitan optimizar la recuperación de los créditos en favor de las respectivas instituciones acreedoras.
+
+En la aplicación de las alternativas de reestructuración se observarán las limitaciones legales a las que se encuentren sujetas las instituciones integrantes del comité.
