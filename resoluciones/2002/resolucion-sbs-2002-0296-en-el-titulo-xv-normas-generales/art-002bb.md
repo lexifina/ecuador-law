@@ -1,0 +1,3 @@
+ARTICULO 2.- Los casos de duda en la aplicación del presente capítulo, serán resueltos por el Superintendente de Bancos y Seguros.
+
+SECCION III.- DISPOSICION TRANSITORIA Estas disposiciones estarán vigentes hasta cuando el Instituto Ecuatoriano de Seguridad Social presente a la Superintendencia de Bancos y Seguros la separación contable de sus activos y pasivos y el patrimonio de cada uno de los seguros que conforman el seguro general obligatorio, o hasta cuando las entidades depositarias del ahorro previsional hayan participado en la licitación convocada por el Comité Técnico de Inversiones del Instituto Ecuatoriano de Seguridad Social y hayan sido adjudicadas.”.
