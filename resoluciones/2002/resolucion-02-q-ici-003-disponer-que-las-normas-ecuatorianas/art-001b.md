@@ -1,0 +1,1 @@
+Art. 1.- Determinar que la solicitud que se tramita, cumple las normas jurídicas de la materia; y, en consecuencia, reservar provisionalmente el nombre y el símbolo propuestos por el Movimiento Político Independiente AMAUTA JATARI.
