@@ -1,0 +1,1 @@
+Art.6.- VALOR COMERCIAL.- Por valor comercial, para efectos económicos y tributarios, se entiende el que corresponda al valor real del predio, practicado por la Oficina Municipal de Avalúos y Catastros de conformidad con las normas de la ley y de esta ordenanza.
