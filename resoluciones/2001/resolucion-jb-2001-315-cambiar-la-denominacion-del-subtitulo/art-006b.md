@@ -1,0 +1,1 @@
+ARTICULO 6.- Los créditos reestructurados deberán ser reportados a la central de riesgos de la Superintendencia de Bancos y constarán en la calificación trimestral de activos de riesgo de cada una de las instituciones financieras acreedoras, como “créditos reestructurados”. De ser declarados de plazo vencido, deberán reportarse como “créditos reestructurados vencidos”.
