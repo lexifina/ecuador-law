@@ -1,0 +1,1 @@
+Artículo 1.- Calificar al arquitecto Juan Amable Cordovilla Gavilanes, portador de la cédula de ciudadanía N* 180134456-3, para que pueda desempeñarse como perito avaluador de bienes inmuebles en las instituciones del sistema financiero, que se encuentran bajo el contro! de la Superintendencia de Bancos y Seguros.
