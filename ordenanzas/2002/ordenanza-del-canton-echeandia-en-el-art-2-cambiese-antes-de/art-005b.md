@@ -1,0 +1,1 @@
+Art. 5.- Agréguese el Art. 30, que dirá: “Al Momento de pagar la tarifa establecida será entregada al conductor del vehículo un recibo, el mismo que lo exhibirá cuando ingrese a la ciudad a la autoridad Municipal que lo requiera, bajo prevenciones legales”.
