@@ -1,0 +1,1 @@
+Art. 4 de esta ordenanza, emitirá los correspondientes títulos de crédito, los mismos que refrendados por el señor Director Financiero, serán emitidos y remitidos a la Tesorería Municipal para que sean cobrados a partir del primero de enero de cada año.
