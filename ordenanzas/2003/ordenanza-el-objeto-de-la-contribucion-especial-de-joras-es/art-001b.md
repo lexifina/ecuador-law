@@ -1,0 +1,1 @@
+Art. 1 O.- Forma de pago.- Las contribuciones especiales por mejoras del alcantarillado pluvial se cobrará en un plazo de quince años mediante cuotas semestrales, de conformidad a lo que, establece la Ley de Régimen Municipal.
