@@ -1,0 +1,3 @@
+Artículo 1.- Fijar en los siguientes niveles los precios piso y techo de las franjas establecidas en la Decisión 371, para el periodo comprendido entre el primero de abril del 2001 y el 31 de marzo del 2002, obtenidos con base en las series de precios históricos y demás parámetros que se especifican en el Anexo I de la presente resolución:
+
+Producto Marcador Piso CIF (USD/t) Techo CIF (USD/t) Aceite crudo de palma Aceite crudo de soya Arroz blanco Azúcar blanco Azúcar crudo Carne de cerdo 1 434 1 839 Cebada Leche entera 2 160 2 480 Maíz amarillo Maíz blanco Soya en grano Trigo Trozos de pollo 1 371 1 522
