@@ -1,0 +1,1 @@
+ARTICULO 3.- En caso de que al invertir los recursos se comprobare que hubo conflicto de intereses, se impondrá una multa entre US$ 2.500 y US$ 5.000 a los funcionarios involucrados y comunicará al Consejo Directivo, sin perjuicio de las responsabilidades civiles y/o penales a que hubiere lugar.
