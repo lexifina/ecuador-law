@@ -1,0 +1,1 @@
+ARTICULO 2.- Las operaciones de derivados serán reportadas a la Superintendencia de Bancos y Seguros en el formulario “Descripción de operaciones realizadas con instrumentos derivados en moneda extranjera” que se hará conocer a través de circular.
