@@ -1,0 +1,1 @@
+ARTICULO 2.- Se autoriza a las demás entidades que conforman el sistema financiero nacional a colocar sus excedentes de liquidez mediante la compra de títulos valores con pacto de reventa, siempre que estas inversiones sean autorizadas por las normas que regulan su actividad y no afecten las disponibilidades para atender el pago de sus obligaciones.
