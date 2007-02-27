@@ -1,0 +1,1 @@
+Art. 2.- Este reglamento rige para todo el personal que labora en la Gobernación de Galápagos y sus dependencias sean estos con nombramientos provisional, regular y a contrato sujeto a la LOSCCA codificada, su reglamento y demás leyes conexas que rigen al sector público en general.
