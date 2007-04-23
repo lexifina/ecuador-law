@@ -1,0 +1,1 @@
+Art. 1.- AMBITO GEOGRAFICO.- Cuencas altas y medias de la Hoya de Quito, fuentes hídricas superficiales menores, áreas de recarga de acuíferos y microcuencas que abastecen de agua al Distrito Metropolitano de Quito.
