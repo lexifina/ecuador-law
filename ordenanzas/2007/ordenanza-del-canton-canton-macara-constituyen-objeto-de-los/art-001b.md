@@ -1,0 +1,1 @@
+Art. 1 de esta ordenanza, se aplicarán a los tributos siguientes: a) Impuesto a la propiedad urbana; b) Impuesto a la propiedad rural; c) Impuesto a las patentes municipales; y, d) Contribuciones especiales de mejoras.
