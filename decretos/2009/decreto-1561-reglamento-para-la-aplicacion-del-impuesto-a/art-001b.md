@@ -1,0 +1,1 @@
+Art. 1.- Activos gravados con el impuesto.- Se considerarán activos gravados con el impuesto a los fondos disponibles e inversiones que mantengan en el exterior las entidades privadas reguladas por la Superintendencia de Bancos y Seguros y las reguladas por las Intendencias del Mercado de Valores de la Superintendencia de Compañías.
