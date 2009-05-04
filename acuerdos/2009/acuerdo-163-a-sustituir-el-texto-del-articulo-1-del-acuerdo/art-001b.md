@@ -1,0 +1,3 @@
+Art. 1.- Autorizar la emisión e impresión de veinte mil (20.000) certificados de remarcación de vehículos, a un valor de comercialización de US $ 20,00 cada uno, para la Dirección Nacional de la Policía Judicial e Investigaciones, de acuerdo a las especificaciones y características establecidas por la Subsecretaría de Tesorería de la Nación constantes en el anexo Nº 1 del oficio Nº MF-S1N-2009- 1495 de 19 de marzo del 2009; y, en el oficio Nº MF-STN- 2043 de 13 de abril del 2009, de acuerdo al siguiente detalle:
+
+Denominación Valor de Comercialización Desde Hasta Cantidad Certificados de Remarcación de Vehículos $ 20,00 USD 6.001 26.000 20.000
