@@ -1,0 +1,23 @@
+LA JUNTA BANCARIA
+
+Considerando:
+
+Que el primer artículo innumerado del Título XV “De la Corporación de Seguro de Depósitos” de la Ley General de Instituciones del Sistema Financiero, incorporado en dicha ley, por el artículo 13 de la “Ley de Creación de la Red de Seguridad Financiera”, publicada en el tercer suplemento dispone que se crea la Corporación del Seguro de Depósitos - COSEDE, como una entidad de derecho público, con autonomía administrativa y operativa, cuyo domicilio principal será la ciudad de Quito con el objeto de administrar el sistema de seguro de depósitos de las instituciones del sistema financiero privado establecidas en el país, que se rigen por la Ley General de Instituciones del Sistema Financiero y que se hallan sujetas al control de la Superintendencia de Bancos y Seguros;
+
+Que el séptimo artículo innumerado del citado Título XV, establece que estarán protegidos por la cobertura de depósitos, los depósitos a la vista o a plazo fijo efectuados por personas naturales o jurídicas en las instituciones financieras privadas, bajo la forma de cuentas corrientes, de ahorros, depósitos a plazo fijo u otras modalidades legalmente aceptadas, de acuerdo con dicha ley y con las normas de carácter general que serán expedidas por la Junta Bancaria;
+
+Que el octavo artículo innumerado del referido Título XV, prescribe que no estarán protegidos por la cobertura del seguro de depósitos: los depósitos efectuados por personas vinculadas directa o indirectamente a la institución financiera, según lo establecido en el articulo 74 de la Ley General de Instituciones del Sistema Financiero y en las normas de carácter general que establezca la Junta Bancaria; los depósitos en oficinas off-shore; y, el papel comercial y las obligaciones emitidas por las instituciones financieras;
+
+Que el noveno artículo innumerado del citado Título XV, dispone que para determinar el monto protegido por la cobertura y su devolución al depositante, se computará la totalidad de los depósitos que registre cada persona natural o jurídica en la institución financiera, a la fecha del inicio de la liquidación forzosa dispuesta por la Junta Bancaria; que el valor de cobertura del seguro será revisado anualmente por el Directorio y deberá ser determinado a partir de un valor equivalente a tres veces la fracción básica vigente del impuesto a la renta; que los depósitos por cantidades superiores al monto de la cobertura, estarán protegidos únicamente hasta el límite máximo; y, que las instituciones financieras deberán informar a los depositantes el monto y condiciones del seguro de depósitos, de acuerdo a las normas de carácter general que expida la Junta Bancaria y de conformidad con las instrucciones que imparta la Superintendencia de Bancos y Seguros;
+
+Que el décimo artículo innumerado del referido Título XV, establece que la Junta Bancaria expedirá las normas de carácter general para el pago de la cobertura, a cargo de la Corporación de Seguro de Depósitos;
+
+Que el décimo primer artículo innumerado del mencionado Título XV, determina que para la instrumentación del seguro de depósitos la corporación constituirá un fondo a través de un fideicomiso mercantil que será controlado exclusivamente por la Superintendencia de Bancos y Seguros, con el único propósito de cumplir los fines previstos en la ley; que el patrimonio del fondo será inembargable y no podrá ser afectado por las obligaciones de los aportantes; y, que la constitución y operación del fondo estará exenta de toda clase de impuestos;
+
+Que la sexta disposición transitoria de la Ley de Creación de la Red de Seguridad Financiera dispone que a partir de la vigencia de la señalada ley, el monto de la cobertura del seguro de depósitos será de veinte mil (US $ 20.000,00) dólares de los Estados Unidos de América, la misma que se mantendrá hasta que sea revisada por la Corporación del Seguro de Depósitos luego del 31 de diciembre del 2009;
+
+Que la séptima disposición transitoria de la Ley de Creación de la Red de Seguridad Financiera establece que dentro de los tres meses posteriores a la vigencia de dicha ley, la Superintendencia de Bancos y Seguros someterá a la aprobación de la Junta Bancaria las normas de carácter general, así como los manuales de procedimientos y demás instrumentos necesarios para la aplicación de esa ley; y, En ejercicio de la atribución legal que le otorga la letra b) del artículo 175 de la Ley General de Instituciones del Sistema Financiero,
+
+Resuelve:
+
+En el Libro I “Normas generales para la aplicación de la Ley General de Instituciones del Sistema Financiero” de la Codificación de Resoluciones de la Superintendencia de Bancos y de la Junta Bancaria, efectuar el siguiente cambio.
