@@ -1,0 +1,15 @@
+Art. 10 y en el Art. 13 de este reglamento, la Dirección Nacional de los Espacios Acuáticos podrá reducir dichas exigencias de acuerdo al tráfico de los puertos.
+
+Segunda.- Todo Práctico que desee renovar su matrícula deberá cumplir lo estipulado en este reglamento.
+
+DISPOSICION TRANSITORIA Primera.- Con relación a la calificación y autorización para prestar los servicios de practicaje en la jurisdicción de la Autoridad Portuaria de Guayaquil en donde existen dos canales diferentes (río Guayas - Estero), los prácticos si desean desempeñarse como tales en ambos canales, deberán cumplir lo señalado en el literal e) del Art. 10 de este reglamento.
+
+DISPOSICIONES FINALES Primera.- Deróganse los artículos del Reglamento del Servicio de Practicaje Marítimo y Fluvial contenidos en la Resolución DIGMER No. 056/07, publicado en el Registro Oficial No. 148 del 15 de agosto del 2007, que a continuación se detallan: La primera parte del inciso segundo del Art. 2, el inciso segundo del Art. 3, Arts. 4, 5, 6, 7, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 41, 42 y la disposición general segunda; y, la Resolución DIGMER No. 013/08, publicada en el Registro Oficial 326 del 29 de abril del 2008.
+
+Segunda.- El presente reglamento entrará en vigencia a partir de su publicación en el Registro Oficial.
+
+Dada en la Dirección Nacional de los Espacios Acuáticos, a los doce días del mes de mayo del año dos mil nueve. f.) Jaime Ayala Salcedo, Capitán de Navío-EMC, Director Nacional de los Espacios Acuáticos.
+
+No. 364 CORTE SUPREMA DE JUSTICIA SALA DE LO CONTENCIOSO ADMINISTRATIVO Quito, a 4 de septiembre del 2007; las 08h30.
+
+VISTOS (146/2005): El recurso de casación que consta a fojas 34 a 35 del proceso, interpuesto por el ingeniero César Díaz Alvarez, en su calidad de Director General y representante legal del Instituto Ecuatoriano de Seguridad Social, respecto de la sentencia expedida por la Segunda Sala del Tribunal de lo Contencioso Administrativo de Quito, el 11 de mayo del 2005, dentro del juicio propuesto por el doctor Virgilio Páez Navarrete; sentencia en la que se “declara ilegal el acto administrativo materia de la impugnación y se dispone que en el término de ocho días la demandada, reintegre al cargo del que fue separado el actor.- No ha lugar al pago de las remuneraciones reclamadas, por cuanto el recurrente no ha justificado tener la calidad de servidor público de carrera”.- La entidad recurrente fundamenta su recurso en la causal primera del artículo 3 de la Ley de Casación, por errónea interpretación del artículo 126 de la Ley de Servicio Civil y Carrera Administrativa.- Al haberse concedido el recurso y sometido el caso a resolución de la Sala, para resolver se considera: PRIMERO: La Sala de lo Contencioso Administrativo de la Corte Suprema de Justicia es competente para conocer y resolver los recursos de casación que se interponen contra las sentencias o autos de los tribunales distritales de lo contencioso administrativo, de acuerdo con el artículo 200 de la Constitución Política de la República y la Ley de Casación en vigencia.-
