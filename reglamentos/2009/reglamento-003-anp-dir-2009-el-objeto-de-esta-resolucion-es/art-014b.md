@@ -1,0 +1,1 @@
+Artículo 14.- Los inspectores que incurran en una o más de las prohibiciones contenidas en el presente instrumento, serán susceptibles de las acciones administrativas, civiles y/o penales correspondientes, conforme con la normativa vigente.
