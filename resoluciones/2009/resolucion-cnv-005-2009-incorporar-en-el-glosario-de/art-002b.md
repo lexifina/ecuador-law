@@ -1,0 +1,1 @@
+Art. 2.- Custodia y Desmaterialización de los Valores.- Los valores y demás activos en los que invierta el Banco del Instituto Ecuatoriano de Seguridad Social, deberán ser entregados y desmaterializados con uno o varios de los depósitos centralizados de compensación y liquidación de valores autorizados.
