@@ -1,0 +1,27 @@
+EL DIRECTOR GENERAL DEL SERVICIO DE RENTAS INTERNAS
+
+Considerando:
+
+Que la Ley Orgánica del Sistema Nacional de Contratación Pública, Ley s/n, fue publicada en el Suplemento del Reglamento General, en el Suplemento del Registro Oficial No. 399 de 8 de los mismos mes y año; de mayo del 2009, se publicó el Decreto Ejecutivo No. 1700 que contiene el nuevo Reglamento General de la Ley Orgánica del Sistema Nacional de Contratación Pública; el que en su artículo 60 regula las «Contrataciones de ínfima cuantía», disponiendo que las mismas “serán autorizadas por el responsable del área encargada de los asuntos administrativos de la entidad contratante, quien bajo su responsabilidad verificará que el proveedor no se encuentre incurso en ninguna inhabilidad o prohibición para celebrar contratos con el Estado”;
+
+Que el Servicio de Rentas Internas tiene varios responsables del área encargada de los asuntos administrativos, definidos por su Reglamento Orgánico Funcional, expedido mediante Resolución No. DSRI-012- julio del 2008, el que en sus artículos 2 y 4, incluye en la Estructura de la Administración Nacional a la Dirección Nacional Administrativa, a la que pertenece el Departamento de Adquisiciones y Servicios Generales; y en la de las direcciones regionales y provinciales a los departamentos administrativos financieros y a los jefes zonales; órganos cuyas funciones se encuentran detalladas en los artículos 50, 51, 105, 114 y 115 numeral 3 de esa misma norma reglamentaria, respectivamente;
+
+Que la Resolución No. NAC-DGER2008-1106 de 12 de de 25 de agosto del 2008, reformada por la Resolución No. NAC-DGERCGC09-00050 de 14 de enero del 2009, de 20 de esos mismos mes y año, complementa la definición de los responsables del área encargada de los asuntos administrativos a través de la delegación de las facultades establecidas en la Ley Orgánica del Sistema Nacional de Contratación Pública;
+
+Que esta Resolución No. NAC-DGER2008-1106 de 12 de agosto del 2008, no está de acuerdo con lo dispuesto por el artículo 60 del nuevo Reglamento General de la Ley Orgánica del Sistema Nacional de Contratación Pública; porque contiene la delegación de atribuciones en los procedimientos de contratación pública para contratos por un monto superior al establecido para las «Contrataciones de ínfima cuantía», incluyendo por tanto este tipo de contrataciones; y otorga estas competencias en el ámbito de la Administración Nacional a la Dirección Nacional Administrativa, Jefatura Nacional de Adquisiciones y Servicios Generales, y Director Nacional de Recursos Humanos; y en el ámbito Regional y Provincial, al Director Regional, Jefe Regional Administrativo Financiero, Director Provincial y Jefe Zonal;
+
+Que, por otra parte, la aplicación del artículo 60 del Reglamento General de la Ley Orgánica del Sistema Nacional de Contratación Pública, generaría en las direcciones regionales y provinciales incompatibilidad de funciones por concurrir las calidades de ordenador de gasto y ordenador de pago en el Jefe del Departamento Administrativo Financiero, que sería el responsable del área encargada de los asuntos administrativos;
+
+Que por lo expuesto en las consideraciones precedentes, es necesario reformar la Resolución No. NAC-DGER2008- 1106 de 12 de agosto del 2008, publicada en el Registro Oficial 410 de 25 de agosto del 2008, incorporando disposiciones que permitan la aplicación del artículo 60 del Reglamento General de la Ley Orgánica del Sistema Nacional de Contratación Pública; así como solucione la incompatibilidad de funciones al concurrir las calidades de ordenador de gasto y ordenador de pago en los funcionarios encargados de cumplir dicho precepto;
+
+Que el Estatuto del Régimen Jurídico y Administrativo de la Función Ejecutiva, en su artículo 55 permite la delegación de las atribuciones propias de los órganos de la Administración Pública Central e institucional a funcionarios de menor jerarquía; el que concuerda con el artículo 4 del Reglamento General de la Ley Orgánica del Sistema Nacional de Contratación Pública, que hace extensiva esta posibilidad de delegación a todas las facultades previstas para la máxima autoridad tanto en la Ley Orgánica del Sistema Nacional de Contratación Pública como en su reglamento general; debiendo la máxima autoridad, en la resolución que emita para el efecto, determinar el contenido y alcance de la delegación;
+
+Que el artículo 56 del Estatuto del Régimen Jurídico y Administrativo de la Función Ejecutiva, señala que se requiere autorización expresa para poder delegar las competencias que a su vez se ejerzan por delegación;
+
+Que el inciso 1º del artículo 119 del Reglamento Orgánico Funcional del Servicio de Rentas Internas, dispone que los departamentos y áreas administrativas del Servicio de Rentas Internas, a más de las funciones establecidas en el presente reglamento orgánico funcional, cumplirán las demás funciones que les asignen la ley y los reglamentos, así como aquellas que legalmente les señalen el Directorio o el Director General del Servicio de Rentas Internas;
+
+Que el Servicio de Rentas Internas es una entidad que tiene autonomía administrativa, financiera y operativa, de conformidad con su ley de creación, Ley No. 41, 1997; y, En uso de sus atribuciones legales,
+
+Resuelve:
+
+Reformar la Resolución No. NAC-DGER2008-1106 de 12 de agosto del 2008, publicada en el Registro Oficial 410 de 25 de agosto del 2008, en los siguientes términos:
