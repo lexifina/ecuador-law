@@ -1,0 +1,1 @@
+Art. 34 del presente reglamento, el Presidente de la Comisión Ciudadana de Selección, mediante comunicación por escrito dirigida a la Presidencia del Consejo, informará sobre la falta incurrida por el miembro de la Comisión y el Pleno del Consejo, resolverá con base en el informe presentado.
