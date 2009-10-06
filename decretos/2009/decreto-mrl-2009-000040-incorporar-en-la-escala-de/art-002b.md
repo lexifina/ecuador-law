@@ -1,0 +1,1 @@
+Art. 2.- Se delega a los jefes provinciales, asesores de ventas, coordinador del proyecto o su delegado y el director de filiales o su delegado, para que de manera individual suscriban los contratos a nombre de Correos del Ecuador.
