@@ -1,0 +1,1 @@
+Artículo 3.- De la implementación del presente acuerdo ministerial encárguese a las subsecretarías de Planificación y de Desarrollo Organizacional, así como a las direcciones de Recursos Humanos y Gestión Financiera del Ministerio de Gobierno, Policía y Cultos.
