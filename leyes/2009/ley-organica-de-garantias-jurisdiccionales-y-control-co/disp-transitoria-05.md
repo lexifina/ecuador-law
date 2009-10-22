@@ -1,0 +1,1 @@
+Quinta.- Podrán presentarse las acciones extraordinarias de protección contra sentencias, autos definitivos y resoluciones con fuerza de sentencia dictadas con posterioridad a la entrada en vigor de la Constitución de la República.

@@ -1,0 +1,1 @@
+Tercera.- Las actuales juezas y jueces de la Corte Constitucional para el Período de Transición y sus suplentes, continuarán en sus funciones hasta ser reemplazados de conformidad con la Constitución y esta ley.

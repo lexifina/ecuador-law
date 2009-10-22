@@ -1,0 +1,1 @@
+Novena.- Al tercer año de funciones de la Corte Constitucional, el Pleno realizará un sorteo entre sus miembros para determinar cuáles deberán ser reemplazados conforme a las reglas de renovación parcial establecidas en la Ley; al sexto año, el sorteo se realizará entre aquellos miembros de la Corte que continuaron en funciones tras el primer sorteo.

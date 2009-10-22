@@ -1,0 +1,1 @@
+Cuarta.- Las decisiones judiciales, dictámenes, sentencias ejecutoriadas y demás resoluciones expedidas o que se expidan por la Corte Constitucional para el período de transición, así como los efectos generados por aquellas, tendrán validez y carácter de definitivos.
