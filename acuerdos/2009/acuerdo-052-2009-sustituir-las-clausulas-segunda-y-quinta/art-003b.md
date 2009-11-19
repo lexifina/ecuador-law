@@ -1,0 +1,1 @@
+Artículo 3.- “La aerolínea” tiene la obligación de implementar los sistemas más apropiados para difundir entre sus pasajeros la Cartilla del Usuario, de conformidad con lo previsto en las resoluciones Nos. 188/2008 de 17 de diciembre del 2008 y 024/2009 de 2 de abril del 2009”.
