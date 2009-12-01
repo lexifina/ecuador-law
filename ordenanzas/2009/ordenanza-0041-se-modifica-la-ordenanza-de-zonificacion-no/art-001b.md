@@ -1,0 +1,1 @@
+Art. 1.- Finalidad.- Las disposiciones de esta ordenanza tienen como finalidad el mejoramiento urbanístico y ambiental del barrio Quito Tenis, así como la definición de regulaciones específicas que posibiliten su concreción.
