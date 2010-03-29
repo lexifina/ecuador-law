@@ -1,0 +1,5 @@
+PRIMERA.- Los procesos, actuaciones y procedimientos de investigación que actualmente se encuentren en trámite, continuarán sustanciándose conforme a las reglas de procedimiento vigentes al tiempo de su inicio y hasta su conclusión. Los procesos, actuaciones y procedimientos de investigación en los delitos de estafa y otras defraudaciones, violación de domicilio, revelación de secretos de fábrica, hurto y lesiones que no superen los treinta días de enfermedad o discapacidad para el trabajo, que fueron desestimados o archivados de conformidad con la interpretación del artículo 10 de las reformas al Código de Procedimiento Penal, publicadas en el Registro Oficial Suplemento 555 del 24 de marzo de 2009, podrán
+
+4 -- Suplemento -- Registro Oficial No 160 -- Lunes 29 de Marzo del 2010
+
+sustanciarse como delitos de acción pública. Las acciones en estos casos prescribirán de conformidad con las reglas establecidas en el Código Penal para los delitos de acción pública, y no se contará el tiempo transcurrido desde el 24 de marzo del 2009 hasta antes de la entrada en vigencia de la presente reforma.
