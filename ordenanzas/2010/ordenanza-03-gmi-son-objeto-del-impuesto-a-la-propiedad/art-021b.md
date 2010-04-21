@@ -1,0 +1,1 @@
+Art. 21.- CERTIFICACION DE AVALUOS.- La Oficina de Avalúos y Catastros conferirá la certificación sobre el valor de la propiedad rural, que le fueren solicitados por los contribuyentes o responsables del impuesto a los predios rurales, previa solicitud escrita y, la presentación del certificado de no adeudar a la Municipalidad por concepto alguno.
