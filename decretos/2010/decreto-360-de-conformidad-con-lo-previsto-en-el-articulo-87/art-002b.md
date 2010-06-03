@@ -1,0 +1,1 @@
+Art. 2°.- El mencionado señor Oficial percibirá la asignación económica determinada en el Reglamento pertinente, con cargo al Presupuesto del Ministerio de Defensa Nacional, Sección Ejército Ecuatoriano.
