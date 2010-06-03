@@ -1,0 +1,1 @@
+Art. 1°.- Nombrar al señor 170445083-0 CRNL. Toapanta Defaz Luis Rodolfo, para que desempeñe la función de “AGREGADO DE DEFENSA DE LA REPUBLICA DEL ECUADOR EN IRAN" con sede en Teherán; a partir del 1 de junio del 2010 hasta el 30 de noviembre del 2011.
