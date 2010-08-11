@@ -1,0 +1,1 @@
+OCTAVA.- Todos los deportistas que actualmente reciben pensiones del Estado por su destacada participación deportiva en representación del país continuarán recibiendo este beneficio, el mismo que será homologado de acuerdo a la clasificación de las pensiones que constan en esta Ley.

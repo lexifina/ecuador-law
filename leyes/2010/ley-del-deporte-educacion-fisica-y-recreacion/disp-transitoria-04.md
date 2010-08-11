@@ -1,0 +1,3 @@
+CUARTA.- Una vez publicado el Reglamento a esta Ley en el Registro Oficial, los directorios de todas las organizaciones deportivas que reciban fondos públicos y cuya estructura haya sido modificada por esta Ley deberán adecuarse a la nueva estructura y convocar a elecciones dentro de 90 días para elegir a sus nuevas dignidades. Quedan exentas a esta disposición las organizaciones que cuenten con reconocimiento internacional.
+
+En las provincias donde no existan el número mínimo de ligas cantonales o asociaciones provinciales, las federaciones provinciales afiliarán directamente a los clubes y otras organizaciones existentes, previo informe favorable del Ministerio Sectorial. DEROGATORIA

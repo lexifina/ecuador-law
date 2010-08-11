@@ -1,0 +1,1 @@
+NOVENA.- En las provincias donde no existen Federaciones Cantonales de Ligas Barriales y Parroquiales, las Ligas Barriales se afiliarán directamente a las Federaciones Provinciales de Ligas Deportivas Barriales y Parroquiales.
