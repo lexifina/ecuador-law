@@ -1,0 +1,5 @@
+Art. 29.- Del Secreto y Reserva.- Los servidores públicos, ciudadanos civiles y miembros activos de las Fuerzas Armadas y de la Policía Nacional que, por el ejercicio de su cargo o profesión, vinculación o cumplimiento de sus funciones, tengan conocimiento de la información, documentación, expedientes y asuntos secretísimos, secretos y reservados que estén a cargo de la Secretaría Nacional de Inteligencia y de los organismos de seguridad; están prohibidos de divulgarlos; aún después de cesar en sus funciones.
+
+La transmisión, divulgación o reproducción de la información señalada en el inciso anterior por cualquier medio, será sancionada de conformidad con disposiciones legales pertinentes.
+
+Las infracciones a las obligaciones de la “reserva” por parte del personal, previo el debido proceso, darán lugar al inicio de los procedimientos para imponer las sanciones administrativas que correspondan, según el régimen al que se encuentre sometido el servidor público, esto es, civil, militar o policía.
