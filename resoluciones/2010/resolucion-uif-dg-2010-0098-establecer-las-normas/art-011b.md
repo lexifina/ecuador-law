@@ -1,0 +1,1 @@
+Art. 11 DEL CONTROL DE PERMANENCIA.- El control de la permanencia de las servidoras y servidores es de responsabilidad de cada uno de los superiores jerárquicos: Director General, Subdirector, asesores y directores de área, los que informarán a la UARH, las novedades y justificaciones por permisos, faltas o ausencias de las servidoras y servidores.
