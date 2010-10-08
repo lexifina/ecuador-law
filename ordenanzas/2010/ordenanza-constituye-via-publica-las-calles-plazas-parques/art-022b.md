@@ -1,0 +1,1 @@
+Art. 22.- Para los casos de ocupación de la vía pública que no estuvieren especificados en esta ordenanza, o los valores a pagarse, se acudirá a la que mayor similitud registre con la necesidad que se pretende llenar, de acuerdo con lo que determine el Concejo o el Alcalde.
