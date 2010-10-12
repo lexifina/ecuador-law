@@ -1,0 +1,1 @@
+Tercera.- Se derogan las normas contenidas en el Decreto Ejecutivo No. 1011, publicado en el Registro Oficial No. 320 del 21 de abril del 2008 y el Decreto Ejecutivo 1369, publicado en el Registro oficial No. 450 del 21 de octubre del 2008.
