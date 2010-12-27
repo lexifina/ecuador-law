@@ -1,0 +1,1 @@
+TERCERA: Los miembros de la actual Conferencia Nacional de Soberanía Alimentaria que fueron seleccionados y designados mediante concurso público de merecimientos y oposición, y posesionados legalmente por el Consejo de Participación Ciudadana y Control Social, en agosto de 2009, continuarán en sus funciones hasta transcurridos dos años desde la entrada en vigencia de esta Ley.

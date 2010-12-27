@@ -1,0 +1,1 @@
+QUINTA: Una vez concluido el período de funciones de los actuales miembros, la Conferencia Plurinacional e Intercultural de Soberanía Alimentaria se integrará con el número de miembros que representen a los sectores conforme lo dispuesto en el Artículo 33 de esta Ley.
