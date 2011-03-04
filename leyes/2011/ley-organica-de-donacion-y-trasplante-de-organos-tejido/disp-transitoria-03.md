@@ -1,0 +1,1 @@
+TERCERA.- Una vez promulgada la presente Ley, la Dirección General de Registro Civil, Identificación y Cedulación en coordinación con la Autoridad Sanitaria Nacional, implementarán en un plazo no mayor a 360 días, los mecanismos necesarios para la aplicación de lo dispuesto en el artículo 30 de la presente Ley.
