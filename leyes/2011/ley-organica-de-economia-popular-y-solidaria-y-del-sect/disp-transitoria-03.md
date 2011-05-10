@@ -1,0 +1,1 @@
+TERCERA.- En Ley General de Instituciones del Sistema Financiero en los artículos 1, 2, 3, 73 y 214 de la Ley General de Instituciones del Sistema Financiero, suprímase, la frase “y las cooperativas de ahorro y crédito que realizan intermediación financiera con el público”.

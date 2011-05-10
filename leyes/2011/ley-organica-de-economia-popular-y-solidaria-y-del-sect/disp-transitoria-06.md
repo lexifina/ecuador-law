@@ -1,0 +1,3 @@
+SEXTA.- Las instituciones del Estado que de cualquier forma mantuvieren bases de datos referentes a las organizaciones de la Economía Popular y Solidaria y del Sector Financiero Popular y Solidario, dentro del plazo de noventa días de expedido el Reglamento de la presente Ley, trasladarán dichas bases de datos al ministerio de Estado a cuyo cargo se encuentra el Registro Público de personas y organizaciones. El ministerio de Estado responsable de dicho Registro Público deberá ponerlo en funcionamiento y habilitarlo para uso, por parte de las personas y organizaciones, dentro del plazo de ciento ochenta días contado a partir de la expedición del Reglamento de la presente Ley.
+
+24 -- Registro Oficial No 444 -- Martes 10 de Mayo del 2011
