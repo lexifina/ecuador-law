@@ -1,0 +1,43 @@
+Considerando:
+
+Que está en vigencia la Ley 2007-76 del Sistema Ecuatoriano de la Calidad del 2007-02-08,
+
+promulgada en el Suplemento del Registro Oficial Nº 26 del jueves 22 de febrero del 2007;
+
+Que de conformidad con la ley mencionada en el considerando anterior, el Ministerio de Industrias y
+
+Productividad es la institución rectora del Sistema Ecuatoriano de la Calidad;
+
+Que con Acuerdo Ministerial No. 10 551 de 29 de diciembre del 2010, se delega a la Subsecretaría de
+
+Industrias, Productividad e Innovación Tecnología del MIPRO todas las atribuciones, deberes y
+
+obligaciones asignadas al Ministerio de Industrias y Productividad mediante Ley del Sistema
+
+Ecuatoriano de la Calidad modificada por el Código Orgánico de la Producción, Comercio e
+
+Inversiones;
+
+Que mediante Resolución Nº 429 de 1983-08-26, publicada en el Registro Oficial No. 572 de 1983-
+
+09-06, se oficializó con carácter de obligatoria la Norma Técnica Ecuatoriana NTE INEN 712
+
+CREMA DE LECHE. REQUISITOS;
+
+Que la Primera Revisión de la indicada norma ha seguido el trámite reglamentario;
+
+Que la Subsecretaría de Industrias, Productividad e Innovación Tecnológica del Ministerio de
+
+Industrias y Productividad, conoció y aprobó la Primera Revisión de la indicada norma;
+
+Que por disposición del Ministerio de Industrias y Productividad, el Subsecretario de Industrias,
+
+Productividad e Innovación Tecnológica, debe proceder a la oficialización con el carácter de
+
+OBLIGATORIA que tenía anteriormente, mediante su promulgación en el Registro Oficial, a fin de
+
+que exista un justo equilibrio de intereses entre proveedores y consumidores; y,
+
+En ejercicio de las facultades que le concede la ley,
+
+Resuelve:
