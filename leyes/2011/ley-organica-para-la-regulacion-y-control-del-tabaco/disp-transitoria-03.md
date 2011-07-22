@@ -1,0 +1,1 @@
+TERCERA.- Los gobiernos seccionales autónomos descentralizados cantonales, expedirán, dentro de los trescientos días (360) subsiguientes a la promulgación de la presente Ley, las ordenanzas correspondientes para la adecuación de la presente Ley.

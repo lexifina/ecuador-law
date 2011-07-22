@@ -1,0 +1,1 @@
+SEXTA.- La Autoridad Sanitaria Nacional, una vez promulgada la presente Ley y en coordinación con las entidades relacionadas, en el transcurso del año subsiguiente a la promulgación de esta Ley, llevará a cabo actividades informativas y educativas respecto del contenido de la misma.

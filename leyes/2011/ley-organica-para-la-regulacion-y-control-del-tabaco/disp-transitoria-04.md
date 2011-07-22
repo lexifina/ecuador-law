@@ -1,0 +1,1 @@
+CUARTA.- Para la implementación de las normas relativas al empaquetado de cigarrillos u otros productos de tabaco, fabricados o importados se concede un plazo improrrogable de trescientos sesenta (360) días, contado a partir de la vigencia de esta Ley.

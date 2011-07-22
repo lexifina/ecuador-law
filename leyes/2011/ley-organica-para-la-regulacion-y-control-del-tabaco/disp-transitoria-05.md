@@ -1,0 +1,1 @@
+QUINTA.- La autoridad competente en materia de importaciones, en coordinación con la Autoridad Sanitaria Nacional, vigilará que los productos de tabaco y sus accesorios cumplan con la presente Ley y su reglamento.
