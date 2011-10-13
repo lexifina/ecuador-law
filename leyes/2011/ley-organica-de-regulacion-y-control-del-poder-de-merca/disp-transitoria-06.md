@@ -1,0 +1,1 @@
+SEXTA.- El Presidente de la República reformará el Reglamento para la fijación y revisión de precios de medicamentos de uso humano en el término máximo de 60 días, contados a partir de la vigencia de la presente Ley, término dentro del cual el Consejo Nacional de Fijación y Revisión de Precios, mediante resolución, deberá definir los mecanismos para la fijación de precios.

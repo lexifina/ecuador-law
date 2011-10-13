@@ -1,0 +1,5 @@
+SEGUNDA.- Las personas naturales o jurídicas que a la fecha de entrada en vigencia de la prohibición establecida en la Disposición Reformatoria y Derogatoria Vigésimo Tercera de esta Ley, posean directa o indirectamente acciones o participaciones del capital suscrito de empresas, compañías o sociedades mercantiles ajenas a la actividad comunicacional, deberán enajenarlas hasta el 13 de julio del 2012. Las instituciones del sector de comunicaciones tendrán el mismo plazo para enajenar sus acciones o participaciones en empresas ajenas a la actividad comunicacional. La enajenación obligatoria prevista en esta disposición no podrá realizarse a favor de personas jurídicas vinculadas ni a favor de parientes hasta dentro del cuarto grado de consanguinidad y segundo de afinidad.
+
+30 -- Suplemento -- Registro Oficial No 555 -- Jueves 13 de Octubre del 2011
+
+El incumplimiento por parte de los directivos y administradores de una empresa privada de comunicación de carácter nacional, a esta disposición será sancionado por parte de la Superintendencia de Telecomunicaciones, de conformidad con la ley.
