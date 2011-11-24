@@ -1,0 +1,1 @@
+Sexta: Sustitúyase el artículo 971 del Código de Procedimiento Civil, por el siguiente texto: “Si el deudor no acompaña a su escrito de excepciones la prueba de consignación, no se suspenderá el procedimiento coactivo y el juicio de excepciones seguirá de esa forma.”

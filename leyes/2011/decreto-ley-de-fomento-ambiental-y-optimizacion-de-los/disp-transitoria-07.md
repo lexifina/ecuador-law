@@ -1,0 +1,1 @@
+Séptima: Agréguese al final del artículo 976 del Código de Procedimiento Civil, el siguiente texto: “De no haberse suspendido la ejecución coactiva, la sentencia ordenará la cancelación del procedimiento coactivo, o la reparación integral al actor, de haber concluido aquel.”

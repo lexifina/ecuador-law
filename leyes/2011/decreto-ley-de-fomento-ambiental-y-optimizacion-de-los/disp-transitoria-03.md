@@ -1,0 +1,1 @@
+Tercera: Agréguese al final del artículo 942 del Código de Procedimiento Civil, el siguiente texto: “Los servidores o servidoras recaudadores mencionados en este artículo tendrán la calidad de Jueces Especiales, denominándoselos Jueces de Coactiva.”
