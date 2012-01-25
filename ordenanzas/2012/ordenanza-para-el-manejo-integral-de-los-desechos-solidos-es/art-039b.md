@@ -1,0 +1,1 @@
+Art. 39 de esta ordenanza, las que serán impuestas por el Comisario Municipal, siempre y cuando haya realizado una notificación previa y aquella no ha sido cumplida por el sujeto pasivo. Excepto las infracciones consideradas flagrantes, serán de sanción inmediata conforme la presente ordenanza y de acuerdo a la normativa ambiental vigente.
