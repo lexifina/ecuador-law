@@ -1,0 +1,1 @@
+Art. 4.- Los programas de vivienda de interés social que se ejecuten por instituciones públicas, ONG's u otras personas jurídicas de derecho privado, serán aprobados por el Concejo Municipal, previo los informes correspondientes.
