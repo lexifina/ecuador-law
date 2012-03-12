@@ -1,0 +1,1 @@
+SEXTA.- El Consejo de Participación Ciudadana y Control Social en el plazo máximo de 180 días de entrada en vigencia la presente Ley, culminará el proceso de elección de la defensora o defensor del cliente perteneciente a cada una de las Instituciones del Sistema Financiero Público y Privado.

@@ -1,0 +1,1 @@
+QUINTA.- El Consejo de Participación Ciudadana y Control Social en el plazo de 90 días de entrada en vigencia la presente Ley, normará el procedimiento para la elección de los defensores del cliente de las Instituciones del Sistema Financiero Público y Privado.

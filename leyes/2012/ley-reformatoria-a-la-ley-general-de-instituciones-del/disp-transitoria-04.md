@@ -1,0 +1,1 @@
+CUARTA.- La Junta Bancaria expedirá las normas de carácter general que se requieran, para la aplicación de estas reformas, en un plazo de ciento veinte (120) días a partir de la fecha de publicación en el Registro Oficial del Decreto Ejecutivo que rige la organización y funcionamiento de las asociaciones mutualistas de ahorro y crédito para la vivienda.
