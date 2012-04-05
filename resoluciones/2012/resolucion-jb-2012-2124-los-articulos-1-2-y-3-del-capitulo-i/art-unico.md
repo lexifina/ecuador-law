@@ -1,0 +1,5 @@
+ARTÍCULO ÚNICO.- Los artículos 1, 2 y 3 del Capítulo I “Requisitos para la constitución de una institución financiera, del patrimonio técnico constituido mínimo y del patrimonio mínimo para las empresas de seguros y compañías reaseguros”, del Título I “De la constitución”, del Libro I “Normas generales para la aplicación de la Ley General de Instituciones del Sistema Financiero” de la Codificación de Resoluciones de la Superintendencia de Bancos y Seguros y de la Junta Bancaria, se deben entender en el siguiente sentido:
+
+El patrimonio técnico constituido mínimo y el patrimonio mínimo de constitución establecido en los citados artículos, es aplicable al monto asignado por la casa matriz de una institución financiera o de una compañía de seguros o reaseguros del exterior, a las sucursales autorizadas para operar en el Ecuador.
+
+Comuníquese y publíquese en el Registro Oficial.- Dada en la Superintendencia de Bancos y Seguros, en Quito, Distrito Metropolitano, el trece de marzo del dos mil doce.
