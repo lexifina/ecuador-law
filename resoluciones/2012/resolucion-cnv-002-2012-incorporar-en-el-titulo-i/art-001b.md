@@ -1,0 +1,1 @@
+Art. 1.- Ámbito.- A las disposiciones de este capítulo deben sujetarse los administradores, representantes legales y miembros del Directorio de las bolsas de valores, administradoras de fondos y fideicomisos, calificadoras de riesgo, auditoras externas, casas de valores y los depósitos centralizados de compensación y liquidación de valores.
