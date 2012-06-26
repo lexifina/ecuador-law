@@ -1,0 +1,1 @@
+SEGUNDA.- El CONSEP dispondrá de 90 días plazo una vez entrado en vigencia la presente estructura normativa para expedir los reglamentos necesarios estableciendo los sistemas de control interno para el depósito, custodia, resguardo y administración de los bienes muebles e inmuebles, puestos bajo su responsabilidad.
