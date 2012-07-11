@@ -1,0 +1,5 @@
+Artículo 1 Las divisas correspondientes a las transferencias de dinero provenientes del exterior al país, que las personas naturales y las personas jurídicas residentes en el país o en el exterior solicitan a instituciones financieras internacionales a través de instituciones financieras nacionales, por cualquier concepto, deberán ser acreditadas por estas últimas, en sus cuentas en el Banco Central del Ecuador, en un plazo máximo de un día laborable posterior a la realización de la transferencia.
+
+Las instituciones financieras nacionales entregarán estas divisas en efectivo, acreditación en cuenta u otros medios de pago, a sus clientes o beneficiarios no clientes, según corresponda.
+
+Para el efecto, las transferencias de dinero indicadas en el inciso precedente, corresponden a aquellas transferencias en las cuales una institución financiera nacional recibe la instrucción de la institución financiera internacional, de entregar al beneficiario en el país, las divisas en efectivo, acreditación en cuenta u otros medios de pago.
