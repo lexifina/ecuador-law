@@ -1,0 +1,3 @@
+Art. 30 de esta ordenanza.
+
+Título IV DE LA LIQUIDACION, EMISION, PLAZO Y FORMA DE RECAUDACION
