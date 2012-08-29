@@ -1,0 +1,1 @@
+Artículo 5 numeral 10. ii) La Subsecretaría de Industrias, Productividad e Innovación Tecnológica podrá hacer comprobaciones documentales o inspecciones in-situ aleatorias, para comprobar la veracidad de los documentos e información entregados por la industria ensambladora.
