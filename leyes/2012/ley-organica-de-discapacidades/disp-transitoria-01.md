@@ -1,0 +1,1 @@
+PRIMERA.- Los órganos y entes de la administración pública nacional, provincial, municipal y todas las personas naturales y jurídicas de derecho privado que presten servicios de transporte cumplirán con la adecuación de accesibilidad contemplada en la presente Ley, en un lapso no mayor de un (1) año contado a partir de la expedición del Reglamento a la presente Ley.

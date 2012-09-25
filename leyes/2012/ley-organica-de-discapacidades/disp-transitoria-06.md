@@ -1,0 +1,1 @@
+SEXTA.- El programa "Misión Solidaria Manuela Espejo", en el plazo de un (1) año, deberá ser entregado para su manejo y rectoría a la autoridad sanitaria nacional, quien coordinará su ejecución con las distintas entidades del sector público en el ámbito de sus competencias.

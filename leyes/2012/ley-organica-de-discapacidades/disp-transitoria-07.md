@@ -1,0 +1,1 @@
+SÉPTIMA.- La prestación económica de la “Misión Joaquín Gallegos Lara”, en el plazo de un (1) año, será transferida a la autoridad nacional encargada de la inclusión económica y social para su manejo y rectoría, quien coordinará su ejecución con las distintas entidades del sector público en el ámbito de sus competencias.

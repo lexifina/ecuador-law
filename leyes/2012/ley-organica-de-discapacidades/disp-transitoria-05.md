@@ -1,0 +1,1 @@
+QUINTA.- La autoridad nacional competente en telecomunicaciones en el plazo de noventa (90) días de publicada la presente Ley, dictará las normas necesarias para que los medios de comunicación audiovisual cumplan con las disposiciones de accesibilidad a la información establecidas en esta normativa.
