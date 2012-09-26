@@ -1,0 +1,1 @@
+PRIMERA.- Añádase un tercer inciso en el Artículo 94 de la Ley de Seguridad Social, con el texto siguiente: “Esta disposición se entenderá, sin perjuicio de lo señalado en el primer inciso del Artículo 96.”
