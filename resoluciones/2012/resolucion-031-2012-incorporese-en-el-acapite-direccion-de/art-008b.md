@@ -1,0 +1,1 @@
+ARTÍCULO 8. En la letra m) del artículo 5, del Capítulo IV “Sistema de Pagos Interbancarios”, del Título Octavo “Sistema Nacional de Pagos”, del Libro I “Política Monetaria-Crediticia”, de la Codificación de Regulaciones del Banco Central del Ecuador, elimínese la frase “correspondientes a órdenes enviadas por el sector público”.
