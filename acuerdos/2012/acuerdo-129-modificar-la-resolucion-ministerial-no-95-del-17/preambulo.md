@@ -1,0 +1,39 @@
+LA MINISTRA DEL AMBIENTE
+
+Considerando:
+
+Que, el numeral 7 del artículo 3 de la Constitución de la República, establece como deber primordial del Estado ecuatoriano la protección del patrimonio natural y cultural del país;
+
+Que, el artículo 14 de la Constitución de la República, reconoce el derecho de la población a vivir en un ambiente sano y ecológicamente equilibrado, que garantice la sostenibilidad y el buen vivir, sumak kawsay. Se declara de interés público la preservación del ambiente, la conservación de los ecosistemas, la biodiversidad y la integridad del patrimonio genético del país, la prevención del daño ambiental y la recuperación de los espacios naturales degradados;
+
+Que, el numeral 1 del artículo 395 de la Constitución de la República, reconoce como principio ambiental que el Estado garantizará un modelo sustentable de desarrollo, ambientalmente equilibrado y respetuoso de la diversidad cultural, que conserve la biodiversidad y la capacidad de regeneración natural de los ecosistemas, y asegure la satisfacción de las necesidades de las generaciones presentes y futuras;
+
+Que, el artículo 404 de la Constitución de la República, determina que el patrimonio natural del Ecuador único e invaluable comprende, entre otras, las formaciones físicas, biológicas y geológicas cuyo valor desde el punto de vista ambiental, científico, cultural o paisajístico exige su protección, conservación, recuperación y promoción. Su gestión se sujetará a los principios y garantías consagrados en la Constitución y se llevará a cabo de acuerdo al ordenamiento territorial y una zonificación ecológica de acuerdo con la ley;
+
+Que, el artículo 406 de la Constitución de la República del Ecuador, establece que el Estado regulará la conservación, manejo y uso sustentable, recuperación, y limitaciones de dominio de los ecosistemas frágiles y amenazados;
+
+Que, el artículo 5 de la Codificación a la Ley Forestal y de Conservación de Áreas Naturales y Vida Silvestre dispone que el Ministerio del Ambiente, establece que entre uno de sus objetivos y funciones es la de delimitar y administrar el área forestal y las áreas naturales y de vida silvestre pertenecientes al Estado;
+
+Que, el artículo 6 de la Codificación a la Ley Forestal y de Conservación de Áreas Naturales y Vida Silvestre, y en concordancia con los artículos 23 al 26 del Libro III del Texto Unificado de Legislación Secundaria del Ministerio del Ambiente se establece los requisitos para la declaratoria de bosques y vegetación protectores;
+
+Que, el artículo 7 de la Codificación a la Ley Forestal y de Conservación de Áreas Naturales y Vida Silvestre, establece que el Ministerio del Ambiente determinará mediante acuerdo, las áreas de bosques y vegetación protectores y dictará las normas para su ordenamiento y manejo;
+
+Que, el artículo 16 del Libro III del Texto Unificado de Legislación Secundaria del Ministerio del Ambiente, establece que son bosques y vegetación protectores aquellas formaciones vegetales, naturales o cultivadas, arbóreas, arbustivas o herbáceas, de dominio público o privado, que estén localizadas en áreas de topografía accidentada, en cabeceras de cuencas hidrográficas o en zonas que por sus condiciones climáticas, edáficas e hídricas no son aptas para la agricultura o la ganadería. Sus funciones son las de conservar el agua, el suelo, la flora y la fauna silvestre;
+
+Que, el artículo 17 del Libro III del Texto Unificado de Legislación Secundaria del Ministerio del Ambiente, establece que la declaratoria de bosques y vegetación protectores podrá efectuarse de oficio o a petición de parte interesada. En virtud de tal declaratoria, los bosques y la vegetación comprendidas en ella deberán destinarse principalmente a las funciones de protección y complementariamente, podrán ser sometidos a manejo forestal sustentable;
+
+Que, mediante Resolución No. 13 del 20 de marzo de fecha 30 de junio de 2001, se declara bosque y vegetación protector a la Subcuenca Alta y Media del Río Minas, localizado la provincia de Carchi, cantón Tulcán, parroquias Huaqueña y Piartal, las áreas de 2.843 ha;
+
+Que, mediante Resolución No. 95 del 17 de diciembre de de enero del 2000, se declara zona de Bosque y Vegetación Protectores a las cejas de montañas de las cordilleras oriental y occidental del cantón Montúfar, provincial del Carchi, las áreas El Hondón y Chamiso de 4.282.5 ha y 2.750 ha respectivamente;
+
+Que, mediante memorando No. MAE-DPC-2010-0767 de 3 de diciembre del 2010, la Dirección Provincial del Carchi del Ministerio del Ambiente, pone en conocimiento de la Dirección Nacional Forestal que mediante Oficio No. GPC-P-RY-677 de fecha 22 de noviembre del 2010, el señor Prefecto provincial del Carchi solicita la revisión de los bosques protectores de la Subcuenca Alta y Media del Río Minas y El Chamiso, por cuanto existe un traslape. Así también se establece que mediante verificación realizada por la Unidad de Patrimonio Natural de la Dirección Provincial del Carchi del Ministerio del Ambiente, se ha comprobado el traslape existente entre los dos bosques protectores;
+
+Que, mediante memorando No. MAE-DNF-2010-1979, de 19 de diciembre de 2010, la Dirección Nacional Forestal del Ministerio del Ambiente, solicita a la Dirección Provincial del Carchi del Ministerio del Ambiente los informes, estudios y justificativos respectivos conforme a lo establecido sobre Bosques Protectores en la Ley Forestal y Libro III del Texto Unificado de Legislación Secundaria del Ministerio del Ambiente;
+
+Que, mediante memorando No. MAE-DNF-2011-0609, de 3 de mayo de 2011, la Dirección Nacional Forestal solicita a la Coordinación General de Asesoría Jurídica, modificar la Resolución No. 13 del 20 de marzo de 1995 mediante la cual se declara Bosque y Vegetación Protector a la Subcuenca Alta y Media del Río Minas y la modificación de la Resolución No. 95 del 17 de diciembre del 1999, por la cual se declara Bosque y Vegetación Protector Hondón y Chamizo, dejando sin efecto la declaratoria sobre el bloque Chamizo de 2750 ha.
+
+Que, mediante informe técnico realizado con fecha 12 de abril del 2011, entre la Dirección Nacional Forestal y la Dirección Provincial del Carchi del Ministerio del Ambiente, se establece la intersección entre el “bloque Chamiso” en su parte alta con el Bosque Protector Minas, encontrándose así en la parte media y baja del bloque Chamiso un cambio de uso de suelo actualmente intervenido con cultivos agrícolas y pastizales, condiciones que no justifican mantener esa área en la categoría de Bosque Protector, mientras que la parte que intersecta con el Bosque Protector Minas corresponde a bosque andino poco alterado, por lo que la nueva delimitación del área que se plantea proteger, cumple con los requisitos establecidos en el artículo 6 de la Ley Forestal y de Conservación de Áreas Naturales y vida Silvestre, necesarios para la declaratoria de Bosque y Vegetación Protector; y se propone reformar la Resolución No. 95 del 17 de diciembre de 1999, en lo pertinente al “bloque Chamiso”; y, modificar la Resolución No. 13 del 20 de marzo de 1995 que declara bosque y vegetación protector a la Subcuenca Alta y Media del Río Minas, por el nombre de Bosque y Vegetación Protector Chamiso Minas;
+
+Que, mediante memorando Nro. MAE-DPAC-2012-0416 del 24 de julio de 2012, la Dirección Provincial del Carchi del Ministerio del Ambiente remite a la Dirección Nacional Forestal del Ministerio del Ambiente un alcance al memorando MAE-DNF-2011-609, aclarando que el Bloque de Bosque y Vegetación Protector El Hondón con una extensión de 4.282.05 ha, no ha sufrido ninguna alteración o cambio; y, En ejercicio de las atribuciones que confiere el numeral 1 del Artículo 154 de la Constitución de la República del Ecuador y el artículo 17 del Estatuto del Régimen Jurídico Administrativo de la Función Ejecutiva:
+
+Acuerda:
