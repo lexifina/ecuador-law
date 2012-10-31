@@ -1,0 +1,1 @@
+Art. 5.- En caso de que haya problemas para utilizar el logotipo a colores existen dos opciones: una en escala de grises y otra en negro completo, conforme lo detalla el gráfico del artículo precedente y el modelo que se presenta a continuación.
