@@ -1,0 +1,1 @@
+Art. 3.- La tipografía que corresponde al texto “SINARDAP” es Helvetica Neue Bold Italic con formato negrita, y, la tipografía Helvetica Neue Italic con formato normal para el texto “Dirección Nacional de Registro de Datos Públicos” Capítulo II Correspondencia del Color
