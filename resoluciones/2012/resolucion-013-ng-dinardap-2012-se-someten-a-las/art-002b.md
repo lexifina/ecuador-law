@@ -1,0 +1,1 @@
+Art. 2.- El isotipo, en su función de identificador de la Dirección Nacional de Registro de Datos Públicos (en adelante DINARDAP), aparecerá siempre junto al texto y sólo podrá usarse de forma aislada como fondo estético.
