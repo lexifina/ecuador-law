@@ -1,0 +1,1 @@
+Art. 3.- La identidad visual de la Dirección Nacional de Registro de Datos Públicos se materializa a través del logotipo, el cual es el símbolo y unidad gráfica integradora; y por ello, constituye el distintivo emblemático de todas las actividades institucionales.
