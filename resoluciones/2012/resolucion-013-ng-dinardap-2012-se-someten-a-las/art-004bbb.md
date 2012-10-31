@@ -1,0 +1,1 @@
+Art. 4.- Los colores del isotipo son los correspondientes a la bandera del Ecuador en lo que respecta al mapa, y blanco con bordes negros para el ícono de cursor con forma de mano. En el caso del texto, el color a aplicarse es únicamente el negro.
