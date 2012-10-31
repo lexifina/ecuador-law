@@ -1,0 +1,1 @@
+Art. 1.- Logotipo corporativo está compuesto por el isotipo y el texto. El isotipo, ambientado en los tonos de la bandera del Ecuador, representa la recepción y procesamiento de datos y el texto “DIRECCIÓN NACIONAL DE REGISTRO DE DATOS PÚBLICOS” utiliza la tipografía Helvetica Neue con formato negrita.
