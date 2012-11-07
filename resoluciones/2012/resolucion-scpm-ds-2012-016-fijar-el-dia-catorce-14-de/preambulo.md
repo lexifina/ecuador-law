@@ -1,0 +1,35 @@
+SUPERINTENDENTE DE CONTROL DEL PODER
+
+Considerando:
+
+Que, en relación con los principios de aplicación de los derechos, la Constitución de la República del Ecuador, en el numeral 5 del artículo 11 establece: “…En materia de derechos y garantías constitucionales, las servidoras y servidores públicos, administrativos y judiciales, deberán aplicar la norma y la interpretación que más favorezcan su efectiva vigencia.”;
+
+Que, la Carta Fundamental en su artículo 76 reconoce y garantiza que en todo proceso se asegure el debido proceso, correspondiendo a toda autoridad administrativa o judicial garantizar el cumplimiento de las normas;
+
+Que, el inciso primero del artículo 213 de la Constitución de la República del Ecuador dispone:
+
+"Las superintendencias son organismos técnicos de vigilancia, auditoría, intervención y control de las actividades económicas, sociales y ambientales, y de los servicios que prestan las entidades públicas y privadas, con el propósito de que estas actividades y servicios se sujeten al ordenamiento jurídico y atiendan al interés general. Las superintendencias actuarán de oficio o por requerimiento ciudadano. Las facultades específicas de las superintendencias y las áreas que requieran del control, auditoría y vigilancia de cada una de ellas se determinarán de acuerdo con la ley...";
+
+Que, el artículo 227 de la Constitución de la República prescribe que la Administración Pública constituye un servicio a la colectividad que se rige por los principios de eficacia, eficiencia, calidad, jerarquía, desconcentración, descentralización, coordinación, participación, planificación, transparencia y evaluación;
+
+Que, el artículo 36 de la Ley Orgánica de Regulación y Control del Poder de Mercado, publicada en el Suplemento crea la Superintendencia de Control del Poder de Mercado como Autoridad de Aplicación de dicha norma y que pertenece a la Función de Transparencia y Control Social, como un organismo técnico de control con capacidad sancionatoria, de administración desconcentrada, con personalidad jurídica, patrimonio propio y autonomía administrativa, presupuestaria y organizativa; la que contará con amplias atribuciones para hacer cumplir a los operadores económicos de los sectores público, privado y de la economía popular y solidaria todo lo dispuesto en la presente Ley;
+
+Que, el artículo 37 de la Ley Orgánica de Regulación y Control del Poder de Mercado, dispone que le corresponde la Superintendencia de Control del Poder de Mercado asegurar la transparencia y eficiencia en los mercados y fomentar la competencia; la prevención, investigación, conocimiento, corrección, sanción y eliminación del abuso de poder de mercado, de los acuerdos y prácticas restrictivas, de las conductas desleales contrarias al régimen previsto en esta Ley; y el control, la autorización, y de ser el caso la sanción de la concentración económica y que para ejercer dichas competencias la Superintendencia de Control del Poder de Mercado tendrá facultad para expedir normas con el carácter de generalmente obligatorias en las materias propias de su competencia;
+
+Que, el artículo 38 de la norma antes citada contempla entre las atribuciones de la Superintendencia de Control del Poder de Mercado la de coordinar las acciones que fueren necesarias con las entidades públicas;
+
+Que, de conformidad con la Sección “Del Superintendente de Control del Poder de Mercado” de la Ley Orgánica de Regulación y Control del Poder de Mercado, artículo 42, el Superintendente es la máxima autoridad administrativa, resolutiva y sancionadora, y le corresponde la representación legal, judicial y extrajudicial de la Superintendencia;
+
+Que, el artículo 44 de la Ley Orgánica de Regulación y Control del Poder de Mercado prescribe las atribuciones del Superintendente tales como: Dirigir las acciones de control descritas en la Ley, Reglamento General, y su normativa de carácter técnico, así como ejecutar las medidas derivadas del ejercicio de sus potestades públicas;
+
+Elaborar y aprobar la normativa técnica general e instrucciones particulares en el ámbito de esta Ley;
+
+Expedir resoluciones de carácter general, guías y normas internas para su correcto funcionamiento; y, Cumplir y hacer cumplir las disposiciones de esta Ley y demás normativa vigente, así como los compromisos internacionales del país en esta materia, todas estas en concordancia con los numerales 3, 6, 16 y 20 del artículo antes citado;
+
+Que, de acuerdo a la Disposición Transitoria Tercera de la Ley Orgánica de Regulación y Control del Poder de Mercado, se dispone que los procesos que se hubieren iniciado por las autoridades ahí señaladas se seguirán tramitando ante dichas autoridades observando las reglas generales del Derecho para las normas sustantivas y adjetivas;
+
+Que, el literal c. de la Disposición Transitoria Tercera, dispone que la Autoridad que sustancie y resuelva todos los procedimientos y sus correspondientes expedientes iniciados por autoridades tales como la Subsecretaría de Competencia del Ministerio de Industrias y Productividad, por el Consejo Nacional de Telecomunicaciones, la Superintendencia de Telecomunicaciones, la Secretaría Nacional de Telecomunicaciones, el Instituto Ecuatoriano de Propiedad Intelectual y cualquier otra autoridad pública continuarán siendo conocidos por las referidas autoridades; y que, una vez que el Superintendente de Control de Poder de Mercado haya asumido legalmente posesión de su cargo, determinará el plazo para que todos los procedimientos en curso y sus respectivos expedientes sean remitidos a la Superintendencia de Control del Poder de Mercado, la que continuará con su tramitación bajo los criterios sustantivos y adjetivos de aplicación de la ley en el tiempo antes indicado;
+
+Que, el Decreto Ejecutivo No. 1302 de 17 de septiembre de 2012, con la finalidad de precautelar las facultades de la administración pública, la buena fe, la seguridad jurídica, el debido proceso y los derechos de los ciudadanos y ciudadanas así como de los operadores económicos públicos y privado, reglamenta el proceso de transición establecido en la Disposición Transitoria Tercera de la Ley Orgánica de Control del Poder de Mercado, disponiendo que las autoridades que al momento de la posesión del Superintendente de Control del Poder de Mercado, se encontraban investigando, conociendo y sustanciando procedimientos, continuarán haciéndolo, ejerciendo sus facultades y atribuciones hasta que se realice la entrega formal de los procedimientos y sus respectivos expedientes a la Superintendencia de Control del Poder de Mercado; y, En uso de la facultad que le confiere el artículo 44, numerales 3, 6, 16 y 20 y la Disposición Transitoria Tercera de la Ley Orgánica de Regulación y Control del Poder del Mercado, en concordancia con la Disposición Transitoria Cuarta incluida en el Reglamento para la Aplicación de la Ley Orgánica de Regulación y Control del Poder de Mercado mediante reforma a través del Decreto Ejecutivo 1302 de 17 de Septiembre de 2012.
+
+Resuelve:
