@@ -1,0 +1,61 @@
+MINISTRA COORDINADORA DE PATRIMONIO
+
+Considerando:
+
+Que, la Constitución de la República del Ecuador, en su artículo 21 establece que las personas tienen derecho a construir y mantener su propia identidad cultural, a decidir sobre su pertenencia a una o varias comunidades culturales y a expresar dichas lecciones; a la libertad estética; a conocer la memoria histórica de sus culturas y a acceder a su patrimonio cultural; a difundir sus propias expresiones culturales y tener acceso a expresiones culturales diversas;
+
+Que, la Constitución de la República del Ecuador, en su artículo 22 establece que las personas tienen derecho a desarrollar su capacidad creativa, al ejercicio digno y sostenido de las actividades culturales y artísticas, y a beneficiarse de la protección de los derechos morales y patrimoniales que les correspondan por las producciones científicas, literarias o artísticas de su autoría;
+
+Que, la Constitución de la República del Ecuador, en su artículo 83 establece que son deberes y responsabilidades de las ecuatorianas y los ecuatorianos, sin perjuicio de otros previstos en la Constitución y la ley, conservar el patrimonio cultural y natural del país, y cuidar y mantener los bienes públicos;
+
+Que, la Constitución de la República, en el artículo 226, establece que las instituciones del Estado, sus organismos, dependencias, las servidoras o servidores públicos y las personas que actúen en virtud de una potestad estatal ejercerán solamente las competencias y facultades que les sean atribuidas en la Constitución y en la Ley; y, que tendrán el deber de coordinar las acciones para el cumplimiento de sus fines y hacer efectivo el goce y ejercicio de los derechos reconocidos en la Constitución;
+
+Que, la Constitución de la República del Ecuador, en su artículo 276 establece que el régimen de desarrollo tendrá entre otros los siguientes objetivos: a) Recuperar y conservar la naturaleza y mantener un ambiente sano y sustentable que garantice a las personas y colectividades el acceso equitativo, permanente y de calidad al agua, aire y suelo, y a los beneficios de los recursos del subsuelo y del patrimonio natural; b) Proteger y promover la diversidad cultural y respetar sus espacios de reproducción e intercambio; recuperar, preservar y acrecentar la memoria social y el patrimonio cultural;
+
+Que, la Constitución de la República del Ecuador, en su artículo 277 establece que para la consecución del buen vivir, serán deberes generales del Estado, entre otros promover e impulsar la ciencia, la tecnología, las artes, los saberes ancestrales y en general las actividades de la iniciativa creativa comunitaria, asociativa, cooperativa y privada;
+
+Que, la Constitución de la República del Ecuador, en el artículo 377, establece que el sistema nacional de cultura tiene como finalidad fortalecer la identidad nacional; proteger y promover la diversidad de las expresiones culturales; incentivar la libre creación artística y la producción, difusión, distribución y disfrute de bienes y servicios culturales; y salvaguardar la memoria social y el patrimonio cultural. Se garantiza el ejercicio pleno de los derechos culturales;
+
+Que, la Constitución de la República del Ecuador, en el artículo 380, establece las responsabilidades del Estado respecto a la cultura, como parte del régimen del buen vivir, estableciendo como responsabilidades del Estado, entre otras, a) velar, mediante políticas permanentes, por la identificación, protección, defensa, conservación, restauración, difusión y acrecentamiento del patrimonio cultural tangible e intangible, de la riqueza histórica, artística, lingüística y arqueológica, de la memoria colectiva y del conjunto de valores y manifestaciones que configuran la identidad plurinacional, pluricultural y multiétnica del Ecuador; b) establecer incentivos y estímulos para que las personas, instituciones, empresas y medios de comunicación promuevan, apoyen, desarrollen y financien actividades culturales; c) garantizar la diversidad en la oferta cultural y promover la producción nacional de bienes culturales, así como su difusión masiva; d) garantizar los fondos suficientes y oportunos para la ejecución de la política cultural;
+
+Que, el Gobierno Nacional ha determinado como un eje estratégico para el desarrollo sustentable del país, el tratamiento integrado e integral de su patrimonio natural y cultural. En ese marco, el Ministerio de Coordinación de Patrimonio es la entidad encargada de articular las políticas y la gestión de las instituciones cuyos ámbitos de acción se relacionan con los patrimonios naturales y culturales del país. Su misión es proponer, coordinar y monitorear políticas, planes y programas patrimoniales ejecutados por los ministerios e instituciones del Consejo Sectorial, a través de procesos de información, apoyo técnico, seguimiento y evaluación así como del impulso de proyectos emblemáticos que contribuyan al cumplimiento del Plan Nacional del Buen Vivir;
+
+Que, el artículo 104 del Código de Planificación y Finanzas Públicas establece que se prohíben a las entidades y organismos del sector público realizar donaciones o asignaciones no reembolsables, por cualquier concepto, a personas naturales, organismos o personas jurídicas de derecho privado, con excepción de aquellas que correspondan a los casos regulados por el Presidente de la República;
+
+Que, con Decreto Ejecutivo No. 544, del 11 de noviembre noviembre de 2010, el señor Presidente Constitucional de la República expide el Reglamento del Artículo 104 del Código Orgánico de Planificación y Finanzas Públicas, por el cual los Ministerios, entre otras instituciones, podrán realizar transferencias directas de recursos públicos a favor de personas naturales o jurídicas de derecho privado, exclusivamente para la ejecución de programas o proyectos de inversión en beneficio directo de la colectividad;
+
+Que, el Ministerio de Coordinación del Patrimonio Natural y Cultural fue creado mediante Decreto Ejecutivo No. 117- A, de 15 de febrero de 2007, publicado en el Registro Oficial No. 33, de 5 de marzo de 2007, hoy denominado Ministerio de Coordinación de Patrimonio (MCP), cuya misión radica en proponer, coordinar y monitorear políticas, planes y programas patrimoniales ejecutados por los ministerios e instituciones del Consejo Sectorial, así como del impulso de proyectos emblemáticos que contribuyan al cumplimiento del Plan Nacional del Buen Vivir;
+
+Que, Mediante Decreto Ejecutivo No. 1372, de 12 de diciembre de 2012, el señor Presidente de la República designa a Lcda. María Belén Moncayo como Ministra de Coordinación de Patrimonio.
+
+Que, el Consejo Sectorial de Política de Patrimonio, conforme las Resoluciones Nº 001-2011 y 002-2011 de 17 de febrero y 13 de septiembre de 2011, respectivamente, estableció los criterios y orientaciones generales que deberán aplicar los ministerios y demás dependencias directas de recursos públicos a favor de personas naturales o jurídicas de derecho privado, por concepto de donaciones o asignaciones no reembolsables, destinadas a la ejecución de programas o proyectos de inversión en beneficio directo de la colectividad;
+
+Que, el Ministerio de Coordinación de Patrimonio a través del proyecto emblemático “Política de Financiamiento Socio Patrimonio”, denominado Plan Vive Patrimonio para fines comunicacionales, busca contribuir al financiamiento de proyectos integrales de conservación y dinamización patrimonial de los Gobiernos Autónomos Descentralizados en el marco de la política pública patrimonial. Para ello, uno de sus ejes de acción es el fomento y fortalecimiento de emprendimientos patrimoniales, es decir iniciativas productivas que rescatan y ponen en valor el patrimonio cultural;
+
+Que, con fecha 25 de octubre de 2011 el Ministerio de Coordinación de Patrimonio suscribe un convenio con el Ministerio de Coordinación de la Producción, Empleo y Competitividad (MCPEC), cuyo objeto es establecer un marco de cooperación que permita de manera coordinada generar proyectos de emprendimientos dinámicos patrimoniales-culturales, basados en la metodología EmprendEcuador desarrollada por el MCPEC, de esta manera el Ministerio de Coordinación de Patrimonio adaptó esta metodología a la realidad de la dinámica de las industrias culturales y creativas con el fin de obtener mejores resultados apoyando la creación de negocios innovadores, diferenciados y con potencial de crecimiento que pongan en valor elementos del patrimonio cultural;
+
+Que, en el año 2011 Quito fue declarada la “Capital Americana de la Cultura”, por lo que se vio la oportunidad de implementar una primera experiencia de la iniciativa Emprende Patrimonio en esta ciudad. Dada la gran acogida, para el año 2012 el Ministerio de Coordinación de Patrimonio decidió extenderla a otros territorios a nivel nacional, denominándose la iniciativa Emprende Patrimonio-Cultura.
+
+Que, con fecha 19 de julio el MCP suscribe un convenio con el Ministerio de Cultura cuyo objeto fue establecer una alianza estratégica donde las partes desarrollen una cooperación interinstitucional para impulsar la implementación de la ronda concursable denominada Emprende Patrimonio - Cultura.
+
+Que, con fecha 03 de septiembre de 2012 los funcionarios responsables del MCP, Ministerio de Cultura y Corporación de Promoción Económica-CONQUITO suscriben las “Bases para el cofinanciamiento no reembolsable para elaboración de planes de negocio, estudios de mercado y asesoría empresarial especializada para emprendimientos dinámicos patrimoniales”, mismas que definirían las reglas que aplican en la Ronda Concursable Emprende Patrimonio - Cultura.
+
+Que, con fecha 10 de septiembre de 2012, se inicio la convocatoria y se habilitó la plataforma virtual para la postulación de ideas de negocio con enfoque patrimonial a la Ronda Emprende Patrimonio - Cultura. La meta fue lograr un mínimo de 400 postulaciones, la fecha de cierre de postulación se dio el 24 de octubre de 2012, alcanzando 431 postulaciones en los 15 cantones (Cuenca, Loja, Zaruma, Alausí, Latacunga, Riobamba, Montecristi, Santa Elena, Bahía de Caráquez, Ibarra, Urcuquí, Tena, Baeza, Arosemena Tola, Archidona) priorizados por el MCP.
+
+Que, una vez cerrada la convocatoria, el MCP filtró las postulaciones a través de varios mecanismos de control y validación (Filtro Automático, Filtro Manual, Comité Regional, Comité Técnico) para definir técnica y objetivamente las ideas de negocio que cumplían con los criterios de elegibilidad para ser declarados ganadores de la Ronda.
+
+Que, con fecha 29 de noviembre de 2012 se firma el acta de designación y aprobación de los 50 proyectos ganadores de la Ronda Emprende Patrimonio-Cultura. En un acto representativo de premiación que se llevó a cabo en la ciudad de Riobamba con fecha 14 de diciembre de 2012, las autoridades del MCP declararon públicamente a los beneficiarios oficiales del Fondo concursable.
+
+Que, la delegación a atribuciones propias de las diversas entidades y autoridades de la Administración Pública, serán delegables en las autoridades u órganos de inferior jerarquía, conforme lo establece el Art. 55 del Estatuto del Régimen Jurídico y Administrativo de la Función Ejecutivo;
+
+Que, es necesario contar con un instrumento de carácter normativo, de orden interno, que permita, de manera adecuada, ágil y regulada, viabilizar el mecanismo de canalización de los fondos no reembolsables de la Ronda Concursable Emprende Patrimonio - Cultura dirigido a la primera fase de promoción, inversión y fortalecimiento de los proyectos de emprendimiento que fomenten el desarrollo económico local a partir del uso sostenible de los recursos patrimoniales;
+
+En ejercicio de las atribuciones conferidas en el artículo 154 de la Constitución de la República del Ecuador que autoriza a las ministras y ministros del Estado, además de las atribuciones establecidas en la ley, la de ejercer la rectoría de las políticas públicas del área a su cargo y expedir los acuerdos y resoluciones administrativas que requiera su gestión;
+
+Acuerda:
+
+Expedir el REGLAMENTO QUE REGULA LA CANALIZACIÓN DE LOS INCENTIVOS DE LA INICIATIVA EMPRENDE PATRIMONIO- CULTURA.
+
+CAPÍTULO I GENERALIDADES
+
+SECCIÓN I Objeto, Ámbito, Características y Fines del Reglamento
