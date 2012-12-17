@@ -1,0 +1,1 @@
+Art. 1.- Ámbito de aplicación.- Las normas que se detallan en este Capítulo son aplicables a las compañías administradoras de fondos y fideicomisos, casas de valores, depósitos centralizados de compensación y liquidación de valores y calificadoras de riesgo, que resuelvan aperturar una sucursal en un lugar distinto de su domicilio principal.
