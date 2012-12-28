@@ -1,0 +1,7 @@
+Art. 1.- Sustituir los artículos 6 y 7 del Reglamento para la Contratación de Servicios para Concretar Operaciones de Endeudamiento Público, publicado en el Registro Oficial No. 642 de 16 de febrero de 2012, por los siguientes:
+
+“Art. 6.- Certificación de disponibilidad presupuestaria.- Para iniciar todo proceso de contratación se requiere certificar la disponibilidad presupuestaria y la existencia presente o futura de recursos suficientes para cubrir las obligaciones derivadas de la contratación; se admite la posibilidad de que se presenten propuestas de financiamiento otorgado por los propios oferentes, particular que deberá constar expresamente en los pliegos.
+
+La Dirección Financiera del Ministerio de Finanzas, gestionará ante la Subsecretaría de Presupuesto la asignación de fondos previa a la emisión de la certificación presupuestaria.
+
+La forma de pago a considerarse podrá realizarse mediante el reconocimiento de honorarios por hora, o por otro período que se acuerde, limitando el gasto a la disponibilidad presupuestaria existente para cubrir estas obligaciones” “Art. 7.- Pago.- La Subsecretaría de Financiamiento Público será la custodia de todos los procesos precontractuales y contractuales, será responsable de autorizar el gasto de los procesos de contratación amparados por la presente normativa y remitirá a la Dirección Financiera del Ministerio de Finanzas copia certificada de todos ellos para viabilizar el pago de los servicios efectivamente recibidos.”
