@@ -1,0 +1,1 @@
+Art. 47. Proceso de Evaluación de el/la Instructor/a.- La Dirección de Evaluación y Control de Procesos Formativos será la responsable de evaluar el desempeño de los/as instructores/as del SECAP a nivel nacional.
