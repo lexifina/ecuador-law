@@ -1,0 +1,5 @@
+Art. 41. Selección de el/la examinador/a.- La Dirección a cargo de la Certificación de Personas será la encargada de realizar la selección de examinadores/as bajo los lineamientos de la norma ISO/IEC 17024 en su versión vigente. Para aplicar a la selección de examinadores/as de competencias laborales, los candidatos deben llenar el formulario que para el efecto elaborará la Dirección a cargo de la certificación de personas y anexar la documentación habilitante declarada en dicho formulario.
+
+Esta documentación deberá estar debidamente certificada por autoridad competente. Los criterios de calificación del postulante a Examinador de Competencias Laborales, son los siguientes: a. Educación 30%. b. Capacitación y Formación 30%. c. Experiencia 40%.
+
+La información sobre educación, capacitación, formación y experiencia de el/la examinador/a, que se validará, será aquella que corresponda específicamente al área en la cual el/la postulante para examinador/a ejecutaría la evaluación por competencias laborales, una vez calificado.
