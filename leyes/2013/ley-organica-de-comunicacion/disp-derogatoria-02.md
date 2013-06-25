@@ -1,0 +1,1 @@
+SEGUNDA.- Deróguense la Disposición Transitoria Sexta de la Ley de Propiedad Intelectual, el artículo 16 y 31 de la Ley de Defensa Profesional de Artistas, y todas aquellas disposiciones de igual o menor jerarquía que creen preasignaciones a favor de la Sociedad General de Autores y Compositores -SAYCEy la Federación Nacional de Artistas Profesionales del Ecuador -FENARPE-.

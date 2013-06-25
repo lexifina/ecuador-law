@@ -1,0 +1,1 @@
+SEXTA.- Se sustituye el 1er párrafo del Artículo 3 de la Ley de Radiodifusión y Televisión, por el siguiente: “Art. 3.- Con sujeción a esta Ley, las personas naturales concesionarias de canales o frecuencias de radiodifusión y televisión, deben ser ecuatorianas o extranjeros residentes legalmente en el Ecuador. Las personas jurídicas deben ser ecuatorianas.”
