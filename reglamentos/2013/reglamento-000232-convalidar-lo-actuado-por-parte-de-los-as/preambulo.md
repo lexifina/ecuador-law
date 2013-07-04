@@ -1,0 +1,25 @@
+MINISTRA DE INCLUSIÓN ECONÓMICA Y
+
+Considerando:
+
+Que, el artículo 227 de la Norma Suprema, dispone: “La administración pública constituye un servicio a la colectividad que se rige por los principios de eficacia, eficiencia, calidad, jerarquía, desconcentración, descentralización, coordinación, participación, planificación, transparencia y evaluación”;
+
+Que, el artículo 35 de la Ley de Modernización del Estado, dispone “DELEGACIÓN DE ATRIBUCIONES.- Cuando la importancia económica o geográfica de la zona o la conveniencia institucional lo requiera, los máximos personeros de las instituciones del Estado dictarán acuerdos, resoluciones u oficios que sean necesarios para delegar sus atribuciones”;
+
+Que, de conformidad con el Reglamento para la aprobación de estatutos, reformas y codificaciones, liquidación y disolución, y registro de socios y directivas, de las organizaciones previstas en el Código Civil y en las leyes especiales, expedido mediante Decreto Ejecutivo No. 3054 del 30 de agosto de 2002, publicado en el Registro Oficial No. 660 del 11 de septiembre de 2002, y reformado con Decretos Ejecutivos Nos. 2372, 610, 982, 1389, 1671 y 1678, promulgados en el Suplemento del Registro Oficial No. 16 del 6 de febrero de 2007 y en los Registros Oficiales Nos. 171 del 17 de septiembre de 2007, 311 del 8 de abril de 2008, 454 del 27 de octubre de 2008, 578 del 27 de abril de 2009 y 581 del 30 de abril de 2009, respectivamente, las personas naturales y jurídicas con capacidad civil para contratar se encontraban facultadas para constituir corporaciones y fundaciones con finalidad social y sin fines de lucro, en ejercicio del derecho constitucional de libre asociación con fines pacíficos;
+
+Que, mediante Acuerdo Ministerial No. 00086 del 07 de agosto de 2012, la señora Ministra de Inclusión Económica y Social delegó en el ámbito de acción territorial a los/as Coordinadores/as Zonales y los/as Directoras Provinciales la suscripción de los actos de simple administración y actos administrativos que se deriven de la aplicación del Reglamento para la aprobación de estatutos, reformas, codificaciones, liquidación y disolución, y registro de socios y directivas, de las organizaciones previstas en el Código Civil y en las leyes especiales;
+
+Que, mediante Acuerdo Ministerial No. 000178, del 06 de febrero de 2013, la señora Ministra de Inclusión Económica y Social, derogó el Acuerdo Ministerial No. 00086, del 07 de agosto de 2012, delegando a los/las Coordinadores/as Zonales y Directores/as Distritales, dentro de su jurisdicción, atribuciones, entre las cuales no se encontraba la suscripción de los actos de simple administración y actos administrativos que se deriven de la aplicación del Reglamento para la aprobación de estatutos, reformas, codificación, liquidación, disolución, y registro de socios y directivas, de las organizaciones previstas en el Código Civil y en las leyes especiales;
+
+Que, mediante Acuerdo Ministerial No. 0183 del 20 de febrero de 2013, la señora Ministra de Inclusión Económica y Social, delegó a los/las Coordinares/as Zonales y Directores/as Distritales, dentro de su jurisdicción, varias atribuciones y responsabilidades en materia de regulación de organizaciones sociales;
+
+Que, mediante memorando No. MIES-CZ-3-DDP-2013- 1872-M, del 07 de junio de 2013, la Economista Nancy Deidamia Silva Alvarez, Directora Distrital del Puyo, comunica la preocupación respecto al vacío existente en la normativa legal entre la emisión de los Acuerdos Ministeriales Nos. 0178 y 0183, en cuanto a la delegación de competencias a los/as Coordinadores/as Zonales y/o Directores/as Distritales para la suscripción de los actos administrativos, actos de simple administración y resoluciones que se deriven de la aplicación al Decreto Ejecutivo No. 3054 y las reformas al mismo, para la aprobación de estatutos, reformas y codificaciones, liquidación y disolución, y registro de socios y directivas, de las organizaciones previstas en el Código Civil y en las leyes especiales. El conocimiento, sustanciación y resolución de las denuncias, quejas y reclamos que se presenten con respecto a las organizaciones de la sociedad civil;
+
+Que, Mediante Decreto Ejecutivo No. 16 del 04 de junio junio de 2013, se expide el “Reglamento para el funcionamiento del Sistema Unificado de Información de las Organizaciones Sociales y Ciudadanas”, derogando expresamente el Decreto Ejecutivo No. 3054 y sus decretos reformatorios;
+
+Que, el artículo 134 del Estatuto del Régimen Jurídico y Administrativo de la Función Ejecutiva prescribe, que la administración podrá convalidar los actos anulables, subsanando los vicios de que adolezcan. Si el vicio consistiese en la falta de alguna autorización, podrá ser convalidado el acto mediante el otorgamiento de la misma por el órgano competente;
+
+En uso de las atribuciones conferidas en el artículo 154, numeral 1 de la Constitución de la República del Ecuador; y, el artículo 17 del Estatuto del Régimen Jurídico y Administrativo de la Función Ejecutiva;
+
+Acuerda:
