@@ -1,0 +1,33 @@
+EL MINISTRO DE TELECOMUNICACIONES
+
+Considerando:
+
+Que, el numeral 1 del artículo 154 de la Constitución de la República del Ecuador, dispone que a las ministras y ministros del Estado, además de las atribuciones establecidas en la ley, les corresponde ejercer la rectoría de las políticas públicas del área a su cargo y expedir los acuerdos y resoluciones administrativas que requiera su gestión;
+
+Que, el artículo 313 de la Constitución de la República del Ecuador dispone: "El Estado se reserva el derecho de administrar, regular, controlar y gestionar los sectores estratégicos, de conformidad con los principios de sostenibilidad ambiental, precaución, prevención y eficiencia. Los sectores estratégicos, de decisión y control exclusivo del Estado, son aquellos que por su trascendencia y magnitud tienen decisiva influencia económica, social, política o ambiental, y deberán orientarse al pleno desarrollo de los derechos y al interés social. Se consideran sectores estratégicos la energía en todas sus formas, las telecomunicaciones, los recursos naturales no renovables, el transporte y la refinación de hidrocarburos, la biodiversidad y el patrimonio genético, el espectro radioeléctrico, el agua, y los demás que determine la ley";
+
+Que, el inciso segundo del artículo 314 de la Constitución de la República del Ecuador, dispone que el Estado garantizará que los servicios públicos, prestados bajo su control y regulación, respondan a principios de eficiencia, responsabilidad, universalidad, accesibilidad, continuidad y calidad;
+
+Que, mediante Decreto Ejecutivo N° 8 de 13 de agosto de agosto de 2009, el Presidente Constitucional de la República resolvió crear el Ministerio de Telecomunicaciones y de la Sociedad de la Información, como órgano rector del desarrollo de las tecnologías de la información y comunicación, que incluye las telecomunicaciones y el espectro radioeléctrico;
+
+Que, con Decreto Ejecutivo N° 311, de 5 de abril de 2010, publicado en el Registro Oficial Suplemento N° 171 de 14 de abril de 2010, el Presidente Constitucional de la República designó al ingeniero Jaime Guerrero Ruiz, Ministro de Telecomunicaciones y de la Sociedad de la Información;
+
+Que, mediante Acuerdo Ministerial N° 035, de 6 de abril de 2010, el ingeniero Jaime Guerrero Ruiz, asumió las funciones de Ministro de Telecomunicaciones y de la Sociedad de la Información;
+
+Que, mediante Decreto Ejecutivo N° 1207, publicado en el el Reglamento de los Servicios Postales, instrumento normativo a través del cual se creó la Agencia Nacional Postal, como una entidad encargada de la supervisión de todos los servicios postales tanto públicos como privados, otorgándole además atribuciones suficientes para el ejercicio de las funciones encomendadas;
+
+Que, dentro de las políticas públicas que lleva a cabo el Ministerio de Telecomunicaciones y de la Sociedad de la Información está el impulso y fortalecimiento de los procesos y servicios postales a nivel nacional;
+
+Que, mediante Acuerdo Ministerial N° 006-2012, de 18 de 11 de abril de 2012, el Ministro de Telecomunicaciones y de la Sociedad de la Información (E), ingeniero Héctor Vicente Moya Unda, encargó a la Agencia Nacional Postal la estructuración e implementación del Sistema Código Postal del país, con lo cual se logrará establecer una adecuada identificación postal a nivel nacional e internacional, así como facilitará y optimizará la entrega de correspondencia;
+
+Que, la Unión Postal Universal, organismo del cual el Ecuador es un país miembro, bajo la iniciativa promulgada en su 25° Congreso, celebrado en Doha, tiene como prioridad que cada país miembro sea parte del sistema de códigos postales, es así que uno de los temas tratados fue "Una dirección para el mundo, una dirección para cada uno";
+
+Que, la Directora Ejecutiva de la Agencia Nacional Postal, con oficio N° ANP-DE-2013-0037-OF, de 23 de enero de 2013, remite al Ministerio de Telecomunicaciones y de la Sociedad de la Información, la última versión del Documento Técnico del Código Postal, en el cual se detalla la metodología empleada en el establecimiento de zonas postales y las fuentes de la cartografía utilizadas como insumos para el proyecto “Sistema Postal del Ecuador”;
+
+Que, mediante Informe Técnico, de 11 de marzo de 2013, suscrito por el Subsecretario de Asuntos Postales y Registro Civil, la Directora de Políticas de Asuntos Postales y Registro Civil y el Especialista de Telecomunicaciones 3 de la Dirección de Políticas de Asuntos Postales y Registro Civil, realizan las siguientes recomendaciones: “(…) poner en conocimiento del Coordinador General Jurídico del Ministerio de Telecomunicaciones y de la Sociedad de la Información, el presente informe técnico de zonificación y cartografía a fin de que el mismo forme parte como anexo al Acuerdo Ministerial para la ADMINISTRACIÓN DEL SISTEMA CÓDIGO POSTAL DEL ECUADOR. El mismo que será susceptible de modificación de acuerdo a las circunstancias.- No obstante, se ha cumplido a nivel de la Subsecretaría de Asuntos Postales y Registro Civil con la revisión de la IMPLANTACIÓN DEL SISTEMA CÓDIGO POSTAL DEL ECUADOR, y técnicamente procede, ante lo cual esta Subsecretaría recomienda al señor Ministro la aprobación de la ADMINISTRACIÓN DEL SISTEMA CÓDIGO POSTAL DEL ECUADOR (…)”;
+
+Que, mediante Informe Técnico, de 7 de junio de 2013, suscrito por la Subsecretaria de Asuntos Postales y Registro Civil la Directora de Políticas de Asuntos Postales y Registro Civil y el Analista de la Dirección de Seguimiento y Evaluación de Empresas Postales y Registro Civil, recomiendan: “…se continúe con el procedimiento que permita elevar a nivel de Acuerdo Ministerial el proyecto Código Postal Ecuatoriano, debido a que han sido efectuadas las acciones técnicas del caso y absueltas cada una de las consultas efectuadas en su momento a la Agencia Nacional Postal; así mismo, concluyen: “En lo que respecta a ésta Subsecretaría se acoge el texto con inclusión sugerida por la autoridad, toda vez que está definida las competencias de la ANP como la reguladora del sector y compete a esta entidad la administración del sistema.”;
+
+Que, el contar con un sistema de código postal es una condición básica para la implantación de las políticas públicas relacionadas con la masificación y difusión en todo el territorio nacional del comercio electrónico, así como el adecuado uso de servicios postales, que lleva a cabo el Ministerio de Telecomunicaciones y de la Sociedad de la Información, con el objetivo de impulsar y fortalecer la inclusión social y económica en todo el país; y, En ejercicio de sus atribuciones,
+
+Acuerda:
