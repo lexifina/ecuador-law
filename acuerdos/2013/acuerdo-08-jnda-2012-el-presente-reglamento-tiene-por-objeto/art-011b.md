@@ -1,0 +1,1 @@
+Art. 11 del presente Reglamento, por lo que se considerarán como horas suplementarias, las que se laboran conforme a la planificación conocida por la Autoridad Nominadora, y serán hasta por cuatro horas, en un total de sesenta horas al mes.
