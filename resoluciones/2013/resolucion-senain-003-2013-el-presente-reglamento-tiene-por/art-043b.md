@@ -1,0 +1,1 @@
+Artículo 43 literales d) y e) y Artículo 44 de la LOSEP, se respetarán las garantías del debido proceso y el derecho a la defensa conforme lo determina la Constitución de la República y en aplicación del procedimiento que establece la Sección 3ª del Capítulo V del reglamento General de la LOSEP.
