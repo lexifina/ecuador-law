@@ -1,0 +1,1 @@
+Art. 19-a.- A más del Art. 13 descrito anteriormente, otra forma de cobro será emitiendo un título anual por separado por este servicio, considerando la sumatoria de todos los meses del año como describe la Distribución geográfica para el pago de alcantarillado.
