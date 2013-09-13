@@ -1,0 +1,1 @@
+Art. 2.- De la ejecución de la presente Resolución No. SPTMF 135/13, “MATRIZ DE SEGURIDAD PARA EL INGRESO, ATRAQUE y DESATRAQUE DE NAVES” en el Puerto Marítimo “Simón Bolívar”, se encargarán la Dirección de Puertos de la Subsecretaría de Puertos y Transporte Marítimo y Fluvial, la Capitanía de Puerto de Guayaquil y la Autoridad Portuaria de Guayaquil.
