@@ -1,0 +1,67 @@
+SUBSECRETARÍA DE LA CALIDAD
+
+Considerando:
+
+Que el número 6, del artículo 83 de la Constitución de la República del Ecuador, regula como deberes y responsabilidades de las ecuatorianas y ecuatorianos el de "respetar los derechos de la naturaleza, preservar un ambiente sano y utilizar los recursos naturales de modo racional, sustentable y sostenible.";
+
+Que el artículo 14 de la Constitución de la República del Ecuador determina que se "reconoce el derecho de la población a vivir en un ambiente sano y ecológicamente equilibrado…”;
+
+Que el mismo artículo 14 de la Constitución de la República del Ecuador declara de interés público "la preservación del ambiente, la conservación de los ecosistemas, la biodiversidad y la integridad del patrimonio genético del país, la prevención del daño ambiental...";
+
+Que el artículo 15 de la Constitución de la República del Ecuador norma que "el Estado promoverá, en el sector público y privado, el uso de tecnologías ambientalmente limpias y de energías alternativas no contaminantes y de bajo impacto.";
+
+Que el artículo 30 de la Constitución de la República del Ecuador establece que "las personas tienen derecho a un hábitat seguro y saludable";
+
+Que según lo establece la misma norma suprema en su Art. 32, “la salud es un derecho que garantiza el Estado, cuya realización se vincula al ejercicio de otros derechos, entre ellos el derecho al agua, la alimentación, la educación, la cultura física, el trabajo, la seguridad social, los ambientes sanos y otros que sustentan el buen vivir.”
+
+Que en el numeral 2 del Art. 397 de la Carta Magna se manifiesta que: … “para garantizar el derecho individual y colectivo a vivir en un ambiente sano y ecológicamente equilibrado, el Estado se compromete a: establecer mecanismos efectivos de prevención y control de la contaminación ambiental…”;
+
+Que de conformidad con lo señalado en el Artículo 25 de la Declaración Universal de los Derechos Humanos, “Toda persona tiene derecho a un nivel de vida adecuado que le asegure, así como a su familia, la salud y el bienestar, y en especial la alimentación, el vestido, la vivienda…” artículo relacionado directamente con el derecho al buen vivir señalado en nuestra constitución.
+
+Que uno de los principios fundamentales del Acuerdo OTC es la armonización, principio que se establece en el Art. 3 numeral 3 del Protocolo de Adhesión de la República del Ecuador al Acuerdo de la Organización Mundial del Comercio, – OMC, que dice: “ Los Miembros podrán establecer o mantener medidas sanitarias o fitosanitarias que representen un nivel de protección sanitaria o fitosanitaria más elevado que el que se lograría mediante medidas basadas en las normas, directrices o recomendaciones internacionales pertinentes, si existe una justificación científica o si ello es consecuencia del nivel de protección sanitaria o fitosanitaria que el Miembro de que se trate determine adecuado de conformidad con las disposiciones pertinentes…Los Miembros no tienen que utilizar una norma internacional si la consideran inefectiva o inadecuada para lograr su objetivo. Son libres de establecer normas al nivel que consideren adecuado, pero deben poder justificar sus decisiones si otro Miembro les pide que lo haga.”.
+
+Que los Acuerdos de la OMC no son ajenos a las cuestiones sanitarias, es más, las preocupaciones que afectan a la salud tienen prioridad sobre las que atañen al comercio, por lo tanto, el Protocolo de Adhesión de la República del Ecuador al Acuerdo por el que se establece la Organización Mundial del Comercio - OMC, publicado en el Suplemento del 2, numeral 1 respecto a los derechos y obligaciones básicas de los Miembros dice: “Los Miembros tienen derecho a adoptar las medidas sanitarias y fitosanitarias necesarias para proteger la salud y la vida de las personas y de los animales o para preservar los vegetales…”
+
+Que el Protocolo de Adhesión de la República del Ecuador al Acuerdo por el que se establece la Organización Mundial del Comercio, - OMC, se publicó en el Suplemento del que la medida sanitaria o fitosanitaria es: “Toda medida aplicada:…b) para proteger la vida y la salud de las personas y de los animales en el territorio del Miembro de los riesgos resultantes de la presencia de aditivos, contaminantes, toxinas u organismos patógenos en los productos alimenticios, las bebidas o los piensos;…”
+
+Que el Pacto de Derechos Económicos, Sociales, Culturales, Civiles Políticos publicado en el Registro Oficial 101, Decreto Ejecutivo 37 publicada en 24-ene- 1969, establece en su numeral 1 que “Los Estados Partes en el presente Pacto reconocen el derecho de toda persona a un nivel de vida adecuado para sí y su familia, incluso alimentación, vestido y vivienda adecuados, y a una mejora continua de las condiciones de existencia… 2. Los Estados Partes en el presente Pacto, reconociendo el derecho fundamental de toda persona a estar protegida contra el hambre, adoptarán, individualmente y mediante la cooperación internacional, las medidas, incluidos los programas concretos, que se necesitan para: a) Mejorar los métodos de producción, conservación y distribución de alimentos mediante la plena utilización de los conocimientos técnicos y científicos, la divulgación de principios sobre nutrición y el perfeccionamiento o la reforma de los regímenes agrarios de modo que se logren la explotación y la utilización más eficaces de las riquezas naturales;…”
+
+Que a través de Ley Orgánica de la Salud del Ecuador publicada en el Registro Oficial- Suplemento # 423 del 22 de diciembre del 2006, en su Art 7 literal c, el Estado otorga a toda persona, sin discriminación por motivo alguno el derecho a: “vivir en un ambiente sano, ecológicamente equilibrado y libre de contaminación…”;
+
+Que conforme lo establece el inciso segundo del Art. 95 de la Ley Orgánica de la Salud del Ecuador: “El Estado a través de los organismos competentes y el sector privado está obligado a proporcionar a la población, información adecuada y veraz respecto del impacto ambiental y sus consecuencias para la salud individual y colectiva.”;
+
+Que de acuerdo con el numeral 1 y 2 respectivamente del
+
+Art. 4 de la Ley Orgánica de Defensa del Consumidor “Son derechos fundamentales del consumidor, a más de los establecidos en la Constitución Política de la República, tratados o convenios internacionales, legislación interna, principios generales del derecho y costumbre mercantil…” el “Derecho a la protección de la vida, salud y seguridad en el consumo de bienes y servicios, así como a la satisfacción de las necesidades fundamentales y el acceso a los servicios básicos…”. “Derecho a que proveedores públicos y privados oferten bienes y servicios competitivos de óptima calidad, y elegirlos con libertad…”;
+
+Del mismo modo que en el numeral 7 del Art. 4 de la Ley citada en el párrafo anterior menciona que son derechos fundamentales del consumidor: el “derecho a la educación del consumidor, orientada al fomento del consumo responsable y a la difusión adecuada de sus derechos.”;
+
+Que el Ecuador forma parte del “Acuerdo de Complementación Económica suscrito entre los Gobiernos de la República Argentina, de la República Federativa del Brasil, de la República del Paraguay y de la República Oriental del Uruguay, Estados Partes del MERCOSUR y los Gobiernos de la República de Colombia, de la República del Ecuador y de la República Bolivariana de Venezuela, Países Miembros de la Comunidad Andina (ACE Nº 59)” suscrito en Montevideo el 18 de octubre del 2004; en base al cual se expidió la Resolución MERCOSUR/GMC/RES. Nº 87/93 que expide la “Lista positiva de polimeros y resinas para envases y equipamiento”, y establece los requisitos mínimos para la fabricación de envases y equipamientos plásticos destinados a entrar en contacto con alimentos que se comercialicen entre los Estados Partes del MERCOSUR;
+
+Que en el ESTUDIO FAO ALIMENTACIÓN Y NUTRICIÓN 76 titulado “Garantía de la Inocuidad y Calidad de los Alimentos:
+
+Directrices para el Fortalecimiento de los Sistemas Nacionales de Control de los Alimentos”, publicado por la Organización Mundial Para De La Salud, Organización De Las Naciones Unidas La Agricultura y La Alimentación en Roma, 2003 se dice:
+
+“por el control de alimentos se entiende:… actividad reguladora obligatoria de cumplimiento realizada por las autoridades nacionales o locales para proteger al consumidor y garantizar que todos los alimentos, durante su producción, manipulación, almacenamiento, elaboración y distribución sean inocuos, sanos y aptos para el consumo humano, cumplan los requisitos de inocuidad y calidad y estén etiquetados de forma objetiva y precisa, de acuerdo con las disposiciones de la ley”.
+
+Que en la misma publicación se expone que: “la responsabilidad máxima del control de los alimentos es imponer las leyes alimentarias de protección al consumidor frente a alimentos peligrosos, impuros y fraudulentamente presentados, prohibiendo la venta de alimentos que no tienen la naturaleza, sustancia o calidad exigidas por el comprador...”;
+
+Que para proteger la vida y salud de las personas es necesario que los fabricantes y comercializadores de los productos de plástico destinados a estar en contacto con los alimentos apliquen obligatoriamente las buenas prácticas de fabricación de materiales y objetos destinados a entrar en contacto con alimentos, con el objeto de que no transfieran sus componentes a los alimentos en cantidades que puedan representar un peligro para la salud humana, provocar una modificación inaceptable de la composición de los alimentos, o provocar una alteración de las características organolépticas de éstos.
+
+Que mediante Ley No. 2007-76, publicada en el 2007, reformada en la Novena Disposición Reformatoria del Código Orgánico de la Producción, Comercio e Inversiones, publicado en el Registro Oficial Suplemento No. 351 de 29 de diciembre de 2010, constituye el Sistema Ecuatoriano de la Calidad, que tiene como objetivo establecer el marco jurídico destinado a: “i) Regular los principios, políticas y entidades relacionados con las actividades vinculadas con la evaluación de la conformidad, que facilite el cumplimiento de los compromisos internacionales en esta materia; ii) Garantizar el cumplimiento de los derechos ciudadanos relacionados con la seguridad, la protección de la vida y la salud humana, animal y vegetal, la preservación del medio ambiente, la protección del consumidor contra prácticas engañosas y la corrección y sanción de estas prácticas; y, iii) Promover e incentivar la cultura de la calidad y el mejoramiento de la competitividad en la sociedad ecuatoriana”;
+
+Que el Instituto Ecuatoriano de Normalización - INEN, de acuerdo a las funciones determinadas en el Artículo 15, literal b) de la Ley No. 2007-76 del Sistema Ecuatoriano de la Calidad, reformada en la Novena
+
+Disposición Reformatoria del Código Orgánico de la Producción, Comercio e Inversiones publicado en el Registro Oficial Suplemento No. 351 de 29 de diciembre de 2010, y siguiendo el trámite reglamentario establecido en el
+
+Artículo 29 inciso primero de la misma Ley, en donde manifiesta que:“La reglamentación técnica comprende la elaboración, adopción y aplicación de reglamentos técnicos necesarios para precautelar los objetivos relacionados con la seguridad, la salud de la vida humana, animal y vegetal, la preservación del medio ambiente y la protección del consumidor contra prácticas engañosas” ha formulado el proyecto de Reglamento Técnico Ecuatoriano PRTE INEN 100 “Materiales y artículos plásticos destinados a estar en contacto con los alimentos”.
+
+Que en función de los argumentos anteriormente mencionados y, en conformidad con el Artículo 2, numeral 2.10 del Acuerdo de Obstáculos Técnicos al Comercio de la OMC y el Artículo 16 de la Decisión 562 de la Comisión de la Comunidad Andina, CAN, se debe proceder a la OFICIALIZACIÓN con el carácter de obligatorioemergente del presente reglamento técnico, mediante su publicación en el Registro Oficial y, su posterior notificación a la CAN y OMC;
+
+Que mediante Informe Técnico contenido en la Matriz de Revisión No. REG-012, de 24 de octubre de 2013, se sugirió proceder a la aprobación y oficialización del reglamento materia de esta resolución, el cual recomienda aprobar y oficializar con el carácter de OBLIGATORIO- EMERGENTE el reglamento técnico ecuatoriano RTE INEN 100 “MATERIALES Y ARTÍCULOS PLÁSTICOS DESTINADOS A ESTAR EN CONTACTO CON LOS ALIMENTOS”;
+
+Que de conformidad con la Ley del Sistema Ecuatoriano de la Calidad y su Reglamento General, el Ministerio de Industrias y Productividad, es la institución rectora del Sistema Ecuatoriano de la Calidad, en consecuencia, es competente para aprobar y oficializar el reglamento técnico ecuatoriano RTE INEN 100 “MATERIALES Y ARTÍCULOS PLÁSTICOS DESTINADOS A ESTAR EN CONTACTO CON LOS ALIMENTOS”;
+
+Que mediante Acuerdo Ministerial No. 11 446 del 25 de noviembre de 2011, publicado en el Registro Oficial No. 599 del 19 de diciembre de 2011, el Ministro de Industrias y Productividad delega a la Subsecretaria de la Calidad la facultad de aprobar y oficializar los proyectos de normas o reglamentos técnicos y procedimientos de evaluación de la conformidad propuestos por el INEN en el ámbito de su competencia, de conformidad con lo previsto en la Ley del Sistema Ecuatoriano de la Calidad y en su Reglamento General; y, En ejercicio de las facultades que le concede la Ley,
+
+Resuelve:
