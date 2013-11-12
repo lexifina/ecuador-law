@@ -1,0 +1,27 @@
+SUBSECRETARÍA DE LA CALIDAD
+
+Considerando:
+
+Que de conformidad con lo dispuesto en el Artículo 52 de la Constitución de la República del Ecuador, “Las personas tienen derecho a disponer de bienes y servicios de óptima calidad y a elegirlos con libertad, así como a una información precisa y no engañosa sobre su contenido y características”;
+
+Que mediante Ley No. 2007-76, publicada en el de 2007, se establece el Sistema Ecuatoriano de la Calidad, que tiene como objetivo establecer el marco jurídico destinado a: “i) Regular los principios, políticas y entidades relacionados con las actividades vinculadas con la evaluación de la conformidad, que facilite el cumplimiento de los compromisos internacionales en esta materia; ii) Garantizar el cumplimiento de los derechos ciudadanos relacionados con la seguridad, la protección de la vida y la salud humana, animal y vegetal, la preservación del medio ambiente, la protección del consumidor contra prácticas engañosas y la corrección y sanción de estas prácticas; y, iii) Promover e incentivar la cultura de la calidad y el mejoramiento de la competitividad en la sociedad ecuatoriana”;
+
+Que mediante Ley No. 2007-76, publicada en el de 2007, se expide la Ley del sistema Ecuatoriano de la Calidad, que en su Artículo 17, literla f), se establece que en relación con el INEN, correspondiente al Ministerio de Industrias y Productividad aprobar las propuestas de normas o reglamentos técnicos y procedimientos de evaluación de la conformidad, en el ámbito de su competencia.
+
+Que mediante ley No. 2007-76, publicada en el Suplemento de Registro No. 26 del 22 de febrero de 2007, se expide la Ley del Sistema Ecuatoriano de la Calidad, que en su Artículo 15 literal b), se establece que es función del INEN “formular, en sus áreas de competencia, luego de los análisis técnicos respectivos, las propuestas de normas, reglamentos técnicos y procedimientos de evaluación de la conformidad, los planes de trabajo, así como las propuestas de las normas y procedimientos metrológicos” y “h) homologar, adoptar las normas internacionales”;
+
+Que mediante Decreto Ejecutivo No. 756 del 6 de mayo de 2011, publicado en el Suplemento del Registro Oficial No. 450 del 17 de mayo de 2011, se expide el Reglamento General a la Ley del Sistema Ecuatoriano de la Calidad, que en su Artículo 30, establece que “para el normal cumplimiento de sus funciones, el INEN elaborará y aplicará los instructivos de funcionamiento necesarios”, y de acuerdo a su Artículo 32, establece que “para el estudio, formulación y expedición de normas, reglamentos técnicos, procedimientos de evaluación de la conformidad y procedimientos metrológicos, el INEN elaborará la normativa pertinente, misma que se ajustará a recomendaciones y orientaciones internacionales”;
+
+Que mediante Resolución No. 2012-090, la directora General del instituto ecuatoriano de Normalización INEN, resuelve adoptar las normas, Directrices, Guías y Códigos de Prácticas alimentarias del Codex Alimentarius como Normas Técnicas Ecuatorianas;
+
+Que en su elaboración se ha seguido el trámite reglamentario;
+
+Que mediante Informes Técnicos contenidos en las Matrices de Revisión Nros. CDX-0013 y CDX 0014 de fecha 09 de octubre de 2013, se sugirió proceder a la aprobación y oficialización de los códigos ecuatorianos:
+
+CPE INEN CODEX CAC/GL 3CPE INEN CODEX CAC/GL ORIENTACIONES PARA UNA EVALUACIÓN SENCILLA DE LA INGESTA DE ADITIVOS ALIMENTARIOS (CPE INEN CODEX CAC/GL 3-1989,IDT); CPE INEN CODEX CAC/GL 19 PRINCIPIOS Y DIRECTRICES PARA EL INTERCAMBIO DE INFORMACION EN SITUACIONES DE EMERGENCIA RELACIONADAS CON LA INOCUIDAD DE LOS ALIMENTOS.(CAC/GL 19-1995,IDT);
+
+CPE INEN CODEX CAC/GL PRINCIPIOS PARA EL ESTABLECIMIENTO Y LA APLICACIÓN DE CRITERIOS MICROBIOLÓGICOS A LOS ALIMENTOS (CAC/GL 21-1997,IDT); CPE INEN CODEX CAC/GL 30 PRINCIPIOS Y DIRECTRICES PARA LA APLICACIÓN DE LA EVALUACIÓN DE RIESGOS MICROBIOLÓGICOS (CAC/GL 1999,IDT); CPE INEN CODEX CAC/GL 32 DIREC- TRICES PARA LA PRODUCCIÓN, ELABORACIÓN, ETIQUETADO Y COMERCIALIZACIÓN DE ALIMENTOS PRODUCIDOS ORGÁNICAMENTE (CODEX CAC/GL 32:1999,IDT); CPE INEN CODEX CAC/GL 53 CODIGO DE PRACTICAS DE HIGIENE PARA LAS FRUTAS Y HORTALIZAS FRESCAS (CODEX CAC/RCP 53-2003,IDT); CPE INEN CODEX CAC/GL 56 CÓDIGO DE PRACTICAS PARA LA PREVENCION Y REDUCCION DE LA PRESENCIA DE PLOMO EN LOS ALIMENTOS(CAC/RCP 2004,IDT); CPE INEN CODEX CAC/GL 60 CODIGO DE PRACTICA PARA LA PREVENCIÓN Y REDUCCIÓN DE LA CONTAMINACIÓN DE ESTAÑO EN LOS ALIMENTOS (CAC/RCP 60-2005,IDT); CPE INEN CODEX CAC/GL 68 CÓDIGO DE PRÁCTICAS PARA REDUCIR LA CONTAMINACIÓN POR HIDROCARBUROS AROMÁTICOS POLICÍCLICOS (HAP) EN LOS ALIMENTOS PRODUCIDOS POR PROCEDIMIENTOS DE AHUMADO Y SECADO DIRECTO (CODEX CAC/RCP 68:2009,IDT) CPE INEN CODEX CAC/GL 69 CÓDIGO DE PRACTICAS PARA PEVENIR Y REDUCIR LA CONTAMINACIÓN DE ACRATOXINA A EN EL CAFÉ (CODEX CAD/RCP 69- 2009,IDT).
+
+Que mediante Acuerdo Ministerial No. 11446 del 25 de noviembre de 2011, publicado en el Registro Oficial No. 599 del 19 de diciembre de 2011, la Ministra de Industrias y Productividad delega a la Subsecretaria de la Calidad la facultad de aprobar y oficializar las propuestas de normas o reglamentos técnicos y procedimientos de evaluación de la conformidad propuestos por el INEN, en el ámbito de su competencia, de conformidad con lo previsto en la Ley del Sistema Ecuatoriano de la Calidad y en su reglamento general; y, En ejercicio de las facultades que le concede la Ley.
+
+Resuelve:
