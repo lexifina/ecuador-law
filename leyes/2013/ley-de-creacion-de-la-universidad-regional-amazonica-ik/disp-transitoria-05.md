@@ -1,0 +1,1 @@
+QUINTA.- La transferencia de los bienes y recursos que sustentaron la propuesta técnico-académica para la creación de la Universidad Regional Amazónica IKIAM, deberá efectuarse en los plazos y de conformidad a los procedimientos establecidos en la Ley Orgánica de Educación Superior, y demás normas legales y reglamentarias aplicables.
