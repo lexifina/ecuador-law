@@ -1,0 +1,1 @@
+TERCERA.- La Comisión Gestora en el plazo máximo de noventa (90) días a partir de su conformación, iniciará los trámites legales y reglamentarios necesarios para la aprobación del Estatuto de la Universidad de las Artes, así como de las carreras y programas que conforman su oferta académica inicial.
