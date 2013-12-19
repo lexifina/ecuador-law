@@ -1,0 +1,1 @@
+SEXTA.- Durante el primer quinquenio, la Universidad Nacional de Educación participará del FOPEDEUPO sin menoscabo, en valores absolutos, de los fondos que perciban las universidades y escuelas politécnicas.
