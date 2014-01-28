@@ -1,0 +1,1 @@
+PRIMERA.- El cobro de la Contribución especial de mejoras durante los primeros cinco años no podrá exceder de sesenta dólares anuales, la diferencia que no se recaude durante este periodo se prorrateará para los últimos diez años.
