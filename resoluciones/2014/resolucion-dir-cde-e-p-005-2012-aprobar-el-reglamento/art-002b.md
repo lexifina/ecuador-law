@@ -1,0 +1,1 @@
+Art. 2.- Deróguese las Resolución No. DIR-CDE E.P.-007- 2010 del 02 de Julio del 2010, Resolución No. DIR-CDE E.P.-0016-2011 de 24 de enero de 2011, Resolución No. DIR-CDE E.P.-0024-2011 de 24 de junio de 2011, Resolución No. DIR-CDE EP-0026-2011 de 16 de agosto de 2011 y todas aquellas disposiciones que se contrapongan a la presente resolución.
