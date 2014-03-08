@@ -1,0 +1,1 @@
+Art. 5.- Inclusión e integración.- Las instituciones educativas debidamente autorizadas para brindar el nivel de educación inicial recibirán a los niños y niñas, independientemente de sus condiciones físicas, visuales, auditivas e intelectuales; propiciarán la inclusión para su desarrollo integral, realizarán las adaptaciones curriculares y brindarán los apoyos pertinentes.
