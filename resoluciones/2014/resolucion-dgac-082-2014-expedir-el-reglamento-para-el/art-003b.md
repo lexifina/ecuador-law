@@ -1,0 +1,1 @@
+Art. 3 .- Prohibición de discriminación.- La admisión en el aeropuerto deberá realizarse con estricta sujeción a lo dispuesto en el ordenamiento jurídico vigente, asegurando la igualdad y el libre acceso, evitando la discriminación de cualquier naturaleza en el uso de los servicios e instalaciones aeroportuarias.
