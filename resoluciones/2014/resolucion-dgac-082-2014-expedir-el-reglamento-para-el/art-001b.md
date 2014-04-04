@@ -1,0 +1,3 @@
+Art. 1.- AMBITO DE APLICACION.- Las normas establecidas en este reglamento para aplicación a toda persona natural, jurídica, pública o privada, que desarrolle actividades en el aeropuerto, que ingrese y haga uso de las instalaciones aeroportuarias, de los servicios brindados en el aeropuerto, que tenga cualquier tipo de relación directa o indirecta con la actividad aeronáutica; quedan sujetas a su cumplimiento así como a las demás disposiciones que dicte la Dirección General de Aviación Civil y el Administrador de Aeropuerto dentro del marco de sus respectivas competencias.
+
+El ámbito de aplicación se extiende a todos los aeropuertos del país, en el marco de las disposiciones de la Codificación de la Ley de Aviación y Código Aeronáutico.
