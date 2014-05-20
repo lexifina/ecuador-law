@@ -1,0 +1,1 @@
+OCTAVA.- Todas las autorizaciones que se encuentren en trámite ante la Superintendencia de Compañías y Valores deberán observar las normas vigentes al momento de su presentación ante el órgano de control.

@@ -1,0 +1,1 @@
+SEGUNDA.- La Junta de Regulación del Mercado de Valores, en un plazo de hasta 180 días, deberá ratificar las nomas expedidas por el Consejo Nacional de Valores en lo que no se oponga a esta reforma, y expedir las normas necesarias para la aplicación de la reforma a la Ley de Mercado de Valores.

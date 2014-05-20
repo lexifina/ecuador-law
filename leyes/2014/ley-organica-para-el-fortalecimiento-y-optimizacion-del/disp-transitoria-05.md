@@ -1,0 +1,1 @@
+QUINTA.- Una vez que las corporaciones civiles se trasformen en sociedades anónimas tendrán 90 días para solicitar su autorización de funcionamiento a la Superintendencia de Compañías, Las bolsas de valores que no hubieren dado cumplimiento a lo establecido en esta disposición entrarán en estado de disolución y liquidación.
