@@ -1,0 +1,1 @@
+ARTICULO 2.- Salvo lo dispuesto en el artículo precedente, los demás términos y condiciones del Acuerdo No. 075/2013, de 15 de noviembre del 2013, modificado con Acuerdo No. 03/2014, de 28 de febrero del 2014, se mantienen vigentes y sin ninguna modificación.
