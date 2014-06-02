@@ -1,0 +1,1 @@
+Artículo 2.- Salvo lo dispuesto en el artículo antes mencionado, los demás términos y condiciones de los Acuerdos No. 068/2011 de 12 de diciembre de 2011 y Acuerdo No. 052/2013 de fecha 07 de agosto de 2013, se mantienen vigentes en las mismas condiciones y sin ninguna modificación; se deja sin efecto el Acuerdo No. 026/2012 de 27 de agosto del 2012.
