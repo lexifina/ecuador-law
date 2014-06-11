@@ -1,0 +1,1 @@
+ARTICULO 2.- Salvo lo dispuesto en el artículo precedente, los demás términos y condiciones del Acuerdo No. 060/2009, de 16 de octubre de 2009, modificado con Acuerdos No. 029/2010, de 24 de marzo de 2010, No. 045/2012, de 26 de noviembre de 2012, No. 008/2013, de 04 de febrero de 2013 y No. 012/2013, de 28 de febrero de 2013, se mantienen vigentes y sin ninguna modificación.
