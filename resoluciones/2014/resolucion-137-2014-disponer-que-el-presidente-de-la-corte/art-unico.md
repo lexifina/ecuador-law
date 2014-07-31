@@ -1,0 +1,1 @@
+Artículo Único.- Disponer que el Presidente de la Corte Provincial de Justicia de Santa Elena, integre de forma permanente la Sala Única Multicompetente de la Corte Provincial de Justicia de Santa Elena, de conformidad con lo que establece el artículo 212 del Código Orgánico de la Función Judicial y la Resolución 030-2014, expedida por el Pleno del Consejo de la Judicatura.
