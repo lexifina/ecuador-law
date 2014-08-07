@@ -1,0 +1,1 @@
+Art. 46.- La imposición de las multas y su pago no exonerará al usuario de la indemnización de daños y perjuicios que deba reconocer a favor del Gobierno Autónomo Descentralizado Municipal de Santa Ana de Cotacachi, o de terceros y de las responsabilidades de carácter penal a que hubiere lugar.
