@@ -1,0 +1,1 @@
+ARTICULO 6.- “La aerolínea” otorgará a la Dirección General de Aviación Civil un cupo de carga de hasta 5.000 kilogramos anuales para ser utilizados en el transporte de efectos directamente vinculados con el desarrollo de la actividad aeronáutica del Ecuador, el mismo que podrá ser acumulado por dos años.
