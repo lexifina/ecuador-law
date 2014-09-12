@@ -1,0 +1,1 @@
+Sexta.- Publicidad sistemas auxiliares de pago. El Banco Central del Ecuador, en un plazo máximo de ciento ochenta (180) días a partir de la vigencia de este Código, publicará en un diario de circulación nacional y en la página web institucional, las entidades autorizadas para operar como sistemas auxiliares de pago, así como las que se encuentran en proceso de autorización.
