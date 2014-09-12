@@ -1,0 +1,1 @@
+Quinta.- Autorización de los sistemas auxiliares de pago. En un plazo máximo de noventa (90) días a partir de la vigencia de este Código, las entidades que vienen operando como sistemas auxiliares de pago, deberán solicitar al Banco Central del Ecuador la autorización respectiva para continuar operando, de acuerdo con lo dispuesto en el presente Código.
