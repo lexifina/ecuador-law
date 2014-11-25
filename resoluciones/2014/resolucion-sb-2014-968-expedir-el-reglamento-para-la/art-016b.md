@@ -1,0 +1,1 @@
+PRIMERA.- Las disposiciones previstas en la presente resolución, son aplicables para todas las entidades y los usuarios de los sistemas financiero público, financiero privado, de seguridad social; y, del Sistema de Seguros Privados con la salvedad prevista en la disposición transitoria segunda de esta resolución.

@@ -1,0 +1,1 @@
+TERCERA.- Los servidores de las diversas áreas administrativas, se abstendrán de emitir pronunciamientos sobre la sustanciación del trámite del expediente del reclamo y/o recurso respectivo, bajo prevenciones disciplinarias.

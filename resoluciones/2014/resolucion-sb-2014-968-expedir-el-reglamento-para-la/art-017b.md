@@ -1,0 +1,1 @@
+SEGUNDA.- Los actos expedidos por la Superintendencia de Bancos gozan de la presunción de legalidad, y su ejecución no se suspenderá por la interposición, admisión a trámite ni sustanciación de reclamos o recursos en sede administrativa.
