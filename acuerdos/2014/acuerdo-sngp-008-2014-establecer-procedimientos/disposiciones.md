@@ -1,0 +1,31 @@
+DISPOSICIONES GENERALES
+
+PRIMERA.- Conservación de la historia de las organizaciones sociales.- Los expedientes de organizaciones antiguas que hubieren sido transferidos desde las instituciones del Ejecutivo a la Superintendencia de Economía Popular y Solidaria formarán parte del nuevo expediente de la organización surgido de su adecuación y sujeción a la Ley Orgánica de la Economía Popular y Solidaria y del Sector Financiero Popular y Solidario y su Reglamento. No se exigirá la disolución de la organización original a fin de respetar y conservar su historia.
+
+SEGUNDA.- Interés legítimo.- La inclusión de miembros y los reclamos por el respeto a los derechos de quienes integran las organizaciones sociales, sobre la base del numeral 10 del Artículo 7 del Decreto Ejecutivo No. 16, promulgado en el Registro Oficial Suplemento No. 19 del 20 de junio de 2013, se tramitarán con la comprobación de la existencia del interés legítimo de participar en ellas, mediante la presentación de los documentos que acrediten: tratándose de organizaciones territoriales o únicas en su territorio, la pertenencia del interesado al territorio en cuestión, que pueden ser escrituras de inmuebles, contratos de arrendamiento, o similares; y, tratándose de organizaciones laborales, institucionales, gremiales, o profesionales específicas, únicas en su territorio, los documentos que acrediten la calidad laboral, institucional, gremial o profesional específica, que pueden ser títulos, credenciales, contratos o similares.
+
+TERCERA.- Instructivos y requisitos.- Los instructivos y requisitos que regulen a nivel interno, en las instituciones competentes del Estado, el otorgamiento de personalidad jurídica, aprobación de estatutos, inscripción de directivas, así como exclusión e inclusión de miembros, deberán guardar estricto apego a lo dispuesto en el Decreto Ejecutivo No. 16 publicado en el Registro Oficial Suplemento No. 19 del 20 de junio de 2013. No se solicitarán requisitos adicionales a las organizaciones sociales según lo dispone la Quinta Disposición Transitoria del Decreto Ejecutivo No. 16. En el caso de que se estime necesario, se realizará la consulta previa y se requerirá la aprobación de la Secretaría Nacional de Gestión de la Política bajo cuya competencia está establecer requisitos y procedimientos que deben cumplir las organizaciones sociales y las instituciones del Estado según lo dispone el Artículo 11 del mismo Reglamento.
+
+CUARTA.- Consultas y controversias.- La Secretaría Nacional de Gestión de la Política, como rectora del SUIOS, tiene a su cargo de acuerdo con el Artículo 11 del Decreto Ejecutivo No. 16 publicado en el Registro Oficial Suplemento No. 19 del 20 de junio de 2013, establecer requisitos y procedimientos que deben cumplir las organizaciones sociales y las instituciones del Estado que tengan competencia para otorgar personalidad jurídica, por tanto absolverá consultas relacionadas con estos temas y resolverá los conflictos que puedan producirse en este marco, a través de la Dirección del RUOS.
+
+DISPOSICIONES TRANSITORIAS
+
+PRIMERA.- Certificados provisionales.- En el caso de que se requiera la inscripción de una nueva directiva habiendo fenecido la directiva anterior, mientras esté en implementación y hasta que la Plataforma Interinstitucional se encuentre en pleno funcionamiento la Dirección Nacional de Registro Único de Organizaciones de la Sociedad Civil de la Secretaría Nacional de Gestión de la Política emitirá Certificados Provisionales de Registro, mismo que tendrá validez únicamente hasta la conclusión del trámite de inscripción, a fin de que las organizaciones sociales, instituciones públicas y privadas den cumplimiento a las disposiciones en las cuales se exige la presentación del certificado del RUOS.
+
+Al encontrarse vigente la directiva, la organización realizará el procedimiento de registro en el RUOS, luego de lo cual, realizará cualquier otro trámite como son la inclusión o exclusión de miembros o reformas de estatuto, con el Certificado actualizado del RUOS.
+
+SEGUNDA.- Expedientes transferidos antes de la fecha de expedición del presente acuerdo.- Los expedientes transferidos antes de la firma de este acuerdo y cuya gestión administrativa no se hubiere concluido hasta esta fecha se seguirá el procedimiento detallado a continuación:
+
+1. En un plazo de 30 días a partir de la expedición de este instructivo, previa la revisión correspondiente, las Instituciones del Estado firmarán todas las actas de entrega recepción de los expedientes que hubieren sido transferidos hasta esta fecha.
+
+2. En un plazo no mayor a 15 días a partir de la firma de las actas de entrega-recepción las Instituciones del Estado receptoras, es decir las que asumen, de acuerdo con sus competencias, la regulación de las organizaciones cuyos expedientes recibieron notificarán con dicha acta de entrega-recepción a las organizaciones.
+
+3. En el plazo de 45 días, a partir de la suscripción de este Acuerdo, todas las instituciones (emisoras) que transfirieron expedientes de organizaciones sociales, sin la correspondiente notificación motivada a las mismas, procederán a notificar a las organizaciones sociales cuyos expedientes fueron transferidos a otras instituciones o carteras de Estado, por el medio más efectivo y conveniente, con la notificación; y, en la forma que más rápidamente permita a las organizaciones conocer el destino de sus expedientes, con la indicación de la fecha en que se efectuó la transferencia, el nombre de la institución o ministerio receptor, el número de documento y cualquier otro detalle que resulte útil a la organización social para la ubicación de su expediente.
+
+DISPOSICIONES DEROGATORIAS Deróguense otras disposiciones generales y especiales que se opongan al presente acuerdo y al Decreto Ejecutivo No. 16, publicado en el Registro Oficial Suplemento No. 19, del 20 de junio de 2013.
+
+DISPOSICIÓN FINAL El presente acuerdo entrará en vigencia a partir de la fecha de su suscripción, sin perjuicio de su publicación en el Registro Oficial.
+
+Encárguese a la Subsecretaría de Coordinación con Actores Sociales y Políticos y a la Dirección del RUOS la implementación del presente Acuerdo.
+
+Dado en el Distrito Metropolitano de Quito, a los 27 días del mes de noviembre de 2014.
