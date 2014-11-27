@@ -1,0 +1,1 @@
+Artículo 1 de la Resolución 012/07 del Consejo Nacional de la Marina Mercante y Puertos.  Convención de las Naciones Unidas del Derecho de Mar.  Enmiendas al Convenio Internacional sobre Normas de Formación, Titulación y Guardia para la Gente de Mar STCW. 
