@@ -1,0 +1,1 @@
+Artículo único: Sustitúyase el texto del artículo 17 del Instructivo para la Gestión y Ejecución de los Compromisos de Cese en la Superintendencia de Control del Poder de Mercado, dada mediante Resolución No. SCPM-DS-062-2014, y suscrita el 19 de septiembre de 2014, por el siguiente texto:
