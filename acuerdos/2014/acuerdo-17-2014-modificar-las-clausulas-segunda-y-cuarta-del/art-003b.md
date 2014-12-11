@@ -1,0 +1,1 @@
+ARTICULO 3.- Salvo lo dispuesto en los artículos precedentes, los demás términos y condiciones del Acuerdo No. 062/2010, de 17 de septiembre de 2010, modificado con Acuerdo No. 037/2011, de 24 de junio de 2011, se mantienen vigentes y sin ninguna modificación.
