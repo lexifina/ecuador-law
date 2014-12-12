@@ -1,0 +1,3 @@
+Artículo 1.- Los montos máximos y mínimos que se podrán transaccionar en las cuentas de Dinero Electrónico de los Participantes del SDE.
+
+MÍNIMO MÁXIMO 9000 Segmento 5 20000 Segmento 4 100000 Segmento 3 500000 Segmento 2 1000000 Segmento 1 ilimitado ilimitado ilimitado ADMINISTRADOR DEL SDE PERSONA JURÍDICA O PERSONA NATURAL OBLIGADA A LLEVAR CONTABILIDAD MONTO TRANSACCIONAL MENSUAL USUARIO PERSONA NATURAL MACRO AGENTE Los detalles de transacción por cada caso de uso dentro de los rangos establecidos en esta Resolución serán definidos en el Reglamento de Participantes del SDE emitido por el Banco Central del Ecuador.
