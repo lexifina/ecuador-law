@@ -1,0 +1,1 @@
+ARTICULO 8.- “La aerolínea” deberá someterse a lo dispuesto en las Regulaciones Técnicas de Aviación Civil, Parte 129, que norma la operación de las compañías extranjeras y a lo que dispone el Artículo 110 de la Codifi cación del Código Aeronáutico.
