@@ -1,0 +1,1 @@
+Artículo 2.- El contenido del Instructivo para la Ejecución de Becas de Cooperación Internacional, Subprograma Zamorano, queda vigente y con pleno valor jurídico en todo lo no expresamente modificado por el presente instrumento.
