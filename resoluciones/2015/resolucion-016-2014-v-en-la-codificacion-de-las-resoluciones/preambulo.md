@@ -1,0 +1,23 @@
+LA JUNTA DE POLÍTICA Y REGULACIÓN
+
+Considerando:
+
+Que el artículo 132 numeral 6 de la Constitución de la República establece que se requerirá de ley para otorgar a los organismos públicos de control y regulación la facultad de expedir normas de carácter general en las materias propias de su competencia, sin que puedan alterar o innovar las disposiciones legales;
+
+Que el artículo 1 del Libro II Ley de Mercado de Valores del Código Orgánico Monetario y Financiero establece que dicha Ley tiene por objeto promover un mercado de valores organizado, integrado, eficaz y transparente, en el que la intermediación de valores sea competitiva, ordenada, equitativa y continua, como resultado de una información veraz, completa y oportuna; y que su ámbito de aplicación incluye, entre otros, a las Bolsas de Valores.
+
+La Ley en referencia determina como principios rectores del mercado de valores que orientan la actuación de la Junta de Política y Regulación Monetaria y Financiera, de la Superintendencia de Compañías y Valores y de los participantes del mercado de valores, entre otros, la transparencia y publicidad, y la información simétrica, clara, veraz, completa y oportuna;
+
+Que el artículo 9 numerales 1, 4, 6, 10, y 13 ibídem establece como atribuciones de la Junta de Política y Regulación Monetaria y Financiera dictar la política general del mercado de valores y regular su funcionamiento; expedir las normas complementarias y las resoluciones administrativas de carácter general necesarias para la aplicación de la Ley de Mercado de Valores; regular la creación y funcionamiento de las bolsas de valores y los servicios que presten; regular la oferta pública de valores que se oferta públicamente, así como el procedimiento para que la información que deba ser difundida al público revele adecuadamente la situación financiera de los emisores, conforme lo dispone el la Ley de Mercado de Valores; y, regular las inscripciones en el Catastro Público del Mercado de Valores y su mantenimiento;
+
+Que el artículo 24 ibídem dispone que, con el propósito de garantizar la transparencia del mercado, los participantes deberán registrarse y mantener actualizada la información requerida por esta Ley y sus normas complementarias, correspondiéndole a la Junta de Política y Regulación Monetaria y Financiera, establecer el contenido, la forma y la periodicidad con la que deberá presentarse la información, en consideración a las características de los emisores, de los valores ofrecidos o de las entidades que se sometan a registro;
+
+Que el artículo 28 ibídem coloca entre las obligaciones de las bolsas de valores, el divulgar y mantener a disposición del mercado y del público en general información simétrica, veraz, completa y oportuna, sobre las cotizaciones de los valores, intermediarios y las operaciones efectuadas en bolsas de valores, así como sobre la situación económica financiera y los hechos relevantes de los emisores; así como también publicar y certificar la información de precios, tasas, rendimientos, montos, volúmenes y toda la información que la Superintendencia de Compañías, Valores y Seguros considere pertinente, de las operaciones efectuadas en bolsa de valores, y el registro de los intermediarios, operadores de valores, emisores y valores inscritos. Esta información debe ser pública y de libre acceso para toda persona, en la manera que la Junta de Política y Regulación Monetaria y Financiera establezca;
+
+Que al amparo de las atribuciones conferidas a la Junta de Política y Regulación Monetaria y Financiera, y de las normas referidas en los considerandos precedentes, es necesario establecer el contenido, la forma y periodicidad con la que las bolsas de valores deben presentar la información a la Superintendencia de Compañías, Valores y Seguros, en consideración a las características de los emisores, de los valores ofrecidos o de las entidades que se sometan a registro;
+
+Que es necesario que las bolsas de valores presenten la información a la Superintendencia de Compañías, Valores y Seguros sobre las cotizaciones de los valores, intermediarios y las operaciones efectuadas en bolsas de valores; así como la información de precios, tasas, rendimientos, montos, volúmenes y garantías de las operaciones efectuadas en bolsa de valores;
+
+Que la Junta de Política y Regulación Monetaria y Financiera en sesión ordinaria realizada el 4 de diciembre de 2014, conoció y aprobó el proyecto de resolución presentada por la Superintendencia de Compañías, Valores y Seguros relativo a la modificación de la forma, el contenido y la periodicidad de la información que las bolsas de valores deben presentar a dicho organismo de control; y, En ejercicio de sus funciones:
+
+Resuelve:
