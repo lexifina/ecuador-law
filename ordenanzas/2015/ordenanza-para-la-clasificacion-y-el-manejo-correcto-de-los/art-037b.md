@@ -1,0 +1,1 @@
+Art. 37.- Las iniciativas comunitarias, sean en barrios o parroquias, sobre la disposición final y el procesamiento de los residuos sólidos, deberán contar con la aprobación de la Dirección de Higiene y Residuos Sólidos.
