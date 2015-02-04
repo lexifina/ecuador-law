@@ -1,0 +1,3 @@
+Artículo 6 literal i) del COOTAD, el impuesto del 0,001 por ciento adicional a las alcabalas contenido en el Artículo 180 del Código Orgánico de Organización Territorial, Autonomía y Descentralización, se cobrará conjuntamente con el impuesto a las alcabalas, debiéndose transferir a su beneficiario, en los plazos señalados en el correspondiente convenio.
+
+El monto del impuesto adicional no podrá exceder del cincuenta por ciento (50%) de la tarifa básica que establece el Art. 9 de esta ordenanza, ni la suma de los adicionales excederá del cien por ciento (100%) de esa tarifa básica. En caso de que excediere, se cobrará únicamente un valor equivalente a ese cien por ciento (100%), que se distribuirá entre los partícipes.
