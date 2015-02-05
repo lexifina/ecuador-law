@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Salvo lo dispuesto en los artículos precedentes, los demás términos y condiciones del Acuerdo No. 061/2011, de 25 de noviembre del 2011 y modificado con Acuerdos No. 07/2014, de 07 de mayo del 2014 y No. 012/2014, de 04 de agosto del 2014, se mantienen vigentes y sin ninguna modificación.
