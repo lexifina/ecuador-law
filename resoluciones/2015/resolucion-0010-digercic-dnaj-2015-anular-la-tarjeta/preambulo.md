@@ -1,0 +1,25 @@
+DELEGADO DEL DIRECTOR GENERAL DE
+
+Considerando:
+
+Que, Mediante Memorando Nro. DIGERCIC-DIR-G- 2015-0019, de fecha 27 de Enero de 2015, el Director General de Registro Civil, Identificación y Cedulación Jorge Oswaldo Troya Fuertes, delega las atribuciones previstas en los artículos 2 de la Ley de Registro Civil, Identificación y Cedulación a Christian Xavier Vallejo González, Director Provincial de Pichincha para que elabore y suscriba la Resolución Administrativa declarando la nulidad de la Tarjeta Dactilar e Índice con número de especie 538932 y libro fotográfico emitidos en Sucumbíos el 04 de febrero de 2010, además de la Tarjeta Índice con número de especie 4229369 emitida el 24 de enero de 2012 en la provincia del Oro a nombre de Barragán Pasto Daniel Efraín y otorgado el número de cédula 210113435-7; por lo tanto, declárese la caducidad de este número de cédula 210113435-7. Consecuentemente otórguese por primera vez el número de cédula y obtenga su documento identificatorio el ciudadano Barragán Pasto Daniel Efraín de individual dactilar V4344V4242. Según el informe Técnico - Jurídico No. 924 del Área de Control de Gestión Institucional – Transparencia, correspondiente al caso BARRAGAN PASTO.
+
+Que, el artículo 227 de la Constitución de la República del Ecuador establece que: La administración pública constituye un servicio a la colectividad que se rige por los principios de eficacia, eficiencia, calidad, jerarquía, desconcentración, descentralización, coordinación, participación, transparencia y evaluación;
+
+Que, es necesario precautelar el derecho a la identidad contemplado en la Constitución de la República del Ecuador- Art. 66 numeral 28 y otros instrumentos jurídicos nacionales e internacionales;
+
+Que, el Art. 82 de la Carta Fundamental, establece que el derecho a la seguridad jurídica se fundamenta en el respeto a la Constitución y en la existencia de normas jurídicas previas, claras, públicas y aplicadas por las autoridades competentes;
+
+Que, la Dirección General de Registro Civil, Identificación y Cedulación es la institución responsable de la inscripción de los hechos y actos relativos al estado civil de las personas residentes en territorio de la República y de los ecuatorianos residentes en el exterior, su identificación y cedulación. Tiene por finalidad específica organizar dichas inscripciones y otorgar cédulas de identidad y ciudadanía. Es el ente que regula y administra la base de datos de la información relativa a la filiación de todos los ecuatorianos y extranjeros residentes en el Ecuador;
+
+Que, en base a la solicitud de investigación enviada por el señor Barragán Pasto Daniel Efraín, con número de cédula 210113435-7, con respecto a que otra persona registra una identidad con sus datos, además el ciudadano hace mención que nunca obtuvo una cedulación;
+
+Que, de acuerdo al informe Técnico-Jurídico No. 924, presentado mediante Memorando Nº DIGERCIC-UCT- 2015-0037-M, de 22 de enero de 2015, suscrito por la Ab. Sandra Mora Ortiz Jurídico Control de Gestión Institucional DIGERCIC y el Sr. Hugo Fernández Control de Gestión Institucional DIGERCIC, se concluye que según el cotejo dactilar realizado por el técnico del área entre los documentos existentes en los archivos institucionales correspondientes al número de cédula de identidad y ciudadanía 210113435-7 con el certificado biométrico CB-110-1126009-00 tomado al ciudadano reclamante, se establece que no son la misma persona; cada uno posee individual dactiloscópica diferente E1333- I1222 y V4344-V4242;
+
+Que, verificado el libro fotográfico se corrobora quien obtuvo el número de cédula de identidad y ciudadanía 210113435-7 el 04 de febrero de 2010 fue el ciudadano de la individual dactilar E4323-I2222 y no el reclamante,
+
+Que, en la parte concluyente del referido informe se sugiere con fundamento en el numeral 28. del Art. 66.- de la Carta Magna, Art. 2.- y numeral 5. del Art. 102.- de la Ley de Registro Civil, emita Resolución Administrativa declarando la nulidad la Tarjeta Dactilar e Índice con número de especie 538932 y libro fotográfico emitidos en Sucumbíos el 04 de febrero de 2010, además la nulidad de la Tarjeta Índice con número de especie 4229369 emitida el 24 de enero de 2012 en la provincia del Oro a nombre de Barragán Pasto Daniel Efraín y otorgado el número de cédula 210113435-7; por lo tanto, declárese la caducidad de este número de cédula 210113435-7. Consiguientemente otórguese por primera vez el número de cédula y obtenga su documento identificatorio el ciudadano Barragán Pasto Daniel Efraín de individual dactilar V4344-V4242.
+
+En ejercicio de las facultades conferidas mediante Memorando Nro. DGRCIC-DIR-G-2014-0021, de fecha 12 de febrero de 2014, en el que, el señor Director General de Registro Civil, Identificación y Cedulación, delega las atribuciones previstas en el artículo 2 de la Ley de Registro Civil, Identificación y Cedulación Art. 21 del Decreto Ejecutivo No. 8 publicado en el Registro Oficial No. 10 de 24 de agosto de 2009, ésta Dirección Provincial.
+
+Resuelve:
