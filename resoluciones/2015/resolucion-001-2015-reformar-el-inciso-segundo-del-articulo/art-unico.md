@@ -1,0 +1,5 @@
+ARTÍCULO ÚNICO.- Reformar el inciso segundo del artículo 20 del Reglamento de Permisos de Operación para la Prestación de los Servicios de Transporte Aéreo, conforme al siguiente texto:
+
+“De manera excepcional el vuelo chárter internacional de origen y destino Ecuador podrá ser operado en aeropuertos domésticos, siempre y cuando transporte grupos turísticos o carga que promuevan el intercambio comercial. Los aeropuertos en los que se realicen estas operaciones deberán contar con los controles y procedimientos establecidos por la legislación ecuatoriana, según el aeropuerto para una operación internacional. La Dirección General de Aviación Civil deberá brindar las facilidades correspondientes y establecer los mecanismos de coordinación respectivos con los distintos órganos gubernamentales, para el establecimiento temporal de controles migratorios, aduaneros, sanitarios, entre otros.” Del cumplimiento de la presente Resolución, encárguese a la Secretaría del Consejo Nacional de Aviación Civil y a la Dirección General de Aviación Civil.
+
+Comuníquese y publíquese.- Dado en Quito, a 22 de enero de 2015.
