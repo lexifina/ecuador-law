@@ -1,0 +1,1 @@
+Segunda.- El Superintendente de Telecomunicaciones y la o el Secretario Nacional de Telecomunicaciones, en aplicación de lo dispuesto en la Disposición Final Primera, cesarán en funciones a partir de la publicación de la presente Ley en el Registro Oficial; en tal razón, se declara concluido el período para el cual fueron designados.

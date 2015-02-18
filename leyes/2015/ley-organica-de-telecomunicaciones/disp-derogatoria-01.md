@@ -1,0 +1,1 @@
+Primera.- Se deroga la Ley Especial de Telecomunicaciones y todas sus reformas y el Reglamento General a la Ley Especial de Telecomunicaciones Reformada, la Ley de Radiodifusión y Televisión y su Reglamento General, así como las disposiciones contenidas en reglamentos, ordenanzas y demás normas que se opongan a la presente Ley.

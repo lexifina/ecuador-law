@@ -1,0 +1,1 @@
+Tercera.- Los juzgamientos administrativos iniciados con anterioridad al momento de la promulgación de esta Ley se tramitarán por parte de la Agencia de Regulación y Control de las Telecomunicaciones siguiendo los procedimientos previstos en la legislación anterior y se aplicarán las sanciones vigentes a la fecha de la comisión de la infracción.
