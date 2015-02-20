@@ -1,0 +1,1 @@
+Segunda.- En el plazo de ciento veinte (120) días contados desde su conformación e integración, el Comité para el otorgamiento de reconocimientos dictará las normas necesarias para establecer las bases y criterios para el otorgamiento del reconocimiento previsto en esta Ley y el procedimiento de postulación, calificación, impugnación y selección de postulantes.
