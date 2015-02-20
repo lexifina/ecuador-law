@@ -1,0 +1,1 @@
+Tercera.- Derógase el Decreto Legislativo No. 8 publicado en el Suplemento del Registro Oficial No. 95 de 26 de junio de 1997, que estableció el valor de la pensión vitalicia para ganadores del premio Eugenio Espejo.
