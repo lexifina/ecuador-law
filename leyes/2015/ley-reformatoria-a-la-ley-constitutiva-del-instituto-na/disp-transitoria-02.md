@@ -1,0 +1,1 @@
+SEGUNDA.- Las competencias relacionadas con la promoción de exportaciones e inversiones extranjeras del Consejo Cafetalero Nacional (COFENAC), serán asumidas por el Instituto de Promoción de Exportaciones e Inversiones Extranjeras (PRO ECUADOR).
