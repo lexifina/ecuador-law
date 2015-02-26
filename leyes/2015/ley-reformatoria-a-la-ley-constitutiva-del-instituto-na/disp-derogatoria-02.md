@@ -1,0 +1,1 @@
+SEGUNDA: Derógase expresamente la Ley Especial del Sector Cafetalero, codificación promulgada en el registro oficial, suplemento 315 del 16 de abril del 2004, así como de cualquier otra norma que se opusiere a la ejecución de la presente Ley.

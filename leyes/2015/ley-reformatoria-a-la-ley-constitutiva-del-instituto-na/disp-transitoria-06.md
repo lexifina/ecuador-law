@@ -1,0 +1,1 @@
+SEXTA.- El personal que viene prestando sus servicios en el Consejo Cafetalero Nacional (COFENAC) será liquidado con sujeción a la Ley laboral, en el transcurso del periodo de transición por este Consejo, con fondos y bienes propios.
