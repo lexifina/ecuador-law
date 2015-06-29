@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Salvo lo dispuesto en el artículo precedente, los demás términos y condiciones de los Acuerdos No. 4 -- Registro Ofi cial Nº 532 -- Lunes 29 de junio de 2015 025/2013, de 15 de abril del 2013 y No. 053/2013, de 02 de agosto del 2013, se mantienen vigentes y sin ninguna modifi cación.
