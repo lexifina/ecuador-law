@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Salvo lo dispuesto en el artículo precedente, los demás términos y condiciones del Acuerdo No. 060/2011, de 27 de octubre del 2011, modifi cado con Acuerdos No. 037/2013, de 17 de mayo del 2013 y No. 063/2013, de 07 de octubre del 2013, se mantienen vigentes y sin ninguna modifi cación.
