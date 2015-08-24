@@ -1,0 +1,1 @@
+Art. 8.- Informes Técnicos Adicionales.- De requerirse informes técnicos o de apoyo adicionales para el cumplimiento del presente Reglamento, las Gerencias y Direcciones relacionadas con las temáticas del proyecto emitirán los informes técnicos adicionales a pedido de la Gerencia de Desarrollo Industrial y Productivo.
