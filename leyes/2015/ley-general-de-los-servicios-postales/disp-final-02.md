@@ -1,0 +1,1 @@
+Segunda. En aquellos aspectos que no se opongan a la presente Ley, los reglamentos, instructivos y resoluciones emitidos por la Agencia Nacional Postal se mantendrán vigentes mientras no sean expresamente derogados por la Agencia de Regulación y Control Postal.
