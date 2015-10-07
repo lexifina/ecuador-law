@@ -1,0 +1,1 @@
+Única. Se derogan la Ley General de Correos, publicada en el Registro Oficial No. 888 de 3 de agosto de 1979; el Decreto Ejecutivo No. 1207 de 29 de julio de 2008 publicado en el Registro Oficial No. 391 de 29 de julio de 2008 y las demás normas de igual o inferior rango que se opongan a la presente Ley.
