@@ -1,0 +1,3 @@
+Art. 86.4.- Benefi cios del Concesionario Minero.- Los Benefi cios del Concesionario Minero en el Año Presente de Cálculo serán computados acumulativamente en base a fl ujos de caja anuales del concesionario minero después del pago de todas las obligaciones inherentes al contrato de explotación minera, incluyendo el pago del Ajuste Soberano por parte del concesionario minero de años anteriores, actualizados al valor presente del Año Presente de Cálculo, de conformidad con la siguiente formula:
+
+Los benefi cios del Concesionario Minero en cada año del período de vigencia del contrato de explotación minera incluirán los siguientes rubros:
