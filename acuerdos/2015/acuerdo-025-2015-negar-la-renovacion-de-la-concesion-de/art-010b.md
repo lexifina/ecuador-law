@@ -1,0 +1,1 @@
+ARTÍCULO 10.- “La aerolínea” para la operación de los vuelos no regulares internacionales de carga y correo en forma combinada autorizados en el presente Acuerdo, deberá pagar el valor correspondiente a vuelos chárter, conforme la Resolución No. 066/2010 y, sus reformas, sujetándose a las disposiciones legales y reglamentarias que norman esta clase de operaciones.

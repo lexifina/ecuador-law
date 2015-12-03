@@ -1,0 +1,1 @@
+ARTÍCULO 8.- En el caso de que “la aerolínea“ no cumpla con lo estipulado en los artículos 5, 6 y 7 de este permiso de operación, se entenderá que esta incursa en la infracción determinada en el literal f) del artículo 69 de la Ley de Aviación Civil.
