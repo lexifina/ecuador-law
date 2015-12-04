@@ -1,0 +1,1 @@
+ARTÍCULO 12.- El presente permiso de operación sustituirá al otorgado mediante Acuerdo No. 027/2012 de 27 de agosto de 2012, el mismo que quedará sin efecto, al activarse el presente permiso de operación.
