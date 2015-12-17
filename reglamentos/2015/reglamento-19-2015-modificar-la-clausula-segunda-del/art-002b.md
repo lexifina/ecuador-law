@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Salvo lo dispuesto en el artículo precedente, los demás términos y condiciones del Acuerdo Registro Ofi cial Nº 651 No. 028/2013, de 19 de abril del 2013, modifi cado con Acuerdo No. 051/2013, de 31 de julio del 2013, se mantienen vigentes y sin ninguna modifi cación.
