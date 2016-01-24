@@ -1,0 +1,1 @@
+Octava.- Las sustancias catalogadas sujetas a fiscalización, que se encuentren bajo depósito en el Consejo Nacional de Control de Sustancias Estupefacientes y Psicotrópicas, CONSEP, pasarán para depósito, custodia, resguardo y administración a la Secretaria Técnica de Drogas, con observancia de las disposiciones legales vigentes al momento de su incautación.

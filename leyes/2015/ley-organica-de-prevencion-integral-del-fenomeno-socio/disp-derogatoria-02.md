@@ -1,0 +1,1 @@
+Segunda.- Derógase la Ley de Administración de Bienes, Reformatoria a la Disposición Transitoria única de la Ley de Prevención, Detección y Erradicación del delito de lavado de activos y del financiamiento de delitos; y, a la Ley de Sustancias Estupefacientes y Psicotrópicas, publicada en el Registro Oficial No. 732, Suplemento, de 26 de junio de 2012.

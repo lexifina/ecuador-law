@@ -1,0 +1,1 @@
+Tercera.- En el artículo 57 de la Ley Orgánica de la Policía Nacional, Ley 109, publicada en el Registro Oficial 368 de 24 de julio de 1998, sustitúyase la frase: “la Ley sobre Sustancias Estupefacientes y Sicotrópicas.”, por la frase: “el Código Orgánico Integral Penal”.

@@ -1,0 +1,1 @@
+Segunda.- En el inciso cuarto del artículo 242 del Código Orgánico Monetario y Financiero, sustitúyase la frase “el Consejo Nacional de Control de Sustancias Estupefacientes y Psicotrópicas CONSEP”, por “la autoridad competente en materia de drogas”.
