@@ -1,0 +1,1 @@
+SEGUNDA. De manera progresiva, el ente rector de la salud proporcionará a la Dirección General de Registro Civil, Identificación y Cedulación la información sobre el grupo sanguíneo de los habitantes del país. ARTÍCULO FINAL.-La presente Ley Orgánica entrará en vigencia a partir de la fecha de su publicación en el Registro Oficial.
