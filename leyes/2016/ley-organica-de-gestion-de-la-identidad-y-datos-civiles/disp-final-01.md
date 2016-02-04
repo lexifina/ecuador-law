@@ -1,0 +1,1 @@
+PRIMERA. En todos los registros, subregistros y documentos en los que conste en el dato “sexo” la identificación como “masculino” o “femenino”, se entenderán estos en el sentido biológico como “hombre” o “mujer” respectivamente.

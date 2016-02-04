@@ -1,0 +1,1 @@
+ÚNICA. Deróguense la Ley General de Registro Civil Identificación y Cedulación publicada en el Registro Oficial No. 70 de 21 de abril de 1976 y las demás normas de igual o inferior rango que se opongan a la presente Ley.
