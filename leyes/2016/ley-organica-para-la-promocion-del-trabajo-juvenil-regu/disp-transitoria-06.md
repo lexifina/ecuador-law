@@ -1,0 +1,1 @@
+SEXTA.- En la Ley de Seguridad Social deróguense los artículos 276, 277, 278, 283 y los artículos innumerados segundo y tercero incorporados a continuación de este último mediante la Ley que reforma la de Seguridad Social publicada en Suplemento del Registro Oficial No. 644 de 29 de julio de 2009.
