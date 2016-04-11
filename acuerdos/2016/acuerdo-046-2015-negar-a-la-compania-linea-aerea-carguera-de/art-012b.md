@@ -1,0 +1,1 @@
+ARTÍCULO 12.- El presente permiso de operación sustituirá al otorgado mediante Acuerdo Nro. 049/2012, de 12 de diciembre de 2012, y modificado con Acuerdo Nro. 07/2015 de 6 de abril de 2015, los mismos que quedarán sin efecto, al activarse el presente permiso de operación.
