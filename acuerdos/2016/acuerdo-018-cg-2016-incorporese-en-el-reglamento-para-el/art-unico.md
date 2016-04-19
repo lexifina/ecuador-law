@@ -1,0 +1,1 @@
+Artículo Único.- Incorpórese en el Reglamento para el Control de los Vehículos del Sector Público y de las Entidades de Derecho Privado que disponen de Recursos Públicos, expedido mediante Acuerdo 005-CG-2015 de 20 de enero de 2014, publicado en el Registro Oficial 178 de 6 de febrero de 2014, la siguiente disposición transitoria:
