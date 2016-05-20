@@ -1,0 +1,3 @@
+SEGUNDA.- Por el plazo máximo doce meses, contados a partir del siguiente mes de la publicación de la presente ley, se dispone la devolución o compensación de 2 puntos porcentuales adicionales del IVA pagado por las transacciones realizadas con dinero electrónico previstas en
+
+Viernes 20 de mayo de 2016 – 9 el literal a) del artículo innumerado agregado a continuación del artículo 72 de la Ley Orgánica de Régimen Tributario Interno. La Junta de Política y Regulación Monetaria y Financiera, mediante norma de carácter general, sobre la base del informe de impacto fiscal establecido por el ente rector de las finanzas públicas, podrá disponer que la vigencia de esta devolución o compensación adicional concluya antes de cumplido el plazo de doce meses.
