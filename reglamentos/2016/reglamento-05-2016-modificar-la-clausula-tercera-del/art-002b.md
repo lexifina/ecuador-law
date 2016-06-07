@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Salvo lo dispuesto en el artículo precedente, los demás términos y condiciones del Acuerdo No. 001/2015, de 28 de enero del 2015 y modificado con Acuerdo No. 24/2015, de 24 de diciembre del 2015, se mantienen vigentes y sin ninguna modificación.
