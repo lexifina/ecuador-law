@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Salvo lo dispuesto en el artículo precedente, los demás términos y condiciones de los Acuerdos No. 035/2014, de 22 de octubre del 2014 y No. 21/2015 de 27 de noviembre del 2015, se mantienen vigentes y sin ninguna modifi cación.
