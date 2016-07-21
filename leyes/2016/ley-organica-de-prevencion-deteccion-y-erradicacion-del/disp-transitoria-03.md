@@ -1,0 +1,1 @@
+TERCERA.- En el plazo de noventa días, la Unidad de Análisis Financiero y Económico (UAFE), pasará a ser adscrita al Ministerio Coordinador de la Política Económica, periodo en el cual se realizará el correspondiente inventario de bienes, activos y pasivos, para el traspaso.
