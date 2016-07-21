@@ -1,0 +1,1 @@
+PRIMERA.- Los sujetos obligados que se encuentran informando hasta antes de la vigente ley a la Unidad de Análisis Financiero (UAF), continuarán haciéndolo hasta que la Unidad de Análisis Financiero y Económico (UAFE) emita las resoluciones correspondientes.
