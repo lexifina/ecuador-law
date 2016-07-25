@@ -1,0 +1,1 @@
+Art. 9.- En el Art. 39.- Modo de transportar la carne, reemplácese el párrafo segundo por lo siguiente: “El transporte de carne y/o menudencias, será autorizado por el Médico Veterinario, quién observará las debidas medidas de inocuidad y tiempos mínimos establecidos para el oreo y refrigeración.”
