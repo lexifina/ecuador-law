@@ -1,0 +1,3 @@
+Artículo Único.- Sustituir 1.622 puestos de Médicos Generales, Médicos Especialistas y Paramédicos, para las diferentes dependencias del Instituto Ecuatoriano Seguridad Social (IESS), que a la presente fecha se encuentran bajo la modalidad de contratación de servicios ocasionales en partida especial, por partidas de nombramiento provisional que serán sometidas a concursos de méritos y oposición de acuerdo a la Lista de Asignaciones adjunta a la presente Resolución.
+
+Se suprimen todos los recursos de contratos ocasionales de las 1.622 partidas, los mismos que serán destinados para los nombramientos provisionales, lo que no implica incremento en la masa salarial.
