@@ -1,0 +1,2 @@
+DISPOSICIÓN TRANSITORIA ÚNICA.- El impuesto a la renta único previsto en el artículo 27 de la Ley de Régimen Tributario Interno tendrá una vigencia de diez (10) años a partir del ejercicio fiscal siguiente a la publicación de esta ley. Durante dicho período, el Servicio de Rentas Internas establecerá de manera progresiva los requisitos y deberes que deberán cumplir los sujetos pasivos a efectos de contribuir con la formalización del sector.
+DISPOSICIÓN FINAL.- Las disposiciones de la presente ley entrarán en vigencia a partir de su publicación en el Registro Oficial.
