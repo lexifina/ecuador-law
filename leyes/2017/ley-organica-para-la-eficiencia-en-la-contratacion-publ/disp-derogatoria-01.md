@@ -1,0 +1,1 @@
+ÚNICA.- Derogar las normas del Código de Procedimiento Civil sobre procedimientos de expropiación, que se mantuvieron vigentes por mandato de la Disposición Transitoria Segunda del Código Orgánico General de Procesos.

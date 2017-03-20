@@ -1,0 +1,1 @@
+ÚNICA.- Dentro del plazo de noventa (90) días el Ministerio de Desarrollo Urbano y Vivienda expedirá la metodología para el cálculo del avalúo catastral de los bienes inmuebles, el cálculo del justo precio en caso de expropiaciones y de la contribución especial de mejoras por obras públicas del Gobierno Central.
