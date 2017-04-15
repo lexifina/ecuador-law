@@ -1,0 +1,1 @@
+Séptima.- La Autoridad Sanitaria Nacional emitirá, dentro del plazo de sesenta días, contado a partir de la publicación de esta Ley en el Registro Oficial, las regulaciones, lineamientos y más instrumentos previstos en esta Ley.

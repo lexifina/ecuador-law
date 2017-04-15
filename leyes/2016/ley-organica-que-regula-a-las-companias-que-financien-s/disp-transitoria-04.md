@@ -1,0 +1,1 @@
+Cuarta.- La Junta de Política y Regulación Monetaria y Financiera, en el plazo de treinta días, contado a partir de la publicación de esta Ley en el Registro Oficial, emitirá las regulaciones que correspondan, aplicables a las compañías que financien servicios de atención integral de salud prepagada, para cumplir con las obligaciones previstas en esta Ley.
