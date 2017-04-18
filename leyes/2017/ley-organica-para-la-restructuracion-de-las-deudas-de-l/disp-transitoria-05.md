@@ -1,0 +1,1 @@
+Quinta.- Refórmese la Ley Orgánica para el Fortalecimiento y Optimización del Sector Societario y Bursátil, de la siguiente manera: Suprímanse el penúltimo y último incisos de la disposición transitoria cuarta.
