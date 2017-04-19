@@ -1,0 +1,51 @@
+DISPOSICIONES GENERALES
+
+Única.- Para efecto del texto de la presente Resolución
+
+se publicará en el Registro Oﬁ cial, sin embargo el Anexo
+
+descrito en el Artículo 1 de la presente Resolución
+
+“Procedimiento especíﬁ co para la evaluación de
+
+insumos de marca comercial”, se publicará en la página
+
+Web de AGROCALIDAD, para el efecto encárguese a la
+
+Coordinación General de Inocuidad de los Alimentos de
+
+AGROCALIDAD.
+
+DISPOSICIONES FINALES
+
+Primera.- De la ejecución de la presente Resolución
+
+encárguese a la Gestión de Orgánicos de la Coordinación
+
+10 – Lunes 29 de mayo de 2017
+
+Registro Oﬁ cial Nº 2
+
+General de Inocuidad de los Alimentos, a las Direcciones
+
+Distritales
+
+y
+
+Articulación
+
+Territorial,
+
+Direcciones
+
+Distritales y Jefaturas de Sanidad Agropecuaria de
+
+AGROCALIDAD.
+
+Segunda.- La presente Resolución entrará en vigencia
+
+partir de su suscripción, sin perjuicio de la publicación en
+
+el Registro Oﬁ cial.
+
+COMUNÍQUESE, PUBLÍQUESE Y CÚMPLASE.
