@@ -1,0 +1,1 @@
+Art. 3. En todo lo demás que no contraríe a la presente resolución, se estará a lo dispuesto en la Resolución Nro. YACHAY EP-GG-0031-2014, de 05 de diciembre de 2014, publicada en el Registro Ofi cial No. 416 de 14 de enero de 2015.
