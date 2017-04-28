@@ -1,0 +1,1 @@
+A partir de la expedición y publicación de la presente Ley, quedan derogadas todas las disposiciones legales y reglamentarias que se contrapongan al contenido de la presente Ley, por efecto de la definición en los límites de las provincias Guayas y Manabí,
