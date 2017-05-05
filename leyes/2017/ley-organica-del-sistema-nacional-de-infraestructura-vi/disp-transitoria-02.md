@@ -1,0 +1,1 @@
+SEGUNDA.- En aquellos aspectos que no se opongan a la presente Ley, el Reglamento de Aplicación a la Ley de Caminos y demás normativa aplicable, se mantendrán vigentes mientras no sean expresamente derogados.
