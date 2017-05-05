@@ -1,0 +1,29 @@
+Art. 67 del C. Civil. El último lugar donde salió es el sector El Llano de la parroquia y cantón Gualaceo, provincia del Azuay, por tanto se tendrá para efectos legales como lugar de su presunta muerte. De conformidad a lo señalado en la regla quinta del Art. 41 de la Ley de Registro Civil, Identifi cación y Cedulación, inscríbase esta sentencia en el Registro Civil del Cantón Gualaceo, en el Tomo 3, página 62, Acta 362, correspondiente al año de mil novecientos sesenta y siete, fecha de nacimiento que corresponde al 27 de Noviembre de 1967, hijo de Segundo José Zhingri Encalada y María Dolores Angamarca Roldan, para cuyo efecto se notifi cará en legal forma al titular de Registro Civil del Cantón. Por una sola vez, publíquese la presente resolución en el Registro Ofi cial. El actuario del juzgado, para fi nes legales, confi ere las copias certifi cadas que sean necesarias. Notifíquese.- f)”·ILEGIBLE” DRA. EVA PACHECO RODRIGUEZ JUEZA DE LA UNIDAD JUDICIAL CIVIL CON SEDE EN EL CANTON GUALACEO.
+
+Gualaceo, 21 de marzo del 2017. f.) Dra. Eva Pacheco Rodriguez, Jueza UJC-SG. f.) Abg. Richard Serrano C., Secretario UJC-SG.
+
+(1ra. Publicación) UNIDAD JUDICIAL DE LO CIVIL DE CUENCA CITACIÓN JUDICIAL A: MARÍA TRANCITO LOJANO TEPAN, se le hace saber que en la Unidad Judicial de lo Civil del Cantón Cuenca, en el Juzgado a cargo del Dr. César Palacios Vintimilla, dentro del Juicio No. 01333-2016-06652, se ha propuesto una demanda, la misma que en providencia y extracto dice:
+
+Registro Ofi cial Nº 998 ACTOR:
+
+MARIA LOURDES COCHANCELA LOJANO NATURALEZA: SUMARIO MATERIA;
+
+MUERTE PRESUNTA CUANTÍA:
+
+INDETERMINADA 06652-16 Cuenca, julio 27 del 2016, las 08h11.
+
+Vistos: Cumplida que ha sido la providencia anterior, avoco conocimiento de la presente causa por haberme correspondido en el sorteo realizado. La demanda de presunción de muerte por desaparecimiento, por clara y completa se la acepta a trámite sumario, de conformidad con lo que disponen los artículos 66 y siguientes del Código Civil. Cítese a MARÍA TRANCITO LOJANO TEPAN por tres veces en el Registro Ofi cial y en uno de los diarios que se editan en esta ciudad con intervalo de un mes entre cada dos citaciones Confi érase el extracto respectivo. Cuéntese con uno de los Señores Fiscales. Téngase la cuantía como indeterminada. Agréguese a los autos la documentación presentada. En cuenta la casilla judicial señalada, correo electrónico y la autorización concedida. Notifíquese.- F).- Dr. CÉSAR PALACIOS VINTIMILLA, JUEZ DE LA UNIDAD JUDICIAL DE LO CIVIL DEL CANTÓN CUENCA.- A la citada se le previene de la obligación legal de señalar casillero judicial y correo electrónico para percibir notifi caciones posteriores. Cuenca, 3 de abril de 2017.- f.) Dr. Pablo Torres Borja, Secretario de la Unidad Judicial de lo Civil de Cuenca.
+
+(1ra. Publicación) UNIDAD JUDICIAL CIVIL DE CUENCA JUICIO N.- 01333-2015-03134 A: Se le hace saber que en esta Unidad Judicial de lo Civil de Cuenca a cargo de la Dra. Miriam Vázquez Coronel. Se ha presentado una demanda, cuyo extracto con la providencia recaída en ella es al tenor siguiente:
+
+NATURALEZA: ESPECIAL MATERIA:
+
+EXPROPIACIÓN ACTOR:
+
+GAD MUNICIPAL DE CUENCA DEMANDADO: TERESA GUANGA MOROCHO, HEREDEROS CONOCIDOS DE MANUEL AGUSTÍN MOROCHO CHUMBI:
+
+RUTH ALEXANDRA, NANCY BEATRIZ, JORGE GEOVANNY, JENNY CECILIA Y ANA LUCÍA MOROCHO GUANGA CUANTIA: $ 10440.29 JUICIO N° 01333-2015-03134 “Cuenca, 11 de Junio de 2015. Las 08h.20.- VISTOS.- Tomando en consideración que se encuentra realizada la transferencia respectiva, la demanda formulada por los Representantes Judiciales del Gobierno Autónomo Descentralizado Municipal del Cantón Cuenca, téngase por clara, completa y reunir con los requisitos del artículo 67 del Código de P. Civil, se acepta a trámite Sumario. Cítese a la parte demandada: Teresa Guanga Morocho, Herederos Conocidos de Manuel Agustín Morocho Chumbi: Ruth Alexandra, Nancy Beatriz, Jorge Geovanny, Jenny Cecilia y Ana Lucía Morocho Guanga, en el lugar indicado en el libelo de demanda mediante la Ofi cina de Citaciones respectiva y a los Herederos Presuntos y Desconocidos de Manuel Agustín Morocho Chumbi, mediante publicaciones por la prensa contarme lo determina el Art. 82 de C. P. Civil, en relación con el Art. 784 del C. P. Civil. Entréguese el Extracto de Citación correspondiente, así como el Ofi cio y Extracto respectivo para el Registro Ofi cial. En atención a los artículos 781, 786 y 788 del Código de Procedimiento Civil, se dispone que las partes en el término de tres días luego de citados, de común acuerdo designen perito, caso contrario lo hará esta Unidad. Una vez que se ha depositado el dinero en la cuenta de la Unidad Civil, se declara que la expropiación es de carácter urgente y se dispone la ocupación inmediata del inmueble descrito en el libelo de la demanda. Inscríbase la demanda en el Registro de la Propiedad de Cuenca. Cuéntese con el Señor Delegado de la Procuraduría General del Estado. En cuenta las autorizaciones concedidas y los lugares señalados para las notifi caciones. Agréguese a los autos la documentación presentada. Actúe la Secretaria Titular, Abg. Carlina Polo Vega. Notifíquese.” Cuenca, 05 de enero del 2017. f.) Abg. Sofía Arias García, Secretaria de la Unidad Judicial de lo Civil de Cuenca.
+
+(1ra. Publicación) R. del E.
+
+UNIDAD JUDICIAL CIVIL DEL CANTON PASAJE-EL ORO EXTRACTO DE CITACIÓN El señor Juez de la unidad Civil del cantón Pasaje provincia de El Oro, en el Juicio Especial de Requerimiento Judicial Nro. 07334-2015-01170, que siguen: MOSCOZO AREVALO OSWALDO SANTIAGO y MOSCOSO AREVALO ROSA EUSTELA, mediante auto de califi cación dictado el 10 de NOVIEMBRE del 2015 a las llh40, y auto de fecha jueves 19 de enero del 2017, las 15h25, ha dispuesto lo siguiente: Santiago Moscoso Arévalo y Rosa Eustela Moscoso Arévalo, la misma que luego de revisada y por reunir los requisitos exigidos en el
