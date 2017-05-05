@@ -1,0 +1,1 @@
+TERCERA.- Los actos administrativos y los trámites que estuvieren en proceso a la fecha de publicación de la presente ley, continuarán hasta su resolución, conforme a las disposiciones legales y normativas que se hallaban vigentes al momento de su instrumentación.

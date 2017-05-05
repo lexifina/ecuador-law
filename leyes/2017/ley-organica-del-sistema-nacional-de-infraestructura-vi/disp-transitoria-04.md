@@ -1,0 +1,1 @@
+CUARTA.- En el plazo de 180 días contados a partir de la fecha de publicación de la presente Ley en el Registro Oficial, el ministerio rector deberá implementar un sistema de información vial que incluya a toda la red vial nacional en coordinación con los gobiernos autónomos descentralizados, en el que se incluirá a las vías de carácter estratégico.
