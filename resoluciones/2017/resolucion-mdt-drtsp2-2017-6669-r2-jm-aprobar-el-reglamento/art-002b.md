@@ -1,0 +1,3 @@
+Art. 2.- Ámbito.- El presente Reglamento es de aplicación obligatoria para las y los trabajadores que laboran bajo el régimen de Código del Trabajo en la Vicepresidencia de la República.
+
+Todos las y los trabajadores que se encuentran sujetos al régimen Código del Trabajo, que presten sus servicios en la Vicepresidencia de la República, mientras se halle vigente este Reglamento, están sujetos en forma expresa al fi el y Suplemento – Registro Ofi cial Nº 1004 cabal cumplimiento de las disposiciones del mismo; el desconocimiento a este Reglamento no podrá ser alegado como excusa por parte de la o el Trabajador.
