@@ -1,0 +1,1 @@
+SEGUNDA.- En el plazo de ciento ochenta días contados desde la publicación de esta Ley Orgánica en el Registro Oficial, el Ministerio del Trabajo deberá emitir los Acuerdos Ministeriales necesarios para la debida aplicación de lo dispuesto en la misma.
