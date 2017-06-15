@@ -1,0 +1,3 @@
+Considerando: midad con lo dispu ión de la República del derecho a disponer de bien y a elegirlos con d n precisa y no engañosa sob icas”; uesto en pública del E recho a disponer de b elegirlos TA DE LA C m ci derecho a disponer de bienes y d y a elegirlos con libertad, a precisa y no engaños A EN ículo or, “La ervicio Qu SENC GÉT ALE 15900 ICA mo la 0:201 etr No n m ología no de materia h Norm a e ma omo su Re e me mentar ela su rio; bora N 1590 ER NICIO 00:2 Té RVICIO ON Registro Ofi cial Nº 15 evaluación de la conformidad propuestos por el INEN en el ámbito de su competencia de conformidad con lo previsto en la Ley del Sistema Ecuatoriano de la Calidad y en su reglamento general; y, En ejercicio de las facultades que le concede la Ley.
+
+Resuelve:
