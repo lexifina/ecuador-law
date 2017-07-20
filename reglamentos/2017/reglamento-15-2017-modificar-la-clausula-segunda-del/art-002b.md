@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Salvo lo dispuesto en el artículo precedente, los demás términos y condiciones de los Acuerdos No. 028/2013 de 19 de abril del 2013 y No. 003/2016 de 29 de enero del 2016, se mantienen vigentes y sin ninguna modifi cación.
