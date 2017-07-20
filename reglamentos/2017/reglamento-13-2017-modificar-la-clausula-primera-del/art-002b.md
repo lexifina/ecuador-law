@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Salvo lo dispuesto en el artículo precedente, los demás términos y condiciones del Acuerdo No. 038/2014 de 04 de diciembre del 2014, modifi cado con Acuerdo No. 02/2017 de 22 de febrero del 2017, se mantienen vigentes y sin ninguna modifi cación.
