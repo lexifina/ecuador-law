@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Salvo lo dispuesto en el artículo precedente, los demás términos y condiciones de los Acuerdos No. 026/2014 de 02 de septiembre del 2014 y No. 09/2016 de 14 de septiembre del 2016, se mantienen vigentes y sin ninguna modifi cación.
