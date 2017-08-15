@@ -1,0 +1,53 @@
+Considerando:
+
+Que, el Consejo Nacional de Aviación Civil mediante Acuerdo No. 005/2017 de 24 de marzo de 2017, otorgó a la compañía TAMPA CARGO S.A.S., un permiso de operación para el servicio de transporte aéreo público internacional, no regular, de carga, en la modalidad de chárter, con las siguientes rutas, frecuencias y derechos: . D ue se aprobac e transp 2.- Salvo demás términos y condicio 7 de diciembr na modifi cació á dar cumplimient DGAC-YA-2017-003 regula las Disposicio ión y cumplimien porte aéreo regular exclusivo l Salvo lo dispuesto en el a s términos y condiciones del Acu ciembre del 2015, se mantend o a 38-R ciones Co iento de itin rte aéreo regular exclusiv y exc ales. erá d DG re ci sporte aéreo regular exclusivo de Salvo lo dispuesto en el i di ue esta 7 de mar pleme blece l co mentar os en e arga. a el en con p AM C el R pañ IA. de ñía A LT e req e 6 de ERO lo, A quiere j li Asi co suscri istent dan Nro. D to do aten GA d eg ceso nci culo do Se a e j e Avi rep ido ulio de ación stro o en sie el 20 A., Oficial e XPRE fin d l el 20 ESS D Cert 17, ot E Registro Ofi cial Nº 57 Colombia (Bogotá y/o Medellín (Río Negro) y/o Cali y/o Barranquilla)–Ecuador (Quito y/o Latacunga y/o Guayaquil) y/o Venezuela (Caracas y/o Valencia) y/o Perú (Lima y/o Iquitos) y/o Brasil (Viracopos y/o Manaos) y/o Estados Unidos (Miami y/o Houston y/o Los Ángeles) y viceversa. Con derechos de terceras y cuartas libertades entre Ecuador y Colombia; y, derechos de quintas en el resto de la ruta.
+
+El equipo de vuelo está conformado por aeronaves Boeing 767 y Airbus A 330.
+
+El plazo de duración del permiso se lo fi jó en tres (3) años, contados a partir del 1 de abril de 2017; sin embargo, se incluyó en el referido Acuerdo, una DISPOSICIÓN TRANSITORIA en los siguientes términos: “La aerolínea” dará cumplimiento a lo dispuesto en el artículo 5 del Acuerdo Ministerial Nro. 002/2017, vigente desde el 10 de marzo 2017, de conformidad con lo previsto en el Acuerdo Ministerial No. 003/2017 de 15 de febrero de 2017; y, dentro del término de treinta (30) días allí establecido, deberá iniciar el trámite de modifi cación del presente permiso de operación para el cambio a la modalidad de servicio aéreo regular”;
+
+Que, mediante ofi cio No. AV-PE/157-2017 de 6 de abril del 2017, el Apoderado General de la compañía TAMPA CARGO S.A.S., indica y solicita:
+
+“Actualmente TAMPA CARGO posee un permiso de operación para transporte aéreo público, internacional, no regular de carga y correo en la modalidad de chárter que fue otorgado por el CNAC mediante acuerdo No. 005/2017 de fecha 24 de marzo del 2017.
+
+La disposición transitoria de dicho acuerdo establece que se deberá dar cumplimiento al Art. 5 del Acuerdo Ministerial 002/2017 emitido por el MTOP y que entró en vigencia el 10 de marzo del 2017, en lo que respecta a que dentro del término de 30 días, luego de la entrada en vigencia del acuerdo 002/2017, la compañía deberá iniciar el trámite para la modifi cación del permiso de operación a servicio regular.
+
+Dando cumplimiento a lo dispuesto en la disposición transitoria del acuerdo 005/2017 del CNAC y al artículo 5, del Acuerdo ministerial 002/2017, por medio de la presente solicito se autorice la modifi cación de nuestro permiso de operación, otorgado mediante acuerdo 005/2017 a fi n de cambiar la modalidad de no regular chárter a regular bajo las siguientes características:
+
+Ruta: Será la misma autorizada en el acuerdo 005/2017 Libertades: Serán las mismas autorizadas en el acuerdo 005/2017 Frecuencias: hasta 10 frecuencias semanales Equipo: autorizado consiste en B767 y A330”.
+
+Además señala que el presente pedido se fundamenta en lo establecido en Acta de Autoridades Aeronáuticas suscrita entre Ecuador y Colombia, el 11 de enero del 2012 que rige las relaciones aerocomerciales entre los dos países;
+
+Que, con ofi cio DGAC-YA-2017-0887-O de 20 de abril del 2017, se solicita a la compañía que “…aclare y precise si la modifi cación del Permiso de Operación que pretende su representada, es en los términos que constan en dicho Acuerdo 005/2017, esto es: “servicio de transporte aéreo público internacional, regular, de carga”; o como consta en su solicitud: permiso de operación para “transporte aéreo público, internacional, regular de carga y correo.
+
+Que, la compañía mediante ofi cio AV-PE/171-2017 de 21 de abril del presente año, aclara que “…el pedido se refi ere a la modifi cación de nuestro permiso de operación para transporte aéreo público, internacional, no regular charter, en la modalidad de carga, en los mismos términos que constan en el acuerdo 005/2017, por medio del cual se nos otorgó el permiso cambiando únicamente de “no regular charter” a “regular”.
+
+Que, el 25 de abril del 2017, mediante memorando DGAC- AB-2017-0460-M, se eleva a conocimiento del señor Director General de Aviación Civil, la solicitud presentada por la compañía TAMPA CARGO S.A.S., y se adjunta el respectivo Extracto para su legalización y su posterior publicación en la Página Web del CNAC;
+
+Que, mediante ofi cio No. DGAC-AB-2017-0062-O de 28 de abril del 2017, se notifi ca por escrito a las aerolíneas que operan en el indicado servicio, respecto de la solicitud de modifi cación por cambio de modalidad presentada por la compañía TAMPA CARGO S.A.S.;
+
+Que, la Directora de Comunicación Social Institucional con memorando DGAC-AX-2017-0203-M de 4 de mayo del 2017, comunica que el Extracto ya se encuentra publicado en el portal electrónico de la Institución, en la sección:
+
+Biblioteca/Consejo Nacional de Aviación Civil/Solicitudes que se tramitan en la Secretaría del CNAC/2017;
+
+Que, mediante memorando DGAC-OX-2017-1076-M de 19 de mayo del 2017, la Dirección de Inspección y Certifi cación, emite su informe técnico-económico, en el que indica que fi nancieramente la compañía TAMPA CARGO, demuestra los índices de solvencia, productividad, estabilidad y rentabilidad positivos, lo cual justifi caría su permanencia en el mercado; en cuanto al aspecto técnico Aeronáutico no existe inconveniente, por lo que en cumplimiento del Acuerdo Ministerial MTOP No. 002/2017, la compañía TAMPA CARGO puede continuar con el trámite para obtener la modifi cación de su actual Permiso de Operación por un Permiso de Operación de Transporte Aéreo Público Internacional regular de carga;
+
+Que, la Dirección de Asesoría Jurídica emite su informe con memorando DGAC-AE-2017-0788-O de 24 de marzo del 2017, en el que concluye que la solicitud de modifi cación del permiso de operación se adecúa a lo convenido bilateralmente entre Gobierno de la República de Ecuador y el Gobierno de la República de Colombia en el Acta de Reunión de Autoridades suscrita el 11 de enero del 2012, que la solicitud cumple con los requisitos de orden legal previstos en el Reglamento de Permisos de Operación para la Prestación de los Servicios de Transporte Aéreo y con la disposición constante en los Acuerdos Ministeriales ma osición berá d 002/201 10 de marzo del 2017, en lo rmino de 30 días, luego do 002/2017, la difi cación d aéreo reo en la mo CNAC mediante a arzo del 2017. transitoria de d dar cumplimiento al Art. 5 17 emitido por el M de marzo del 2017, en lo que resp o de 30 días, luego de la entrad 017, la compañía deberá inic cu dicho acuer r cumplimiento al Art. emitido por CARGO orte aé corre el CN mar dar cumplimiento al Art. 5 de 2017 emitido por el MTOP y q marzo del 2017, en lo que r ch No. 0 ter qu 05/201 no ue co establec Acuerd ce me
+
+Que, l mor a Dir a TA ec por TAMPA cado camb CA no se io ifi ca p ervici DGAC-A or e ABa NAC tró ta a n e el Bibliot se t om portal eca/C DG munica ele a d AC-A qu Comu X GO S.A mod A.S.;
+
+Registro Ofi cial Nº 57 números 002/2017 y 013/2017 de 09 de febrero y 09 de marzo de 2017, emitidos por el Ministerio de Transporte y Obras Públicas, así como, con la Disposición Transitoria constante en el Acuerdo No. 005/2017 de 24 de marzo de 2017; y, recomienda que la compañía debe presentar la designación de la Autoridad Aeronáutica de la República de Colombia que le faculte la operación del servicio aéreo regular exclusivo de carga en los términos que la compañía requiere para que pueda otorgar la modifi cación de cambio de modalidad del permiso de operación;
+
+Que, el Asesor Legal de la compañía, envía copia de la Designación de la Autoridad Aeronáutica de Colombia, con ofi cio S/N de 23 de junio del 2017;
+
+Que, la Dirección de Asesoría Jurídica emite su pronunciamiento en relación a la designación realizada por el Jefe de la Ofi cina de Transporte Aéreo de la Aeronáutica Civil de Colombia, con memorando DGAC-AE-2017- 0977-M, de 28 de junio del 2017, en el que la Designación se ajusta a la ruta y al servicio que en esta oportunidad la compañía requiere modifi car y por cumplidos los requisitos de orden legal y de política aeronáutica, no tienen objeción formal para que se atienda de manera favorable la solicitud de modifi cación del permiso de operación de TAMPA CARGO S.A.S.;
+
+Que, con memorando DGAC-AB-2017-0746-M de 6 de julio del 2017, la Dirección de Secretaría General emite su informe unifi cado en el que determina que se ha agotado todo el trámite administrativo en base al Reglamento de la materia y no existiendo objeción alguna en los informes técnico-económico y jurídico, se otorgue la modifi cación solicitada a favor de la compañía TAMPA CARGO S.A.S., a fi n de que se modifi que por cambio de modalidad para la prestación del servicio de transporte aéreo internacional, NO REGULAR, de carga, en la modalidad de charter por un Permiso de Operación de transporte aéreo público, internacional, REGULAR, de carga con las rutas, frecuencias y derechos solicitados así, las CLÁUSULAS PRIMERA Y SEGUNDA del ARTÍCULO 2 del Acuerdo No. 005/2017 de 24 de marzo del 2017;
+
+Que, el señor Presidente Constitucional de la República, mediante Decreto Ejecutivo No. 156, de 20 de noviembre del 2013, reorganizó al Consejo Nacional de Aviación Civil y a la Dirección General de Aviación Civil;
+
+Que, con Resolución No. 017/2014 de 22 de octubre del 2014, el Consejo Nacional de Aviación Civil, expide el Reglamento de Permisos de Operación para la Prestación de los Servicios de Transporte Aéreo, mismo que ha sido publicado en el Segundo Suplemento del Registro Ofi cial No. 397, de 16 de diciembre del 2014;
+
+Que, en virtud del Decreto No. 1277 de 16 de diciembre del 2016, se nombra como Director General de Aviación Civil, al señor Ingeniero Luis Ignacio Carrera Muriel; y, Con base a la delegación realizada en el Resolución No. 001/2013 de 24 de diciembre de 2013, el Director General de Aviación Civil, en uso de sus facultades legales y reglamentarias;
+
+Acuerda:
