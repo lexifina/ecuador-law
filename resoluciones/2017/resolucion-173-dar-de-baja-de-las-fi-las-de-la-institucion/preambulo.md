@@ -1,0 +1,27 @@
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+
+Considerando:
+
+Que, el artículo 147 numeral 9 de la Constitución de la República del Ecuador, determina: “Son atribuciones y deberes de la Presidenta o Presidente de la República, además de los que determine la ley; 9). Nombrar y remover a las ministras y ministros de Estado y a las demás servidoras y servidores públicos cuya nominación le corresponda.”;
+
+Que el artículo 65 de la Ley de Personal de la Policía Nacional, establece: “La baja, es el acto administrativo ordenado por autoridad competente, mediante el cual se dispone la separación de un miembro de la institución policial, colocándole en servicio pasivo. La baja de los Ofi ciales Generales y, dentro de los Ofi ciales Superiores, la de los Coroneles de Policía, se declarará mediante Decreto Ejecutivo; la baja de los demás grados Ofi ciales Superiores y Ofi ciales Subalternos, mediante Acuerdo Ministerial; y para el personal de Clases y Policías, por Resolución del Comandante General, previo dictamen de los Consejos respectivos.”;
+
+Que el artículo 66 de la Ley de Personal de la Policía Nacional, determina: “El personal policial será dado de baja por una de las siguientes causas: (…) g) Por haber cumplido el tiempo máximo de servicio activo de 36 años como Ofi cial y 36 años como Clases y Policía.”;
+
+Que, mediante Decreto Ejecutivo No. 632, de 17 de enero del 2011, el señor Economista Rafael Correa Delgado, Presidente Constitucional de la República del Ecuador, a esa fecha, decretó la reorganización de la Policía Nacional, disponiendo que la representación legal, judicial y extrajudicial de la Policía Nacional, sea asumida por el Ministerio del Interior;
+
+Que, mediante Decreto Ejecutivo No. 8 de 24 de mayo de 2017, artículo primero, El señor Licenciado Lenín Moreno Garcés, Presidente Constitucional de la República del Ecuador, nombra como Titular del Ministerio del Interior, al señor Magister César Navas Vera;
+
+Que, el señor Director de Personal de la Policía Nacional, mediante Ofi cio No. 2016-052-DGP-ASL, de 26 de enero del 2016, remite al H. Consejo de Generales de la Policía Nacional, la hoja de vida profesional del señor Coronel de Policía de E.M. de Intendencia PABLO ANÍBAL FIGUEROA ZALDUMBIDE; y, el reporte del Sistema Informático Integrado SIIPNE 3w, en el que se determina que el referido Ofi cial Superior, cumple 36 años de servicio en la Institución Policial el 29 de febrero del 2016;
+
+Que, el señor Coronel de Policía de E.M. de Intendencia PABLO ANÍBAL FIGUEROA ZALDUMBIDE, con fecha 29 de febrero del 2016, ha cumplido el tiempo máximo esto es de 36 años de servicio activo en la Policía Nacional; por consiguiente debe ser dado de baja;
+
+Que, mediante Resolución No. 2016-206-C-sG-PN de 24 de febrero de 2016, emitida por el Consejo de Generales de la Policía Nacional, resuelve: “1.- SOLICITAR al señor Comandante General de la Policía Nacional, que de conformidad a lo dispuesto en el Art. 65 inciso segundo de la Ley de Personal e la Policía Nacional, se digne alcanzar el correspondiente Decreto Ejecutivo, mediante el cual y con fecha 29 de FEBRERO DEL 2016 el señor Coronel de Policía de E.M. de Intendencia PABLO ANÍBAL FIGUEROA ZALDUMBIDE, sea dado de Baja de las fi las policiales, de conformidad a lo dispuesto en el Art. 66 literal g) de la Ley de Personal de la Policía Nacional; sin perjuicio, a lo que se resuelva en el trámite de conducta profesional seguido en su contra.”.;
+
+Que, mediante Ofi cio No. 0455-CG-2017 de 25 de febrero de 2017, el señor Comandante General de la Policía Nacional, remite al señor Ministro del Interior copia S/N a través del cual el señor Crnl. de Policía Aníbal Figueroa Zaldumbide expone sobre su baja de las fi las policiales, y solicita que considerando el Ofi cio No. 2016-629-CsG- PN de 10 de marzo de 2016, se alcance el correspondiente Decreto Ejecutivo con el que se resuelva la baja del referido señor Ofi cial Superior por haber cumplido el tiempo de máximo de permanencia en la Institución Policial;
+
+Que el señor Ministro de Interior, atendiendo la petición formulada por el Comandante General de la Policía Nacional, mediante Ofi cio No. 0455-CG-2017 de 25 de febrero de 2017, cumpliendo con la normativa vigente, hace conocer al señor Presidente Constitucional de la República del Ecuador, la Resolución antes citada, para que en ejercicio de sus facultades mediante Decreto Ejecutivo proceda a dar de baja de las fi las policiales al señor Coronel de Policía de E.M. de Intendencia PABLO ANÍBAL FIGUEROA ZALDUMBIDE; y, el E de la P e los qu as y min públicos 65 de la Ley de Pers e: “La baja, es dad compe de sideran 47 numeral 9 de l cuador, determina:
+
+Presidenta o Presid e determine la ley; 9). Nomb nistros de Estado y a las dem s cuya nominación co la Ley de Personal de la Po ja, es el acto administra la C : “Son sidente de ley; 9). Nombr stros de Estado y a las i PÚ Consi Ec Pr ue determine la ley; 9). Nombrar inistros de Estado y a las demás s cos cuya nominación le correspo titución tribucio n de se n epúbli emover rvidora y ca, la el c con nfor a Ley rr orm de P Coma ad cía Na ndante 16, em aciona luc miti ión N tid de baj n la ; el t Policía ; a la Po e Po GUER cha licía pondien 29 de al e te De F ispuesto a Po resu ral de o en or suelve: la P Suplemento – Registro Ofi cial Nº 99 En ejercicio de las atribuciones conferidas por el artículo 147, numeral 9 de la Constitución de la República;
+
+Decreta:
