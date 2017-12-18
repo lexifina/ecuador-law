@@ -1,0 +1,1 @@
+agosto de 1984; y la Ley de Cesantía y Mortuoria para los Empleados Civiles de la Comisión de Tránsito del Guayas, publicada en el Registro Oficial 910 del 8 de abril de 1988; así como sus reglamentos.
