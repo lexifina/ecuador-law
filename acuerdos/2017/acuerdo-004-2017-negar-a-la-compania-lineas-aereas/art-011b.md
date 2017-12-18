@@ -1,0 +1,1 @@
+ARTÍCULO 11.- “La aerolínea” debe iniciar los trámites para obtener el reconocimiento del Certifi cado de Explotador de Servicios Aéreos (AOCR), ante la Dirección General de Aviación Civil, en un plazo no mayor a 30 días, contados desde la fecha de notifi cación del presente Acuerdo. En caso de incumplimiento se procederá conforme lo determina la Ley.
