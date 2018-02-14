@@ -1,0 +1,1 @@
+ARTÍCULO 3.- Salvo lo dispuesto en los artículos precedentes, los demás términos y condiciones de los Acuerdos No. 023/2016 de 26 de octubre del 2016 y No. 31/2017 de 07 de diciembre del 2017, se mantienen vigentes y sin ninguna modifi cación.
