@@ -1,0 +1,1 @@
+CUARTA.- En el Código Orgánico de Organización Territorial, en el artículo 54, literal r) sustitúyase por el siguiente: “Crear las condiciones materiales para la aplicación de políticas integrales y participativas en torno a la regulación del manejo responsable de la fauna urbana promoviendo el bienestar animal”.

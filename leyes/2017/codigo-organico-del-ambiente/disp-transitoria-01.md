@@ -1,0 +1,3 @@
+PRIMERA.- En la Ley Orgánica de Salud, inclúyase:
+
+64 – Miércoles 12 de abril de 2017 1. En el artículo 6 al inicio del numeral 22: “En coordinación con la Autoridad Ambiental Nacional”. 2. En los artículos 97, 98 y 100, sustitúyase: “La autoridad sanitaria nacional” por: “la Autoridad Ambiental Nacional”. 3. En el artículo 103 al final del inciso 3, luego de “establecidas para el efecto” lo siguiente: “por la Autoridad Ambiental Nacional”. 4. En el artículo 104 inciso 2, sustitúyase “Las autoridades de salud” por “la Autoridad Ambiental Nacional”. 5. En el artículo 107, al inicio sustituir “La Autoridad Sanitaria Nacional” por “la Autoridad Ambiental Nacional” y elimínese “en coordinación con otros organismos competentes”.
