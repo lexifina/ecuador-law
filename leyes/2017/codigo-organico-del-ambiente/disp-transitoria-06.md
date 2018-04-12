@@ -1,0 +1,1 @@
+SEXTA.- Sustitúyase el inciso primero del artículo 588 del Código Civil, por el siguiente: Se reputan inmuebles, aunque por su naturaleza no lo sean, las cosas que están permanentemente destinadas al uso, cultivo y beneficio de un inmueble, sin embargo de que puedan separarse sin detrimento. Tales son, por ejemplo:

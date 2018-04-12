@@ -1,0 +1,1 @@
+TERCERA.- En la Ley de Comercialización y Empleo de Plaguicidas, artículo 15 sustitúyase “la Ley de Gestión Ambiental, en la Ley de Prevención y Control de la Contaminación Ambiental” por “el Código Orgánico del Ambiente”.
