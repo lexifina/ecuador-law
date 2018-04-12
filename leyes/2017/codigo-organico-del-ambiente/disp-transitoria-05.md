@@ -1,0 +1,1 @@
+QUINTA.- Añádase como último inciso del artículo 585 del Código Civil, el siguiente: Para efectos de lo previsto en este Código, las especies animales y vegetales serán consideradas conforme a lo determinado en este artículo, sin perjuicio de las limitaciones y del resguardo, protección y bienestar animal que reconocen las leyes especiales.
