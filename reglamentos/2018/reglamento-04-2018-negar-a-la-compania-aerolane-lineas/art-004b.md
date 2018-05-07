@@ -1,0 +1,1 @@
+ARTÍCULO 4.- Salvo lo dispuesto en los artículos precedentes, los demás términos y condiciones de los Acuerdos 075/2013 de 15 de noviembre del 2013, modifi cado con Acuerdos No. 06/2014 de 02 de mayo del 2014 y No. 024/2016 de 26 de octubre de 2016, se mantienen vigentes y sin ninguna modifi cación.
