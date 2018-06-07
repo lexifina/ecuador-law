@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Salvo lo dispuesto en el artículo precedente, los demás términos y condiciones del Acuerdo No. 046/2015 de 16 de diciembre del 2015, modifi cado con Acuerdos No. 016/2016 de 17 de junio de 2016 y No. 27/2017 de 31 de octubre del 2017, se mantienen vigentes y sin ninguna modifi cación.
