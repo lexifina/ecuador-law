@@ -1,0 +1,41 @@
+EL DIRECTOR GENERAL DE AVIACIÓN CIVIL
+
+Considerando:
+
+Que, mediante Acuerdo No. 075/2013 de 15 de noviembre del 2013, modifi cado con Acuerdos No. 06/2014 de 02 de mayo del 2014, No. 024/2016 de 26 de octubre del 2016 y No. 04/2018 de 03 de abril del 2018, el Consejo Nacional de Aviación Civil, renovó a la compañía AEROLANE Líneas Aéreas Nacionales del Ecuador S.A. (LATAM AIRLINES ECUADOR), su concesión de operación para la prestación del servicio de transporte aéreo público, doméstico, regular, de pasajeros, carga y correo, en forma combinada;
+
+Que, con ofi cio S/N de 17 de abril de 2018, el Gerente General de la compañía AEROLANE, Líneas Aéreas Nacionales del Ecuador S.A. (LATAM AIRLINES ECUADOR), manifi esta y solicita:
+
+“...II 2.1 De conformidad con el Reglamento de Permisos de Operación para la explotación de servicios de transporte aéreo comercial, proporcionamos la siguiente información: a. LATAM aspira obtener la modifi cación de la Concesión de Operación del servicio de transporte aéreo doméstico regular de pasajeros, carga y correo, en forma combinada, para aumentar una frecuencia más en la ruta Cuenca, en tal sentido la Cláusula segunda, rutas y frecuencias, respecto a la ruta hacia / desde Cuenca, constará: • Quito – Cuenca – Quito hasta veinte y dos (22) frecuencias semanales (...) VI 6.1 Fundado en las disposiciones Constitucionales y legales citadas precedentemente, solicito autorice a Aerolane, Líneas Aéreas Nacionales del Ecuador S.A. (Latam Airlines Ecuador) la modifi cación de la Concesión de Operación del servicio de transporte aéreo doméstico de pasajeros, carga y correo, en forma combinada, en los términos que se dejan expuestos, esto es, el incremento de frecuencias en la ruta que se describe en el número II, 2.1 a).”;
+
+Que, con memorando Nro. DGAC-AB-2018-0335-M de 19 de abril de 2018, se elevó a conocimiento del señor Director General de Aviación Civil, la solicitud presentada por la compañía AEROLANE Líneas Aéreas Nacionales del Ecuador S.A. (LATAM AIRLINES ECUADOR), adjuntando el Extracto para su legalización y su posterior publicación en uno de los periódicos de amplia circulación nacional y en la Página Web Institucional;
+
+Que, mediante ofi cio Nro. DGAC-AB-2018-0040-O de 20 de abril de 2018, se remite al Gerente General de la compañía AEROLANE Líneas Aéreas Nacionales del Ecuador S.A. (LATAM AIRLINES ECUADOR), el Extracto de la solicitud de modifi cación de la Concesión de Operación, doméstica, regular, de pasajeros, carga y correo, en forma combinada, a fi n de que proceda con la publicación del mismo de conformidad con el Art. 45 del Reglamento de la materia, así como lo indicado por la Prosecretaría del CNAC con memorando Nro.DGAC- SGC-2018-0027-M de 29 de enero del 2018;
+
+Que, con ofi cio s/n de 27 de abril de 2018 el Gerente General de la compañía AEROLANE S..A (LATAM AIRLINES ECUADOR), cumple en remitir la publicación del Extracto realizada en el diario El Telégrafo”, el día
+
+Que, con memorando Nro. DGAC-AX-2018-0155-M de 24 de abril de 2018, el Director de Comunicación Social informa que el Extracto correspondiente a la solicitud de el R a ciuda 18. lia Illescas Jiménez, Minis nte Acuerdo M e su suscripción, Registro Ofi cial. d Quito, D.M., a los 09 día llescas Jiménez, Ministra de Min sin , a los 09 días ide rial. sente de Re ad Quito, D.M., a los 09 días cas Jiménez, Ministra entr juicio d ará en de su de de p t mes de de 2.1 a mino frecu ”; j nos nc eros, ue s E n del s carga Aé cuador servic rea
+
+r) l entem s Nac osicion mente, s Co a Dire po ue, co de ab t on me e la ru an exp ta qu de t eo, en uest odifi transpo for .- Refo de ab ecto el 2018, em to: “(…) A Deja rtículo 2 del Acuerdo M abril de 2018” buciones y d Lito istra d
+
+Acuerda:
+
+rmar el Acuerdo M ril de 2018, en el cual se l Acuerdo Ministerial Nro. emitido por esta Ca , “(…) n efec o 2 del Acuerdo Ministerial N 2018”, en el que se señal Ministeria n el cual se s Acuerdo Ministerial Nr itido por est ni cutivo N Minist or bri el Acuerdo Ministerial Nro. 201 8, emitido por esta Cartera de Es ) Articulo 1.- Dejar sin 2.1 O . 201 a: ) 026 de - a aér L erac reo co ción mer confo par rmida y soli O S.A. icita:
+
+LAN (LATA de 201 E, L , lo para sen Oper ular de AM a ración al, spira ropo xplotac rcion el Reg ción lam Acu modifi c 2014, N 8 de 03 Civil, r Nacionales del Ecuador S ADOR), su concesión de ervicio de tran pasajeros, c nsiderando uerdo No. 075/2013 ado con Acuerdos N o. 024/2016 de 26 de octub 3 de abril del 2018, el Cons renovó a la compañ cionales del Ecuador S.A. (LA R), su concesión de operación p de transporte aéreo públic 3 de 1 s No. 06/2 26 de octubr e abril del 2018, el Co novó a la com RAL D Con cue ca No 3 de abril del 2018, el Consejo , renovó a la compañía AERO nales del Ecuador S.A. ( e noviem 4 d co la p d e 02 d 2016 y acional e la SGC Reg Pros egla ret cació ent do forma c n del tu méstic comb ud ca, M AIR de mo neas A RLIN di Ger éreas E AB-201 ente G E AM AIR de ue, co eral I on ofi a -0027- el C M de la mate NAC ada, de co eria ular, a fi n d nfo Registro Ofi cial Nº 261 modifi cación de la Concesión de Operación, presentado por la compañía AEROLANE, Líneas Aéreas Nacionales del Ecuador S.A., ya se encuentra publicado en la página web institucional, en la Sección Biblioteca/ Consejo Nacional de Aviación Civil/Solicitudes que se tramitan en la Secretaria del CNAC/2018;
+
+Que, la Dirección de Asesoría Jurídica con memorando Nro. DGAC-AE-2018-0599-M de 02 de mayo de 2018, en su informe concluye que la peticionaria cumple con los requisitos de orden legal previstos en el Reglamento de Permisos de Operación para la Prestación de los Servicios de Transporte Aéreo Comercial; que el incremento de la frecuencia en la ruta Quito-Cuenca-Quito, planteada por AEROLANE S.A. (LATAM AIRLINES ECUADOR), se encuentra respaldado en los Principios de Política Aeronáutica dentro de los criterios de política de acceso a los mercados nacionales; y, recomienda que no existe objeción para que se continúe con el trámite reglamentario y se atienda favorablemente la modifi cación solicitada por la aludida compañía;
+
+Que, la Dirección de Inspección y Certifi cación Aeronáutica, con memorando Nro. DGAC-OX-2018- 1027-M de 09 de mayo de 2018, concluye y recomienda que técnicamente no existe objeción para que se atienda favorablemente la solicitud de la compañía; por lo que desde el punto de vista económico y técnico no hay objeción alguna;
+
+Que, la Dirección de Secretaría General ha presentado el informe unifi cado, con memorando Nro. DGAC-AB-2018- 0425-M de 18 de mayo de 2018, en el que concluye que se ha agotado todo el trámite previsto en el Reglamento de la materia y recomienda por no existir objeción alguna, se otorgue la modifi cación solicitada por la compañía AEROLANE, Líneas Aéreas Nacionales del Ecuador S.A. (LATAM AIRLINES ECUADOR), para incrementar UNA frecuencia en la ruta Quito - Cuenca - Quito, esto es, de veintiún (21) a veintidós (22) frecuencias semanales;
+
+Que, el señor Presidente Constitucional de la República, mediante Decreto Ejecutivo No. 156, de 20 de noviembre del 2013, reorganizó al Consejo Nacional de Aviación Civil y a la Dirección General de Aviación Civil;
+
+Que, mediante RESOLUCIÓN No. 001/2013, de 24 de diciembre del 2013, el pleno del Consejo, delegó ciertas atribuciones al Director General de Aviación Civil, entre ellas, la prevista en el ARTÍCULO 1.- “Delegar al Director General de Aviación Civil, la facultad de resolver las solicitudes para modifi car o suspender temporal y parcialmente las Concesiones y Permisos de operación otorgados por el Consejo Nacional de Aviación Civil, cumpliendo con los requisitos establecidos en la reglamentación de la materia”;
+
+Que, en virtud del Decreto No. 239 de 12 de diciembre de 2017, se designa al señor Carlos Javier Álvarez Mantilla como Director General de Aviación Civil;
+
+Que, con Resolución No. 018/2017 de 11 de diciembre del 2017, el Consejo Nacional de Aviación Civil, Expide el Reglamento de Permisos de Operación para la Prestación de los Servicios de Transporte Aéreo Comercial, mismo que ha sido publicado en el Registro Ofi cial No. 188 de 26 de febrero del 2018; y, Con base a la delegación realizada en la RESOLUCIÓN No. 001/2013, de 24 de diciembre de 2013, el Director General de Aviación Civil
+
+Acuerda:
