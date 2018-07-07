@@ -1,0 +1,1 @@
+PRIMERA.- Deróganse todas las disposiciones concernientes al procedimiento administrativo, procedimiento administrativo sancionador, recursos en vía administrativa, caducidad de las competencias y del procedimiento y la prescripción de las sanciones que se han venido aplicando.
