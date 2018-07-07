@@ -1,0 +1,1 @@
+SEGUNDA.- Derógase la Ley de Modernización del Estado, Privatizaciones y Prestación de Servicios Públicos por parte de la Iniciativa Privada, publicada en el Registro Oficial No. 349, de 31 de diciembre de 1993 y sus reformas.
