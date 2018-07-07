@@ -1,0 +1,1 @@
+OCTAVA.- A partir del tercer mes, desde la fecha de publicación de este Código en el Registro Oficial, se derogan las normas de rango de ley o aquellas de inferior jerarquía, que contengan disposiciones relacionadas con las especies valoradas.
