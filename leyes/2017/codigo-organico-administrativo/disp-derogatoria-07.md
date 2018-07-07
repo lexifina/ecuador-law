@@ -1,0 +1,1 @@
+SÉPTIMA.-Deróganse los artículos 350 a 353 y el Capítulo Siete del Título Ocho del Código Orgánico de Organización Territorial Autonomía y de Descentralización, publicado en el Suplemento del Registro Oficial No. 303, de 19 de octubre de 2010.
