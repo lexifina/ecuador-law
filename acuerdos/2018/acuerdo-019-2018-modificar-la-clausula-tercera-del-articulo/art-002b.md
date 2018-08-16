@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Salvo lo dispuesto en el artículo precedente, los demás términos y condiciones del Acuerdo No. 010/2014 de 08 de abril del 2014, modifi cado con Acuerdos No. 019/2016 de 03 de agosto del 2016 y No. 32/2017 de 07 de diciembre del 2017, se mantienen vigentes y sin ninguna modifi cación.
