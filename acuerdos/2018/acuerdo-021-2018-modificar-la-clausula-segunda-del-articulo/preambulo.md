@@ -1,0 +1,39 @@
+EL DIRECTOR GENERAL
+
+Considerando:
+
+Que, mediante Acuerdo No. 014/2017 de 28 de julio del 2017, el Consejo Nacional de Aviación Civil, renovó el Permiso de Operación a la compañía AMERICAN AIRLINES INC., para la prestación del servicio de transporte aéreo público, internacional, regular, de pasajeros, carga y correo, en forma combinada;
+
+Que, con ofi cio S/N de 14 de junio de 2018, la Apoderada General de la compañía AMERICAN AIRLINES INC., solicita:
+
+“…se modifi que el Permiso de Operación en su ARTÍCULO SEGUNDO eliminando la ruta Dallas-Quito-Dallas y sus cinco (5) frecuencias semanales debido a razones operativas que no presentan condiciones favorables para que la aerolínea pueda seguir operando la ruta. La fecha de cancelación de la ruta Dallas – Quito – Dallas será el 22 de agosto del 2018...”;
+
+Que, mediante memorando Nro. DGAC-AB-2018- 0537-M de 22 de junio de 2018, se elevó a conocimiento del señor Director General de Aviación Civil, la solicitud presentada por la compañía AMERICAN AIRLINES INC., adjuntando el Extracto para su legalización y posterior publicación en uno de los periódicos de amplia circulación nacional y en la Página Web Institucional;
+
+Que, con ofi cio Nro. DGAC-AB-2018-0072-O de 25 de junio de 2018, se remite a la compañía AMERICAN AIRLINES INC., el Extracto de la solicitud de modifi cación del Permiso de Operación internacional, regular, de pasajeros, carga y correo, en forma combinada, a fi n de que proceda con la publicación del mismo de conformidad con el Art. 45 del Reglamento de la materia;
+
+Que, la Dirección de Inspección y Certifi cación Aeronáutica, en su informe técnico económico unifi cado presentado con memorando Nro. DGAC-OX-2018-1414-M de 29 de junio de 2018, concluye y recomienda que la modifi cación solicitada por la compañía AMERICAN AIRLINES INC., a fi n de disminuir la operación de la ruta Dallas-Quito-Dallas, cumple con lo que establece los artículos 50, 52 literal a) y 55 del Reglamento de Permisos de Operación para la Prestación de los Servicios de Transporte Aéreo Comercial; y, que no involucra incremento de equipos de vuelo a los ya autorizados, por lo que no existe inconveniente de orden técnico-aeronáutico para que se continúe con el trámite respectivo;
+
+Que, la Dirección de Asesoría Jurídica con memorando Nro. DGAC-AE-2018-0929-M de 29 de junio de 2018, presenta su informe en el que concluye que el pedido de modifi cación cumple con los requisitos previstos en el
+
+Art. 7 del Reglamento de Permisos de Operación para la Prestación de los Servicios de Transporte Aéreo Comercial, que la disminución de derechos aerocomerciales se enmarca en el literal a) del Art. 52 Ibídem, que la solicitud detalla la ruta y número de frecuencias que se pretende cancelar y las razones que lo motivan; que la disminución de la ruta y frecuencias con destino (hacia y desde) Dallas es por iniciativa propia de la peticionaria, por lo que no debería contemplarse la realización de Audiencia Precia de Interesados; y, recomienda que se puede aprobar la solicitud de modifi cación del Permiso de Operación de la compañía AMERICAN AIRLINES INC., por cancelación de la ruta Dallas-Quito-Dallas, cinco (5) frecuencias semanales, del Permiso de Operación otorgado mediante Acuerdo No. 014/2017 de 28 de julio del 2017;
+
+Que, con memorando Nro. DGAC-AX-2018-0263-M de 04 de julio de 2018, el Director de Comunicación Social Institucional, informa que el Extracto de la solicitud de modifi cación del Permiso de Operación presentada por la compañía AMERICAN AIRLINES INC., se encuentra publicado en el portal electrónico de la Institución, en la sección: Biblioteca/Consejo Nacional de Aviación Civil/ Solicitudes que se tramitan en la Secretaría del CNAC/2018;
+
+Que, mediante ofi cio sin número de 10de julio de 2018, la compañía AMERICAN AIRLINES INC., remite la publicación del Extracto realizada en el Diario “El Comercio, el 5 de julio del 2018;
+
+Que, con memorando Nro. DGAC-AB-2018-0600-M de 12 de julio de 2018, la Dirección de Secretaría General presenta el informe unifi cado, en el que concluye que se ha agotado todo el trámite previsto en el Reglamento de la materia y que con base a los informes Técnico Económico y Jurídico presentados, recomienda se otorgue la modifi cación del Permiso de Operación, internacional, regular, solicitado por la compañía AMERICAN AIRLINES INC., para disminuir la ruta y frecuencias: “Dallas – Quito – Dallas, cinco (5) frecuencias semanales”; y, que la fecha de cancelación de esta ruta será el 22 de agosto de 2018, conforme lo indicado por la propia compañía peticionaria.
+
+Que, el señor Presidente Constitucional de la República, mediante Decreto Ejecutivo No. 156, de 20 de noviembre de 2013, reorganiza al Consejo Nacional de Aviación Civil y a la Dirección General de Aviación Civil;
+
+Que, mediante RESOLUCIÓN No. 001/2013, de 24 de diciembre de 2013, el pleno del Consejo, delegó ciertas atribuciones al Director General de Aviación Civil, entre ellas, la prevista en el ARTÍCULO 1.- “Delegar al Director General de Aviación Civil, la facultad de resolver las solicitudes para modifi car o suspender temporal y parcialmente las Concesiones y Permisos de operación otorgados por el Consejo Nacional de Aviación Civil, cumpliendo con los requisitos establecidos en la reglamentación de la materia”;
+
+Que, en virtud del Decreto No. 239 de 12 de diciembre de 2017, se designa al señor Carlos Javier Álvarez Mantilla como Director General de Aviación Civil; y, Con base a la delegación realizada en la RESOLUCIÓN No. 001/2013, de 24 de diciembre de 2013, el Director General de Aviación Civil Pá ofi cio 2018, NC., el E e Operación internacional correo, en forma combin cación del mism nto de la ma AMER para su leg de los periódicos d gina Web Institucion Nro. DGAC-AB se remite a la compañía Extracto de la solicitud Operación internacional, regular o, en forma combinada, a fi n de q el mismo de conformidad co e a onal;
+
+AB-2018-007 e remite a la compañía tracto de la soli de Av añía AM cto p de ági o 8, se remite a la compañía AM l Extracto de la solicitud de modifi eración internacional, regu y p a circu sterior lación C., Q de 1 de 25 RICAN Ju ha mate uríd sent agot a ta e do julio inf memor de 20 lio rando o de acto r el 201 o N AIR realiza de 1 LINES d 0de ju n de dism cin rm l Perm la c q pres miso d o ue con entad l trám base a unifi ca mite p Nro. Direcc do e . DGA ión eo carga y ficio S/N a compa ermiso de Opera do la ruta ias se l de ión a la co para la prestació público, internaci correo, en forma co N de 14 de junio de 2018, l pañía AMERICAN A de Operación en su ARTÍCUL n cional combinad de 14 de junio de 2018 ñía AMERICA No. 014 cional ració pa p y c /N de 14 de junio de 2018, la A mpañía AMERICAN AIRLINES ME servi regular, ICAN io de vó N In de m A derada Da Perm 14/ MER allasso RICA uit y ficaci N A pla y, reco ón del op rse la mien ia rea on de de la cu o motiv stino enci an; qu ( dem, q s qu ., 04 d Ins , con j 7 de Da e Oper 28 de as, c ación NES IN nco que s so de NC ción se pued Ope nco contin ección AE-201 rme en el que concluye qu mple con los requisitos nto de Permisos cios de Tran de de la Pre Comercial; os de vuelo a los y nveniente de orden úe con el trámite res n de Asesoría Jurídica con 18-0929-M de 29 de en el que concluye que el pedid con los requisitos previstos en ermisos de Operación para a a n técn respectivo de Asesoría Jurídica co -0929-M de 2 p al a) y para la o Co pos onv nú n de Asesoría Jurídica con m 018-0929-M de 29 de junio de n el que concluye que el pe in zados -aeroná olucra por lo os en al D orando C tem opera Civi olve mpora ció er y tor G s la pre Genera e Directo evista l p or UCIÓN leno d c N No l n C nal de A vil;
+
+8, de
+
+Que glame ump ntació rc otorgad liendo almen os po tudes te la el Aviaci para nera ARTÍC ón Registro Ofi cial Nº 306
+
+Acuerda:
