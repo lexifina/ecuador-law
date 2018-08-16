@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Salvo lo dispuesto en el artículo precedente, los demás términos y condiciones de los Acuerdos Nos. 015/2016 de17 de junio del 2016, 33/2017 de 7 de diciembre del 2017 y 10/2018 de 8 de mayo del 2018, se mantienen vigentes y sin ninguna modifi cación.
