@@ -1,0 +1,1 @@
+PRIMERA.- En el plazo máximo de treinta (30) días, contados a partir de la vigencia de la presente Ley, el Servicio de Rentas Internas y el Ministerio de Desarrollo Urbano y Vivienda aprobarán la resolución de carácter general, con los parámetros de aplicación del beneficio de devolución de IVA, para la construcción de los proyectos de vivienda de interés social calificados.

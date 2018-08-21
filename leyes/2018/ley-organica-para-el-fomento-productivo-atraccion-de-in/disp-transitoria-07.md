@@ -1,0 +1,1 @@
+SÉPTIMA.- En el plazo de treinta (30) días, el ente rector de las Finanzas Públicas expedirá la normativa correspondiente para la aplicación de las disposiciones relativas a la emisión de dictamen vinculante respecto de los planes de inversión y reinversión de las empresas públicas.
