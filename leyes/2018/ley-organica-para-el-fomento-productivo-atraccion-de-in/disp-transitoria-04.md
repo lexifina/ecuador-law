@@ -1,0 +1,1 @@
+CUARTA.- El Servicio de Rentas Internas, el Servicio Nacional de Aduana del Ecuador y el Instituto Ecuatoriano de Seguridad Social deberán emitir en el plazo de 30 días contados a partir de la vigencia de la presente ley, en aquellos casos que fuere necesario, las resoluciones que viabilicen la aplicación de la remisión y la reducción contempladas en esta Ley.
