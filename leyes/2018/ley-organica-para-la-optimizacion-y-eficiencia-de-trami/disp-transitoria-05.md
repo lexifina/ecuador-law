@@ -1,0 +1,1 @@
+Quinta.- A continuación del artículo 52 del Código Tributario, publicado en el Suplemento del Registro Oficial No. 38 de 14 de junio del 2005, agréguese la siguiente disposición: “Art. 52.1.- Se podrán extinguir las deudas tributarias en aplicación de sistemas de compensación fiscal establecidos en la Ley.”
