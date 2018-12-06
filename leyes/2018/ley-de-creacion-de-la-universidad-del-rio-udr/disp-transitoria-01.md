@@ -1,0 +1,1 @@
+PRIMERA.- Para designación de los órganos colegiados y de las máximas autoridades de la Universidad del Río - UDR, se estará a lo establecido en la Constitución de la República, la. Ley Orgánica de Educación Superior, y los reglamentos correspondientes.
