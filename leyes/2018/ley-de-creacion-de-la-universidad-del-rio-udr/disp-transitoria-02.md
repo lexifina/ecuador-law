@@ -1,0 +1,1 @@
+SEGUNDA.- En el plazo máximo de noventa. (90) días a partir de la designación o elección de sus autoridades, el Órgano Colegiado Académico Superior aprobará los estatutos y seguirá el trámite correspondiente ante el Consejo de Educación Superior
