@@ -1,0 +1,1 @@
+Primera.- En el artículo 43 de la Ley Orgánica de Servicio Público de Energía Eléctrica modifícase el primer inciso de la siguiente manera: luego de la frase “La actividad de distribución y comercialización de electricidad” incorpórase el texto: “, exceptuando el servicio de carga de vehículos eléctricos,”

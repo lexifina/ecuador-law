@@ -1,0 +1,1 @@
+Tercera.– Sustitúyase el último inciso del artículo 209 del Código Orgánico Monetario y Financiero por el siguiente: “La Junta podrá establecer incentivos para la implementación de esta disposición, para ello tendrá en consideración a las operaciones de crédito para proyectos en materia de eficiencia energética.”.
