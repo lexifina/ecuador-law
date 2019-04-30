@@ -1,0 +1,1 @@
+PRIMERA.- El órgano rector y planificador del deporte, educación física y recreación en el país en un término de sesenta días a partir de la publicación de la presente Ley en el Registro Oficial, expedirá el acto normativo que regule los requisitos que deben cumplir los escenarios deportivos para obtener la licencia correspondiente.
