@@ -1,0 +1,1 @@
+TERCERA.- El ente rector de la política pública de gestión de riesgos en un término de sesenta días a partir de la publicación de la presente Ley en el Registro Oficial, emitirá la normativa correspondiente en materia de prevención y gestión de riesgos en escenarios y eventos deportivos.
