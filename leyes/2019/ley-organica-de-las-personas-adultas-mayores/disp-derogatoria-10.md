@@ -1,0 +1,1 @@
+DÉCIMA.- Deróguese la Ley sin número, publicado en el Registro Oficial No. 744 de 29 de abril de 2016. DÉCIMA PRIMERA.- Deróguese el Reglamento para la aplicación de la Ley del Anciano. DÉCIMA SEGUNDA.- Deróguese las Leyes de igual o menor jerarquía que se opongan a la presente Ley.

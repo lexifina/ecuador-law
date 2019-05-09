@@ -1,0 +1,1 @@
+PRIMERA.- En el plazo de ciento ochenta días contados a partir de la publicación de la presente Ley en el Registro Oficial, el Presidente Constitucional de la República expedirá el Reglamento General a la presente Ley.
