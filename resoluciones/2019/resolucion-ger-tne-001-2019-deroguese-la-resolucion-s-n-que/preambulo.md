@@ -1,0 +1,15 @@
+EMPRESA ESTATAL TRANSPORTES
+
+Considerando:
+
+Que, mediante Decreto Ejecutivo 1447-C publicado en el Registro Ofi cial 325 de 6 de Octubre de 1971, se creó la Empresa Estatal Transportes Navieros Ecuatorianos – TRANSNAVE, con el objeto de realizar el transporte de agua dentro y fuera del país de carga y pasajeros cuyo movimiento sirva en especial a los intereses vitales de la Nación, como se establece en los considerandos;
+
+Que, mediante Decreto Supremo 1152, publicado en el Registro Ofi cial 283 de 25 de Febrero de 1977, se reforma el Estatuto jurídico de Creación de la Empresa Estatal Transportes Navieros Ecuatorianos – TRANSNAVE, con el objeto de realizar el transporte comercial marítimo y tas -03-P e recom Juríd de inic Nro. VDBM-ENF-2019-03-P uidación). Por lo expues er los puntos exp teadas para ARMA Una vez de Venta rec ceptar el cronogra para el proceso de mientras dure el pro mienda a usted di dica de la empresa, la ela cio para la venta de VDBM-ENF-2019-03-P (mientras ón). Por lo expuesto, se solicit ntos expuestos en el Acta y l ma e Ven proceso de disponga a a de la empresa, la e o para la vent e Fárma e: “Una nta d acep s p m m ídica de la empresa, la elabor nicio para la venta de bienes m DBM-ENF-2019-03-P (mient Uste activid Nro. VD quid d como ades y os C D dació erencia ión de . f feb .) A o e brero en l e 2 la ciud UESE Y CÚM in pe ció perjuicio n entra o O ar es ure mpres uidaci g. M a Púb aría C Quito, Dist LASE unto 03-P CIÓN). bases -P (M CIÓN), de bienes muebles d ón. 3.- Recomendar se ía Jurídica de l EP en Liqu o para a Empr idación resol ridad se acoja o para el proceso de (MIENTRAS DURE 2.- Recomendar a para el proceso de Venta MIENTRAS DURE N), de bienes muebles de ENFA Recomendar se disponga a ca de la Empresa Pública el de Ven RE EL PR r a la máxim ara el proceso de Vent ENTRAS DUR sión Nr de la E iquida torid to p (M s para el proceso de Venta Nro (MIENTRAS DURE EL PRO de bienes muebles de ENF o nogra Nro. VD CES endar ma de os Art SO D toridad VDBM- E d p per dure nanci rtinent o era es 3. y a DE Disp M-E LIQU ENF UID s técn F-2019 ve ón, pub nicas d nta blicac d ncurso direc O MA ied P en Liq ució proc ad de iquid fin oceso d la E e proc l ner unta d ced a la V CIÓN Je Autor VDBM-ENF-2019-03-P ESO DE LIQUIDACIÓN ad de la Empres iquidación, es establecid n los consideran
+
+Resuelve:
+
+rizar el inicio del Pr DBM-ENF-2019-03-P (MIENT DE LIQUIDACIÓN) de los bie Empresa Pública de Fármac do : ar el inicio de iones en orizar el inicio del Proceso de BM-ENF-2019-03-P (MIE Ó pos el p ciones esente
+
+Que a la TRA Regi Empr me stro sa edian Ofi e De onsi TORIA AL TR ANOS ANS a AS d ovimien ón, c NA entro y ento s sta AVE, co y fu al Tra n to E 25 de ansp Ejecuti d and vo Registro Ofi cial Nº 484 fl uvial dentro y fuera del país, de carga y pasajeros, efectos postales y demás actividades que tengan relación con esa actividad;
+
+Que, mediante Acuerdo Ministerial 007, emitido por el Ministerio de Defensa Nacional, publicado en el Registro Ofi cial 197 de 09 de marzo de 2018 se complementa el
