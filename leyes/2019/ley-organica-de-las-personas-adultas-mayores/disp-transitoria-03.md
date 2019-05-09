@@ -1,0 +1,1 @@
+TERCERA.- En el plazo de ciento ochenta días contados a partir de la publicación del Reglamento de la presente Ley en el Registro Oficial, el Consejo de la Judicatura implementará en el Reglamento del Sistema Integral de Pensiones Alimenticias de la Función Judicial, el cumplimiento obligatorio para la recaudación de pensiones alimenticias de las personas adultas mayores.

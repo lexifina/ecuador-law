@@ -1,0 +1,1 @@
+CUARTA.- Los trámites y acciones administrativos que se encuentren en proceso y se hayan iniciado amparándose en la Codificación de la Ley del Anciano publicada en el Registro Oficial No. 376 de 13 de octubre de 2006, seguirán sustanciándose con dicha codificación.
