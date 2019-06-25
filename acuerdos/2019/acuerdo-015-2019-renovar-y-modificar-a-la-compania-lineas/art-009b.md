@@ -1,0 +1,1 @@
+ARTÍCULO 9.- El presente permiso de operación sustituye al renovado mediante Acuerdo No. 012/2014 de 07 de mayo de 2014, el mismo que quedará sin efecto una vez que entre en vigencia el presente permiso de operación.
