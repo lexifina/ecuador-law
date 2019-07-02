@@ -1,0 +1,1 @@
+SEGUNDA.- La Secretaría General hará conocer esta resolución a la señora Jueza, a los señores Jueces del Pleno del Tribunal Contencioso Electoral, a las servidoras y servidores del Organismo, al Consejo Nacional Electoral; y, publíquese en el Registro Oficial.
