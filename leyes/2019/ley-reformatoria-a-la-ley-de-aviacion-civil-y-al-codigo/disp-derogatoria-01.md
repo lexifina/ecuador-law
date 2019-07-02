@@ -1,0 +1,1 @@
+PRIMERA.- Deróguese el Título XIII, “De la prevención e investigación de accidentes”, artículos 250 a 259, de la Codificación del Código Aeronáutico publicado en el Suplemento del Registro Oficial No. 435 de 11 de enero de 2007.
