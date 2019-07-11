@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Salvo lo dispuesto en el artículo precedente, los demás términos y condiciones de los Acuerdos No. 005/2017 de 24 de marzo del 2017, No. 21/2017 de 14 julio del 2017 y 30/2017 de 01 de diciembre del 2017, se mantienen vigentes y sin ninguna modifi cación.
