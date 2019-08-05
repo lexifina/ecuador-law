@@ -1,0 +1,3 @@
+Artículo Único.- Reformar en el literal b) del Anexo del Reglamento de Armonización de la Nomenclatura de Títulos Profesionales y Grados Académicos que confi eren las Instituciones de Educación Superior del Ecuador, agregando el siguiente campo detallado:
+
+CAMPO AMPLIO CAMPO ESPECIFICO CAMPO DETALLADO CARRERAS DE GRADO TITULACIONES DE GRADO Administración Educación comercial y administración Gestión de la Ciencia y la Tecnología A Licenciatura en Gestión Tecnológica Licenciado/a en …
