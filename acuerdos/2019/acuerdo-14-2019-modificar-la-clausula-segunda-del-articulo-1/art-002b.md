@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Salvo lo dispuesto en el artículo precedente, los demás términos y condiciones de los Acuerdos No. 009/2018 de 22 de marzo del 2018 y No. 24/2018 de 14 de septiembre de 2018, se mantienen vigentes y sin ninguna modifi cación.
