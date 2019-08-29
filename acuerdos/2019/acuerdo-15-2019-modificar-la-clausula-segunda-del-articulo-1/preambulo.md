@@ -1,0 +1,43 @@
+EL DIRECTOR GENERAL
+
+Considerando:
+
+Que, el señor Presidente Constitucional de la República del Ecuador, mediante Decreto Ejecutivo No. 156 de 20 de noviembre del 2013, reorganizó al Consejo Nacional de Aviación Civil y a la Dirección General de Aviación Civil;
+
+Que, mediante RESOLUCIÓN No. 001/2013, de 24 de diciembre del 2013, el pleno del Consejo, delegó ciertas atribuciones al Director General de Aviación Civil, entre ella, la prevista en el ARTÍCULO 1.- “Delegar al Director General de Aviación Civil, la facultad de resolver las solicitudes para modifi car o suspender temporal y parcialmente las Concesiones y Permisos de operación otorgados por el Consejo Nacional de Aviación Civil, cumpliendo con los requisitos establecidos en la reglamentación de la materia”;
+
+Que, mediante Decreto No. 728 de 29 de abril del 2019, se designa al señor Anyelo Patricio Acosta Arroyo como Director General de Aviación Civil;
+
+Que, la compañía UNITED PARCEL SERVICE CO., es poseedora de un Permiso de Operación renovado y modifi cado con Acuerdo No. 008/2019 de 1 de abril del 2019, para la prestación del servicio de transporte aéreo, público, internacional, regular, de carga y correo, en forma combinada;
+
+Que, con ofi cio 219-2804 de 8 de julio del 2019, el señor Rafael Rosales Kuri, Gerente General de Corral & Rosales Cía. Ltda., apoderada general de United Parcel Service CO., solicita: “...modifi car el permiso de operación conferido a UPS, en los términos solicitados; esto es mediante el incremento del número de f recuencias y la inclusión de puntos intermedios para prestar el servicio combinado de carga y correo desde y hacia el Ecuador, a fi n de que las rutas y frecuencias queden autorizadas de la siguiente manera:
+
+Miami y/o San Petersburgo – Santo Domingo y/o San Salvador y/o Bogotá y/o Ciudad de Panamá y/o Ciudad de Guatemala y/o San José y/o San Pedro Sula y/o Managua y/o Limay/o Sao Paulo y/o Buenos Aires y/o Santiago de Chile – Quito y/o Guayaquil – Ciudad de Panamá y/o Bogotá y/o Guatemala y/o San José – Miami y/o San Petersburgo, hasta diez (10) frecuencias semanales, con derecho de tráfi co de tercera, cuarta y quinta libertades del aire…”;
+
+Que, con memorando Nro. DGAC-AB-2019-061 7-M del 12 de julio del 2019, se eleva a conocimiento del señor Director General de Aviación Civil, la solicitud presentada por la compañía UNITED PARCEL SERVICE CO., adjuntando el Extracto para su legalización y posterior publicación en uno de los periódicos de amplia circulación nacional y en la Página Web Institucional;
+
+Que, con ofi cio Nro. DGAC-AB-2019-0053-O de 15 de julio del 2019, se remite a la compañía UNITED PARCEL SERVICE CO., el Extracto de la solicitud de la modifi cación el permiso de operación para la prestación del servicio de transporte aéreo público internacional regular de carga y correo, en forma combinada, publicación realizada en el periódico “EL COMERCIO”, el miércoles 17 de julio del 2019, misma que la compañía remite con ofi cio No. 2019 – 2497 de 17 de julio del 2019, cumpliéndose así con el literal c) del Art. 45 del Reglamento de la materia;
+
+Que, con memorando Nro. DGAC-AX-2019-0263-M de 16 de julio del 2019, la Directora de Comunicación Social Institucional informa que el Extracto ya se encuentra publicado en el portal electrónico de la DGAC, en la sección:
+
+Biblioteca/Consejo Nacional de Aviación Civil/Solicitudes que se tramitan en la Secretaría CNAC/2019;
+
+Que, el Director de Asesoría Jurídica en sus informes jurídicos emiti dos con memorandos Nros. DGAC-AE-2019- 10190-M y DGAC-AE-2019-111-M de 24 y 28 de julio del 2019, respectivamente, informa que desde el punto de vista estrictamente legal, puede atenderse favorablemente la solicitud de modifi cación del permiso de operación de la compañía UNITED PARCEL SERVICE CO, para incrementar en la ruta y derechos ya autorizados, puntos intermedios entre la operación Estados Unidos – Ecuador; y, el número de las frecuencias semanales serán otorgadas, hasta diez (10) frecuencias semanales conforme al Protocolo Modifi catorio de los Anexos al Acuerdo de Transporte Aéreo y, con derechos de tráfi co de tercera, cuarta y quinta libertades del aire;
+
+Que, con memorando Nro. DGAC-OX-2019-1759-M de 30 de julio del 2019, el Director de Inspección y Certifi cación Aeronáutica emite el informe técnico-económico unifi cado en el que recomienda se continué con el trámite reglamentario y se atienda favorablemente la petición de la compañía;
+
+Que, en cuanto a lo establecido en el Art. 45 literal d) que dice: “Una vez publicado el extracto de la solicitud en uno de los periódicos de amplia circulación del país, las personas naturales o jurídicas que se sientan afectados por la petición en trámite, tendrán el plazo de diez (10) días hábiles para poder presentar su oposición”, plazo este que venció el 31 de julio del 2019, por lo que la Dirección de Secretaría General ha verifi cado y certifi ca que no se presentó ni se recibió oposición alguna al respecto;
+
+Que, la Dirección de Secretaría General ha presentado su informe unifi cado con memorando DGAC-AB-2018- 0679-M de 1 de agosto del 2019, en base a los informes favorables jurídico y técnico-económico unifi cado, y recomienda se otorgue la modifi cación solicitada por la compañía UNITED PARCEL SERVICE CO., para incrementar del número de frecuencias y la inclusión de puntos intermedios para prestar el servicio combinado de carga y correo desde y hacia el Ecuador, a fi n de que las rutas y frecuencias queden autorizadas de la siguiente manera: cion ficio 21 s Kuri, erada general de United Parce car el permiso de oper inos solicitado o de f recu pres o de No. 008/2 ción del servicio nal, regular, de carga 19-2804 de 8 de julio del 2 Gerente General de a general de United Parcel Service l permiso de operación confer citados; esto es mediante de ga y c 2804 de 8 de julio del erente General D PA ermiso rdo N tació ona 219-2804 de 8 de julio del 2019 ri, Gerente General de Corral & R general de United Parcel Serv sporte eo, en f il de aéreo, y l in inte y, e l señor li Mod Aére sta di fi ca úm ez (1 s e mero 0) la entre la e las NIT ruta y a ope TED y d ación D PAR m ede ate del p que nders de 24 desd s O.,
+
+Que de j rtad con con es del o de on derec i cue los A ho ecuen cias se An ción E ncias s chos Estado iante R del 20 al prevista eral de Aviación Civil, l citudes para mod ente las Conc r el Con os creto Ej , reorganizó a a Dirección General ESOLUCIÓN No. 13, el pleno del Consejo, d Director General de Av ta en el ARTÍCU vis de Aviación Civil, la facultad para modifi car o suspend ncesiones y Permisos l de o. 001/201 el Consejo, de Director General de l AR Constitu Decre 13, r la D RE 013, el pleno del Consejo, del Director General de Aviació vista en el ARTÍCULO 1.- “D Aviación Civil, la Nacio ación C nal de Civil; c en e del 24 d ciertas Civil e Q el lit ral 2497 ) dic , mis d en co “EL ma q rte a forma CO aére co de ope eo púb Extract ración a co o de 019-00 mpañ gar e Inst pub , c de juli uci on me io d el A mor 7 d 45 de la co julio el ERCIO ompañ binad O”, el m í o emoran 019, se e iación Civ D PARCEL SERVICE C legalización y de amplia circ l; – y/o y San iez (10) ( ) frecuen de tercera, cuarta y q ndo Nro. DGAC-AB-2019-0 eleva a conocimiento del il l l ón Civil, la solicitud presentada p ARCEL SERVICE CO., adjunta ción y posterior publicación ió i quin AC-AB-2019-0 leva a conocimiento Buen aquil – la y/o diez de ando Nro. DGAC-AB-2019-061 7 e eleva a conocimiento del señor Civil, la solicitud presentada EL SERVICE manale ibertade Sa s, con es de an p juli ha M del 12 Q p
+
+Que, osici ifi n al cado gu su 9, por l y cer el p oposic o qu pla ión e sien zo de ac rculació tan af o de ón del
+
+Art. 45 la so la favo reco nfo 79-M d abl Dir rme u de 1 irección nifi al r d fica qu specto Direc ue no plazo cción d Registro Ofi cial Nº 28 Miami y/o San Petersburgo – Santo Domingo y/o San Salvador y/o Bogotá y/o Ciudad de Panamá y/o Ciudad de Guatemala y/o San José y/o San Pedro Sula y/o Managua y/o Limay/o Sao Paulo y/o Buenos Aires y/o Santiago de Chile – Quito y/o Guayaquil – Ciudad de Panamá y/o Bogotá y/o Guatemala y/o San José – Miami y/o San Petersburgo, hasta diez (10) frecuencias semanales, con derecho de tráfi co de tercera, cuarta y quinta libertades del aire;
+
+Que, se ha observado y cumplido con todo el trámite administrativo contemplado en el Reglamento de Permisos de Operación para la Prestación de los Servicios de Transporte Aéreo Comercial;
+
+Con base a la delegación realizada en la RESOLUCIÓN No. 001/2013 de 24 de diciembre del 2013, a los considerando expuesto y en uso de sus facultades legales y reglamentarias,
+
+Acuerda:
