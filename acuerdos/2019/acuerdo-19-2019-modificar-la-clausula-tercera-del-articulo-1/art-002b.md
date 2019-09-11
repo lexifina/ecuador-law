@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Salvo lo dispuesto en el artículo precedente, los demás términos y condiciones de los Acuerdos No. 017/207 de 31 de agosto del 2017 y No. 28/2018 de 13 de diciembre del 2018, se mantienen vigentes y sin ninguna modifi cación.
