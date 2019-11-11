@@ -1,0 +1,3 @@
+Artículo Único.- Sustituir el artículo 1 de la Resolución 018-2014, de 29 de enero de 2014, por el siguiente texto:
+
+“Artículo 1.- Ampliar la competencia de los jueces de primer nivel que integran unidades judiciales con competencia en materia penal, cuya sede se encuentre en una ciudad en la que exista un centro de rehabilitación social, centro de privación de libertad o centro de detención provisional, para que conozcan y resuelvan procesos en materia de garantías penitenciarias siempre y cuando en dicho cantón no existieren juezas o jueces especializados en Garantías Penitenciarias, conforme las disposiciones contenidas en el artículo 230 del Código Orgánico de la Función Judicial”.
