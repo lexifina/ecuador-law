@@ -1,0 +1,1 @@
+CUARTA.- Dentro del plazo máximo de 120 días contados a partir de la publicación de la presente Ley en el Registro Oficial, el Servicio Nacional de Medicina Legal y Ciencias Forenses emitirá el Protocolo para Implementar la Base de Datos de Personas Fallecidas, no Identificadas, no Reclamadas y sin Identidad.
