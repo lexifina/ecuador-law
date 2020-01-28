@@ -1,0 +1,1 @@
+SEXTA.- Dentro del plazo máximo de 120 días contados a partir de la publicación de la presente Ley en el Registro Oficial, el Servicio Nacional de Medicina Legal y Ciencias Forenses emitirá el protocolo de procedimiento para recabar las muestras a las que se refiere el artículo 56 de la Ley.
