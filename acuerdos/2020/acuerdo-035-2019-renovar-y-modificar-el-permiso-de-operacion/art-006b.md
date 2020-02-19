@@ -1,0 +1,1 @@
+ARTÍCULO 6.- En el caso de que “la aerolínea” no cumpla con lo prescrito en el artículo 4 de este permiso de operación, se entenderá que está incursa en la infracción determinada en el literal f) del Art. 69 de la Ley de Aviación Civil.
