@@ -1,0 +1,1 @@
+ARTÍCULO 7.- De conformidad con lo establecido en el Artículo 110 del Código Aeronáutico, “la aerolínea” deberá mantener vigente el Certifi cado de Operación (AOC), expedido por la Dirección General de Aviación Civil, en el que se haga constar que el poseedor está adecuadamente equipado para realizar con seguridad y efi ciencia las operaciones en el área o rutas determinadas.
