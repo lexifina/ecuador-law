@@ -1,0 +1,1 @@
+Primera.- La autoridad nacional en materia de salud, en el plazo de noventa (90) días contados a partir de la publicación de la presente Ley en el Registro Oficial, emitirá la regulación necesaria para el impulso y apoyo al mantenimiento de centros ambulatorios o especializados para el tratamiento y rehabilitación de personas consumidoras.
