@@ -1,0 +1,51 @@
+EL MINISTRO DE TELECOMUNICACIONES
+
+Considerando:
+
+Que, el numeral 2 del artículo 16 de la Constitución de la República dispone: “Todas las personas, en forma individual o colectiva, tienen derecho a: 2.El acceso universal a las tecnologías de información y comunicación”;
+
+Que, el artículo 17 indica que “El Estado fomentará la pluralidad y la diversidad en la comunicación, y al efecto: (…) 2. Facilitará la creación y el fortalecimiento de medios de comunicación públicos, privados y comunitarios, así como el acceso universal a las tecnologías de información y comunicación en especial para las personas y colectividades que carezcan de dicho acceso o lo tengan de forma limitada”;
+
+Que, el numeral 1 del artículo 154 de la Constitución de la República confiere a las ministras y ministros de Estado, además de las atribuciones establecidas en la ley, la rectoría de las políticas públicas del área a su cargo; así como la facultad de expedir los acuerdos y resoluciones administrativas que requiera su gestión;
+
+Que, el artículo 226 de la Constitución de la República indica que: “Las instituciones del Estado, sus organismos, dependencias, las servidoras o servidores públicos y las personas que actúen en virtud de una potestad estatal ejercerán solamente las competencias y facultades que les sean atribuidas en la Constitución y la ley. Tendrán el deber de coordinar acciones para el cumplimiento de sus fines y hacer efectivo el goce y ejercicio de los derechos reconocidos en la Constitución”;
+
+Que, el artículo 227 ibídem dispone que: “La administración pública constituye un servicio a la colectividad que se rige por los principios de eficacia, eficiencia, calidad, jerarquía, desconcentración, descentralización, coordinación, participación, planificación, transparencia y evaluación”;
+
+Que, el artículo 261, numeral 10, determina que el Estado central tendrá competencias exclusivas entre otros sobre: “El espectro radioeléctrico y el régimen general de comunicaciones y telecomunicaciones (…)”;
+
+Que, el tercer inciso del artículo 313 de la Constitución de la República señala: “Se consideran sectores estratégicos la energía en todas sus formas, las telecomunicaciones, los recursos naturales no renovables, el transporte y la refinación de hidrocarburos, la biodiversidad y el patrimonio genético, el espectro radioeléctrico, el agua, y los demás que determine la ley”;
+
+Que, el inciso segundo del artículo 314 de la Carta Magna dispone que el Estado garantizará que lo servicios públicos, prestados bajo su control y regulación, respondan a principios de eficiencia responsabilidad, universalidad, accesibilidad, continuidad y calidad;
+
+Que, el artículo 5 de la Ley Orgánica de Telecomunicaciones establece: “Se entiende por telecomunicaciones toda transmisión, emisión o recepción de signos, señales, textos, vídeo, imágenes, sonidos o informaciones de cualquier naturaleza, por sistemas alámbricos, ópticos o inalámbricos, inventados o por inventarse. La presente definición no tiene carácter taxativo, en consecuencia, quedarán incluidos en la misma, cualquier medio, modalidad o tipo de transmisión derivada de la innovación tecnológica”;
+
+Que, el artículo 140 de la Ley Orgánica de Telecomunicaciones dispone: “Rectoría del sector. El Ministerio encargado del sector de las Telecomunicaciones y de la Sociedad de la Información es el órgano rector de las telecomunicaciones y de la sociedad de la información, informática, tecnologías de la información y las comunicaciones y de la seguridad de la información. A dicho órgano le corresponde el establecimiento de políticas, directrices y planes aplicables en tales áreas para el desarrollo de la sociedad de la información, de conformidad con lo dispuesto en la presente Ley, su Reglamento General y los planes de desarrollo que se establezcan a nivel nacional. Los planes y políticas que dicte dicho Ministerio deberán enmarcarse dentro de los objetivos del Plan Nacional de Desarrollo y serán de cumplimiento obligatorio tanto para el sector público como privado”;
+
+Que, el numeral 2 del artículo 141 de la Ley Orgánica de Telecomunicaciones dispone que es competencia del órgano rector del sector de las Telecomunicaciones y de la Sociedad de la Información: “2. Formular, dirigir, orientar y coordinar las políticas, planes y proyectos para la promoción de las tecnologías de la información y la comunicación y el desarrollo de las telecomunicaciones, así como supervisar y evaluar su cumplimiento”;
+
+Que, el artículo 106 de la Ley Orgánica de Comunicación señala: “La autoridad de telecomunicaciones planificará el uso del espectro radioeléctrico para difusión de señal abierta para medios públicos, privados y comunitarios. Se reservará hasta el 34% del espectro radioeléctrico al sector comunitario en función de la demanda y de la disponibilidad, porcentaje máximo que deberá alcanzarse progresivamente. El 66% del espectro restante será asignado para el sector público y privado en función de la demanda, no debiendo exceder la asignación de frecuencias al sector público un porcentaje del 10% del espectro”;
+
+Que, el artículo 79 del Reglamento General a la Ley Orgánica de Comunicación establece: “El Estado, en el marco de la distribución equitativa de frecuencias y señales dispuesta en el numeral 5 del Art. 106 de la Ley Orgánica de Comunicación, tiene el derecho de acceder a uno de los canales resultantes de la compartición de la frecuencia asignada para la operación de la televisión digital terrestre a fin de colocar, por sí mismo o a través de un tercero, contenidos de educación, cultura, salud y derechos”;
+
+Que, el artículo 84 del Reglamento General a la Ley Orgánica de Comunicación establece el Procedimiento para la adjudicación y autorización de frecuencias: “De conformidad con lo establecido en los Arts. 105, 108 y 110 de la Ley Orgánica de Comunicación, la autoridad de telecomunicaciones realizará la adjudicación de concesiones y autorizaciones de frecuencias del espectro radioeléctrico para el funcionamiento de estaciones de radio y televisión de señal abierta, así como la operación de sistemas de audio y video por suscripción, y la adjudicación de las frecuencias temporales que sean necesarias para la migración de televisión abierta analógica a la televisión digital terrestre, para todo lo cual, se seguirán los procedimientos establecidos por dicha autoridad en el reglamento que elabore para estos fines, que incluirá, en todos los casos, la presentación del informe vinculante que debe elaborar el Consejo de Regulación y Desarrollo de la Información y Comunicación”;
+
+2009, el Presidente de la República del Ecuador creó el Ministerio de Telecomunicaciones y de la Sociedad de la Información (MINTEL);
+
+Que, mediante Decreto Ejecutivo No. 784, de 04 de junio de 2019, el Presidente de la República del Ecuador designó al licenciado Andrés Michelena Ayala como Ministro de Telecomunicaciones y de la Sociedad de la Información;
+
+Que, el artículo 17 del Estatuto del Régimen Jurídico y Administrativo de la Función Ejecutiva señala que: “Los ministros de Estado son competentes para el despacho de todos los asuntos inherentes a sus ministerios sin necesidad de autorización alguna del Presidente de la República, salvo los casos expresamente señalados en leyes especiales”;
+
+Que, con Acuerdo Ministerial No. 015-2019, de 18 de julio de 2019, el MINTEL aprobó la Política Ecuador Digital que contiene tres ejes de acción: Conectividad, Eficiencia y Seguridad de la Información, e Innovación y Competitividad;
+
+Que, mediante Acuerdo Ministerial No. 013-2018, de 19 de septiembre de 2018, publicado en el Registro Oficial Edición Especial No. 644, de 26 de noviembre de 2018, el Ministro de Telecomunicaciones y de la Sociedad de la Información aprobó el Plan Maestro de Televisión Digital Terrestre 2018-2021;
+
+Que, en Informe Técnico de 19 de octubre de 2020, elaborado en la Subsecretaría de Telecomunicaciones y Asuntos Postales, consta: “(…) Hasta el mes de mayo de 2020, se han autorizado un total de 18 estaciones de televisión en formato digital a través de canales temporales, cuya cobertura alcanza alrededor del 46.86% de la población (…) En el Ecuador, el 96% de las estaciones de televisión abierta transmiten sus señales de forma analógica, mientras que el 4% restante lo hace en formato digital (…) El Plan Maestro de Transición a la Televisión Digital Terrestre 2018 – 2021, contempla un cronograma para la migración hacia la nueva tecnología, el cual incluye fechas para el cese de señales de televisión analógica, las cuales han sido postergadas en tres ocasiones. En el mundo y particularmente en países de América Latina, se ha evidenciado una postergación de las fechas para realizar el cese de señales de televisión analógica por varios motivos, de lo cual no ha estado exento nuestro país, por lo cual se propone eliminarla temporalmente en la presente modificación del Plan Maestro, para que posteriormente se analice la factibilidad de incluirla nuevamente. Es importante impulsar la reactivación económica del país mediante estímulos para la implementación de fábricas ensambladoras televisores y/o decodificadores, a fin de atender la demanda nacional e incluso internacional. Se identifican varios acápites del Plan Maestro de TDT vigente que requieren una actualización o aclaración de acuerdo con el análisis del presente informe (…)”; y recomienda la modificación del Plan Maestro de Transición a la Televisión Digital Terrestre 2018-2021;
+
+Que, mediante memorando Nro. MINTELSTAP-2020-0217-M, de 19 de octubre de 2020, la Subsecretaria de Telecomunicaciones y Asuntos Postales remitió al Viceministro de Tecnologías de la Información y Comunicación el informe técnico de motivación, solicitando que se disponga la elaboración del correspondiente Acuerdo Ministerial;
+
+Que, mediante sumilla inserta el 19 de octubre de 2020 en el memorando Nro. MINTELSTAP-2020- 0217-M, el Viceministro de Tecnologías de la Información y Comunicación aprobó el informe técnico de motivación para la elaboración de un Acuerdo Ministerial para modificar el Plan Maestro de Transición a la Televisión Digital Terrestre 2018-2021;
+
+En ejercicio de las atribuciones que le confiere el artículo 154, numeral 1 de la Constitución de la República del Ecuador;
+
+ACUERDA:
