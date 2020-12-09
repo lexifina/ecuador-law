@@ -1,0 +1,1 @@
+Única: Las instituciones públicas involucradas con el cumplimiento de esta Ley, nformarán de manera trimestral a la Asamblea Nacional sobre el avarce y ejecución de los procesos de transferencia de dominio de los bienes inmuebles.
