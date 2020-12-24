@@ -1,0 +1,81 @@
+LA DIRECTORA NACIONAL DE REGISTRO DE DATOS PÚBLICOS
+
+Considerando:
+
+Que, la Constitución de la República del Ecuador determina en el numeral 1 del artículo 3: “Son deberes primordiales del Estado: 1. Garantizar sin discriminación alguna el efectivo goce de los derechos establecidos en la Constitución y en los instrumentos internacionales, en particular la educación, la salud, la alimentación, la seguridad social y el agua para sus habitantes.”
+
+Que, la Constitución de la República del Ecuador prevé en el artículo 66, numeral 25. “El derecho a acceder a bienes y servicios públicos y privados de calidad, con eficiencia, eficacia y buen trato, así como a recibir información adecuada y veraz sobre su contenido y características”
+
+Que, la Norma Suprema en el numeral 26 del artículo ibídem; reconoce y garantiza a todas las personas: “El derecho a la propiedad en todas sus formas, con función y responsabilidad social y ambiental. El derecho al acceso a la propiedad se hará efectivo con la adopción de políticas públicas, entre otras medidas”
+
+Que, la Constitución de la República garantiza en el artículo 82 el derecho a la seguridad jurídica mismo que se fundamenta en: “(…) el respeto a la Constitución y en la existencia de normas jurídicas previas, claras, públicas y aplicadas por las autoridades competentes”
+
+Que, el artículo 226 de la Constitución de la República del Ecuador, prescribe que: “Las instituciones del Estado, sus organismos, dependencias, las servidoras o servidores públicos y las personas que actúen en virtud de una potestad estatal, ejercerán solamente las competencias y facultades que les sean atribuidas en la Constitución y la Ley”;
+
+Que, el artículo 265 de la Constitución de la República prescribe que: “el sistema público de registro de la propiedad será administrado de manera concurrente entre el ejecutivo y las municipalidades”;
+
+Que, el Código Orgánico de Organización Territorial, Autonomía y Descentralización prevé en el artículo 142: “(…) El sistema público nacional de registro de la propiedad corresponde al gobierno central, y su administración se ejercerá de manera concurrente con los gobiernos autónomos descentralizados municipales de acuerdo con lo que disponga la ley que organice este registro (…)”
+
+Que, en el Suplemento del Registro Oficial Nro.162 del 31 de marzo de 2010, se publica la Ley Orgánica del Sistema Nacional de Registro de Datos Públicos que crea y regula el Sistema Nacional de Registro de Datos Públicos, cuyo objeto es:
+
+“garantizar la seguridad jurídica, organizar, regular, sistematizar e interconectar la información”
+
+Que, el artículo 13 de la Ley Orgánica del Sistema Nacional de Registro de Datos Públicos establece: “Son registros de datos públicos: el Registro Civil, de la Propiedad, Mercantil, Societario, Vehicular, de naves y aeronaves, patentes, de propiedad intelectual, registros de datos crediticios y los que en la actualidad o en el futuro determine la Dirección Nacional de Registro de Datos Públicos, en el marco de lo dispuesto por la Constitución de la República y las leyes vigentes. Los registros son dependencias públicas desconcentrados, con autonomía registral y administrativa en los términos de la presente ley, y sujetos al control, auditoría y vigilancia de la Dirección Nacional de Registro de Datos Públicos (…)”;
+
+Que, el artículo 19, de la norma Ibídem establece: “De conformidad con la Constitución de la República, el Registro de la Propiedad será administrado conjuntamente entre las municipalidades y la Función Ejecutiva a través de la Dirección Nacional de Registro de Datos Públicos. Por lo tanto, el Municipio de cada cantón o Distrito Metropolitano se encargará de la estructuración administrativa del registro y su coordinación con el catastro. La Dirección Nacional dictará las normas que regularán su funcionamiento a nivel nacional. Los Registros de la Propiedad asumirán las funciones y facultades del Registro Mercantil, en los cantones en los que estos últimos no existan y hasta tanto la Dirección Nacional de Registro de Datos Públicos disponga su creación y funcionamiento (…)”;
+
+Que, el artículo 25 de la norma antes citada dispone: “Para efectos de la sistematización e interconexión del registro de datos y sin perjuicio de la obligación de mantener la información en soporte físico como determinan las diferentes normas de registro, los distintos registros deberán transferir la información a formato digitalizado. La Dirección Nacional de Registro de Datos Públicos definirá el sistema informático para el manejo y administración de registros y bases de datos, el cual regirá en todos los registros del país”;
+
+Que, el artículo 28 de la norma ut supra establece: “Créase el Sistema Nacional de Registro de Datos Públicos con la finalidad de proteger los derechos constituidos, los que se constituyan, modifiquen, extingan y publiciten por efectos de la inscripción de los hechos, actos y/o contratos determinados por la presente Ley y las leyes y normas de registros; y con el objeto de coordinar el intercambio de información de los registros de datos públicos. (…)”
+
+Que, el artículo 29 de la norma previamente referida señala: “El Sistema Nacional de Registro de Datos Públicos estará conformado por los registros: civil, de la propiedad, mercantil, societario, datos de conectividad electrónica, vehicular, de naves y aeronaves, patentes, de propiedad intelectual, registros de datos crediticios y todos los registros de datos de las instituciones públicas y privadas que mantuvieren y administren por disposición legal información registral de carácter público (…)”
+
+Que, el artículo 31 de la Ley Orgánica del Sistema Nacional de Registro de Datos Públicos, señala entre otras, las siguientes atribuciones y facultades de la Dirección Nacional de Registro de Datos Públicos: “(…) 2. Dictar las resoluciones y normas necesarias para la organización y funcionamiento del sistema; (…) 4. Promover, dictar y ejecutar a través de los diferentes registros, las políticas públicas a las que se refiere esta ley, así como las normas generales para el seguimiento y control de las mismas; y, (…) 7. Vigilar y controlar la correcta administración de la actividad registral”;
+
+Que, el artículo 18 del Reglamento a la Ley Orgánica del Sistema Nacional de Registro de Datos Públicos, publicado en el Registro Oficial No.- 718, de 23 de marzo de 2016, determina: “Las oficinas del Registro de la Propiedad son dependencias públicas desconcentradas, con autonomía registral y administrativa que en virtud de lo dispuesto en el artículo 265 de la Constitución de la República, se administran de manera concurrente entre el Ejecutivo, a través de la Dirección Nacional de Registro de Datos Públicos y las municipalidades”
+
+Que, el Reglamento antes señalado, refiriéndose a la Concurrencia, en el artículo 19 prevé: “Las municipalidades dentro de la administración concurrente de los Registros de la Propiedad, serán las encargadas de su organización administrativa, mientras que será competencia de la Dirección Nacional de Registro de Datos Públicos la producción de normas y directrices respecto a su funcionamiento a nivel nacional (…)”
+
+Que, la Sentencia Nro. 0003-11-SIN-CC, emitida por la Corte Constitucional del Ecuador en la parte pertinente señala: “(…) En la especie, al municipio le corresponderá la estructura administrativa del registro, y a la Dirección Nacional de Registro de Datos Públicos establecer la normativa que deben regir los procesos que se lleven a cabo en el sistema público de registro de la propiedad. Por tanto, existe claramente una concurrencia entre estos dos niveles de gobierno en cuanto a la administración del sistema, concurrencia que de manera expresa consagra el texto del artículo 142 del COOTAD (…) Dentro del ámbito de las competencias concurrentes se debe expresar que existe una competencia legal o normativa, la misma que conforme se ha expresado en líneas anteriores la ejerce el gobierno central, y por otro lado la denominada competencia de ejecución, gestión que, en el presente caso, la llevará a efecto las municipalidades, para permitir la aplicación del principio de eficiencia dentro de la administración pública, más aun considerando que las actividades realizadas por los registros de la propiedad, a la luz de la Constitución ecuatoriana, se tornan en un servicio público, cuyos principales beneficiarios será toda la colectividad, lo que a su vez va de la mano con el principio de descentralización, consagrado en el artículo 1 de la Constitución de la República.” la Ley Orgánica para la Optimización y Eficiencia de Trámites Administrativos, cuyo objeto es "disponer la optimización de trámites administrativos, regular su simplificación y reducir sus costos de gestión, con el fin de facilitar la relación entre las y los administrados y la Administración Pública y entre las entidades que la componen (...)”;
+
+Que, el numeral 8 del artículo 3 de la norma ut supra determina: “Además de los principios establecidos en los artículos 227 y 314 de la Constitución de la República, los trámites administrativos estarán sujetos a los siguientes: (…)8.
+
+Seguridad jurídica. - En la gestión de trámites administrativos, las entidades reguladas por esta Ley únicamente podrán exigir el cumplimiento de los requisitos que estén establecidos en una norma jurídica previa, clara y pública (…)”
+
+Que, en el numeral 5 del artículo 18 de la norma previamente referida señala que las entidades reguladas por la Ley deberán cumplir entre otras obligaciones, con: "5.
+
+Implementar mecanismos, de preferencia electrónicos, para la gestión de trámites administrativos, tales como la firma electrónica y cualquier otro que haga más eficiente la Administración Publica";
+
+Que, la Ley de Registro determina en el artículo 1: “La inscripción de los instrumentos públicos, títulos y demás documentos que la Ley exige o permite que se inscriban en los registros correspondientes, tiene principalmente los siguientes objetos: a) Servir de medio de tradición del dominio de los bienes raíces y de los otros derechos reales constituidos en ellos; b) Dar publicidad a los contratos y actos que trasladan el dominio de los mismos bienes raíces o imponen gravámenes o limitaciones a dicho dominio; y, c) Garantizar la autenticidad y seguridad de los títulos, instrumentos públicos y documentos que deben registrarse”;
+
+Que, el artículo 11 de la norma ibídem señala que son deberes y atribuciones del Registrador las siguientes: “a) Inscribir en el Registro correspondiente los documentos cuya inscripción exige o permite la Ley,(…) c) Llevar, con sujeción a las disposiciones de esta Ley, los libros denominados Registro de Propiedad, Registro de Gravámenes, Registro Mercantil, Registro de Interdicciones y Prohibiciones de Enajenar y los demás que determina la Ley; d) Anotar en el Libro denominado Repertorio los títulos o documentos que se le presenten para su inscripción y cerrarlo diariamente, haciendo constar el número de inscripciones efectuadas en el día y firmado la diligencia(…)”;
+
+Que, el artículo 13 de la norma previamente referida establece: “Sin perjuicio de lo dispuesto en el artículo precedente, el Registrador asentará en el repertorio el título que se le presente para la inscripción, ya fuere permanente o transitoria la causa que invocare para no practicarla; pero las anotaciones de esta clase caducarán a los dos meses de la fecha en que se practicaren, si no se convirtieren en inscripciones. La anotación de que trata el artículo anterior se convertirá en registro, cuando se haga constar que ha desaparecido o se ha subsanado la causa que impidió practicarle. Convertida la anotación en registro, surte todos sus efectos desde la fecha aquella, aun cuando en el intervalo de la una al otro se hayan inscrito otros derechos relativos al mismo inmueble.”;
+
+Que, el artículo 18 de la norma ut supra determina: “El Registrador llevará un libro denominado Repertorio para anotar los documentos cuya inscripción se solicite”;
+
+Que, el Código Orgánico Administrativo establece en su artículo 17: “Se presume que los servidores públicos y las personas mantienen un comportamiento legal y adecuado en el ejercicio de sus competencias, derechos y deberes”;
+
+Que, el artículo 94 de la norma antes señalada prevé: “La actividad de la administración será emitida mediante certificados digitales de firma electrónica. Las personas Página 6 de 18 podrán utilizar certificados de firma electrónica en sus relaciones con las administraciones públicas”;
+
+Que, la Ley de Comercio Electrónico, Firmas Electrónicas y Mensajes de Datos establece en el artículo 13: “Son los datos en forma electrónica consignados en un mensaje de datos, adjuntados o lógicamente asociados al mismo, y que puedan ser utilizados para identificar al titular de la firma en relación con el mensaje de datos, e indicar que el titular de la firma aprueba y reconoce la información contenida en el mensaje de datos”;
+
+Que, la norma ibídem en el artículo 14 determina: “La firma electrónica tendrá igual validez y se le reconocerán los mismos efectos jurídicos que a una firma manuscrita en relación con los datos consignados en documentos escritos, y será admitida como prueba en juicio”;
+
+Que, la norma previamente señalada en el artículo 51 dispone: “Se reconoce la validez jurídica de los mensajes de datos otorgados, conferidos, autorizados o expedidos por y ante autoridad competente y firmados electrónicamente. Dichos instrumentos públicos electrónicos deberán observar los requisitos, formalidades y solemnidades exigidos por la ley y demás normas aplicables”;
+
+Que, mediante Resolución Nro. 019-NG-DINARDAP-2013, publicada en el Suplmento 35 del Registro Oficial de 12 de julio de 2013, se creó el Sistema Nacional de Registro de la Propiedad (SNRP) como un conjunto de componentes ordenados y armónicos que contribuyen a la protección de derechos constituidos, los que se constituyan, modifiquen, se extingan y se publiciten por efectos de la inscripción de los hechos, actos y/o contratos determinados en la legislación vigente, con el objeto de coordinar el intercambio de información de los registros públicos a través de la sistematización, estandarización y homologación de los procesos registrales, y su interconexión como lo manifietsa el artículo 1 de la referida Resolución.
+
+Que, mediante Resolución Nro. 009-NG-DINARDAP-2020, del 30 de abril del 2020, la Dirección Nacional de Registro de Datos Públicos, emite: “La norma que Regula el procedimiento de inscripciones y certificaciones de actos y contratos en línea de los Registros de la Propiedad y Registros de la Propiedad con funciones y facultades de Registro Mercantil a nivel nacional”;
+
+Que, En el artículo 4 de la Resolución previamente señalada se dispone a los Registros de la Propiedad y Registros de la Propiedad con funciones y facultades de Registros Mercantiles procedan a habilitar los trámites de inscripción y certificación en línea a través del uso de la plataforma “GOB.EC”, para lo cual se observarán los presupuestos determinados en la presente Resolución, Ley Orgánica para la Optimización y Eficiencia de Trámites Administrativos, su reglamento de aplicación y demás normativa emitida por el organismo rector de simplificación de trámites.
+
+Que, Conforme lo establece el artículo 6 de la norma ibídem para el caso de Registros de la Propiedad o Registros de la Propiedad con funciones y facultades de Registros Mercantiles que no dispongan de un sistema de gestión registral inmobiliaria, la Dirección Nacional de Registro de Datos Públicos facilitará el acceso a la herramienta tecnológica denominada Sistema Nacional de Registro de la Propiedad (SNRP).
+
+Que, mediante Acuerdo Ministerial No. - 023-2017 del 18 de octubre de 2017, el señor Ingeniero Guillermo León Santacruz, Ministro de Telecomunicaciones y de la Sociedad de la Información, designó a la Magíster Lorena Naranjo Godoy, como Directora Nacional de Registro de Datos Públicos;
+
+En ejercicio de las facultades que le otorga la Ley Orgánica del Sistema Nacional de Registro de Datos Públicos y su Reglamento de aplicación,
+
+RESUELVE:
+
+REFORMAR LA NORMA QUE CREA EL SISTEMA NACIONAL DE REGISTRO DE LA PROPIEDAD
