@@ -1,0 +1,3 @@
+Artículo 6.- Reemplácese el segundo y tercer párrafo del Artículo 8 por el siguiente.- En el caso de la emisión de un dictamen No Favorable, el Ministerio de Cultura y Patrimonio a través de la Subsecretaría a cargo, deberá informar al solicitante de manera motivada su negativa.
+
+El interesado podrá requerir la reconsideración a la negativa emitida dentro del término de tres (3) días desde la notificación de la misma, presentando los justificativos correspondientes. Esta reconsideración no será admisible si se fundamentara en información o documentación que hubiera sido requerida con anterioridad por esta Cartera de Estado, y que no hubiese sido debidamente presentada dentro del término concedido conforme al artículo 7 de la presente Norma Técnica.
