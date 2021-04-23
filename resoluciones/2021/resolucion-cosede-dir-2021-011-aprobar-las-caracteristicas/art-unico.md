@@ -1,0 +1,7 @@
+ARTÍCULO ÚNICO.- Aprobar las características mínimas de la información que deben mantener disponible de forma permanente las entidades financieras activas para el pago efectivo y oportuno del Seguro de Depósito; así como la información de los activos correspondientes a sus accionistas con propiedad patrimonial con influencia, administradores, miembros de los Consejos de Administración y Vigilancia, según corresponda, para los casos en que COSEDE requiera iniciar acciones de cobro y coactiva en su contra, con el fin de recuperar los valores pagados por el Seguro de Depósitos, conforme el anexo a) y b) de la presente resolución.
+
+DISPOSICIÓN GENERAL.- Codifíquese el texto de la presente resolución a continuación del artículo 45 del Parágrafo III “DE LA RESOLUCIÓN Y MECANISMOS DE PAGO”, Subsección V “DEL PROCEDIMIENTO DE PAGO DEL SEGURO DE DEPÓSITOS”, Capítulo I “DEL FIDEICOMISO DEL SEGURO DE DEPÓSITOS DE LAS ENTIDADES DEL SECTOR FINANCIERO PRIVADO Y DEL FIDEICOMISO DEL SEGURO DE DEPÓSITOS DE LAS ENTIDADES DEL SECTOR FINANCIERO POPULAR Y SOLIDARIO”, Título Cuarto “DEL SEGURO DE DEPÓSITOS” de la Codificación de Resoluciones del Directorio de la Corporación del Seguro de Depósitos, Fondo de Liquidez y Fondo de Seguros Privados y reenumérese.
+
+DISPOSICIÓN FINAL.- La presente resolución entrará en vigencia a partir de la fecha de expedición, sin perjuicio de su publicación en el Registro Oficial.
+
+COMUNÍQUESE.- Dada en el Distrito Metropolitano de Quito, a los 23 días de abril de 2021.
