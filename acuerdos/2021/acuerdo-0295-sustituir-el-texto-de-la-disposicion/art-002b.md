@@ -1,0 +1,1 @@
+Art. 2.- Las estipulaciones contenidas en el Acuerdo Nro. 0264, 0265 y 0266 de 29 de abril de 2021, que no fueron modificadas por efecto del presente Acuerdo, subsistirán en sus mismos términos, para los efectos legales correspondientes.
