@@ -1,0 +1,1 @@
+SEGUNDA.- El plazo para la normativa interna de la Defensoría Pública.- El Defensor Público General dentro del término de 180 días deberá emitir la normativa necesaria para adecuar los procesos internos a la presente Ley.
