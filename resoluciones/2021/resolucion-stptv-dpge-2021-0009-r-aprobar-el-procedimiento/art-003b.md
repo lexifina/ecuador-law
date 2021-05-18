@@ -1,0 +1,1 @@
+Art. 3.- Recomendar a las Instituciones de la Administración Pública Central, Institucional y que dependes de la Función Ejecutiva, utilicen como guía las Normas Técnicas de Ecuatorianas NTE INEN-ISO/IEC 27000 para la Gestión de Seguridad de la Información.
