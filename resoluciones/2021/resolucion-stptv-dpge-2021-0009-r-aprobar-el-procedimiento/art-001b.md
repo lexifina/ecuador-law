@@ -1,0 +1,1 @@
+Art. 1.- Expedir el Esquema Gubernamental de Seguridad de la Información -EGSI-, el cual es de implementación obligatoria en las Instituciones de la Administración Pública Central, Institucional y que dependes de la Función Ejecutiva.
