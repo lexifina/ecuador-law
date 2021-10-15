@@ -1,0 +1,1 @@
+Artículo 2.- Encárguese la aplicación del presente Acuerdo Ministerial a la Subsecretaría de Financiamiento Público y a las demás dependencias del Ministerio de Economía y Finanzas en lo que corresponda, para que colaboren dentro de lo marcado en sus competencias.
