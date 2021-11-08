@@ -1,0 +1,3 @@
+Artículo Único.- Suspender los plazos y términos aplicables al procedimiento administrativo disciplinario del Cuerpo de Seguridad y Vigilancia Penitenciaria, especialmente, en lo relacionado con la potestad sancionadora de faltas leves, graves y muy graves, que estén por iniciarse o que estén iniciadas en cualquiera de sus etapas o actuaciones.
+
+La suspensión a la que se refiere este artículo se aplicará desde el lunes ocho de noviembre de 2021 hasta el miércoles diecisiete de noviembre de 2021, a fin de precautelar las garantías constitucionales del debido proceso y el derecho a la defensa de los servidores del Cuerpo de Seguridad y Vigilancia Penitenciaria.
