@@ -1,0 +1,1 @@
+Art. 2.- Estructura Organizacional.- El Consejo Nacional para la Igualdad Intergeneracional (CNII) se alinea con su misión y definirá su estructura organizacional sustentada en su base legal y direccionamiento estratégico institucional determinado en la Matriz Temática y en su Modelo de Gestión.

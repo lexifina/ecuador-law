@@ -1,0 +1,1 @@
+Art. 4.- De los puestos directivos.- Los puestos directivos establecidos en la estructura organizacional son; - Secretario/a Técnico/a del Consejo Nacional para la Igualdad Intergeneracional - Director/a Técnico/a de Área.
