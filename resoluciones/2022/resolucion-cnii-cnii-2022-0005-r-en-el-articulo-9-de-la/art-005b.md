@@ -1,0 +1,1 @@
+Art. 5.- Misión: Incorporar el enfoque de igualdad y no discriminación generacional e intergeneracional en la política pública y prácticas institucionales y sociales, para asegurar la plena vigencia y el ejercicio de los derechos de los grupos generacionales, con prioridad en niñas, niños, adolescentes, jóvenes y personas adultas mayores.
