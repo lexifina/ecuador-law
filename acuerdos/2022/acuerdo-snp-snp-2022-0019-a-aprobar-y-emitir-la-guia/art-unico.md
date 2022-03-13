@@ -1,0 +1,1 @@
+ARTÍCULO ÚNICO. - Aprobar y emitir la “Guía metodológica para el seguimiento a la implementación de la presencia institucional y cumplimiento de roles en territorio de la función y su anexo; documentos que se adjuntan y forman parte integrante del presente Acuerdo.
