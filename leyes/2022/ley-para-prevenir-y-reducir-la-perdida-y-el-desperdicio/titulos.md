@@ -1,0 +1,10 @@
+CAPÍTULO II ATRIBUCIONES DEL PLENO DEL TRIBUNAL CONTENCIOSO ELECTORAL
+CAPÍTULO III COMISIÓN DE ACOMPAÑAMIENTO
+CAPÍTULO IV PROCEDIMIENTO PARA LA CONFORMACIÓN DEL BANCO DE ELEGIBLES DE CONJUECES OCASIONALES DEL TRIBUNAL CONTENCIOSO ELECTORAL
+Sección Primera Fases del procedimiento
+Sección Segunda Fase de Convocatoria
+Sección Tercera Fase de verificación de méritos
+Título de Doctor equivalente a PhD
+Sección Cuarta Banco de Elegibles de Conjueces Ocasionales
+DISPOSICION FINAL
+DISPOSICIÓN FINAL
