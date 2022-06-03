@@ -1,0 +1,39 @@
+SECRETARÍA DE DERECHOS HUMANOS SECRETARIA DE DERECHOS HUMANOS
+
+Considerando:
+
+Que, artículo 154 de la Constitución de la República del Ecuador, señala que son atribuciones de las Ministras y Ministros de Estado: “1. Ejercer la rectoría de las políticas públicas del área a su cargo y expedir los acuerdos y resoluciones administrativas que requiera su gestión”;
+
+Que, el artículo 226 ibídem, dispone: “Las instituciones del Estado, sus organismos, dependencias, las servidoras o servidores públicos y las personas que actúen en virtud de una potestad estatal ejercerán solamente las competencias y facultades que les sean atribuidas en la Constitución y la ley. Tendrán el deber de coordinar acciones para el cumplimiento de sus fines y hacer efectivo el goce y ejercicio de los derechos reconocidos en la Constitución”;
+
+Que, el artículo 227 de la Carta Magna, señala: “La administración pública constituye un servicio a la colectividad que se rige por los principios de eficacia, eficiencia, calidad, jerarquía, desconcentración, descentralización, coordinación, participación, planificación, transparencia y evaluación”;
+
+Que, el mandato constitucional previsto en el artículo 233, establece que: “Ninguna servidora ni servidor público estará exento de responsabilidades por los actos realizados en el ejercicio de sus funciones, o por sus omisiones, y serán responsables administrativa, civil y penalmente por el manejo y administración de fondos, bienes o recursos públicos (…)”;
+
+Que, el artículo 288 ídem, prevé: “Las compras públicas cumplirán con criterios de eficiencia, transparencia, calidad, responsabilidad ambiental y social. Se priorizarán los productos y servicios nacionales, en particular los provenientes de la economía popular y solidaria, y de las micro, pequeñas y medianas unidades productivas.”;
+
+Que, el artículo 47 del Código Orgánico Administrativo dispone que: “La máxima autoridad administrativa de la correspondiente entidad pública ejerce su representación para intervenir en todos los actos, contratos y relaciones jurídicas sujetas a su competencia”;
+
+Que, el artículo 48 del Cuerpo Legal antes citado, sobre la representación jurisdiccional de las administraciones públicas, indica que: “Las administraciones públicas que no estén dotadas de personería jurídica estarán representadas en asuntos jurisdiccionales por el Procurador General del Estado, de acuerdo con la ley. Las demandas se dirigirán, en todo caso, contra el órgano o entidad responsable del acto, contrato o la relación jurídica objeto de la controversia. La representación de las administraciones públicas es delegable de conformidad con la ley”;
+
+Que, el artículo 71 de la normativa legal ya referida, determina: “Efectos de la delegación. Son efectos de la delegación: 1. Las decisiones delegadas se consideran adoptadas por el delegante. 2. La responsabilidad por las decisiones adoptadas por el delegado o el delegante, según corresponda”;
+
+Que, el artículo 40 de la Ley Orgánica de la Contraloría General del Estado, al referirse a la responsabilidad por acción u omisión, prescribe: “Las autoridades, dignatarios, funcionarios y demás servidores de las instituciones del Estado, actuarán con la diligencia y empeño que emplean generalmente en la administración de sus propios negocios y actividades, caso contrario responderán, por sus acciones u omisiones, de conformidad con lo previsto en esta ley”;
+
+Que, el artículo 42 de la ley ut supra, señala que: “Los servidores de las instituciones del Estado, encargados de la gestión financiera, administrativa, operativa o ambiental, serán responsables, hasta por culpa leve, cuando incurrieren en acciones u omisiones relativas al incumplimiento de normas, falta de veracidad, de oportunidad, pertinencia o conformidad con los planes, programas y presupuestos y por los perjuicios que se originaren de tales acciones u omisiones.”;
+
+Que, el número 9 del artículo 6 de la Ley Orgánica del Sistema Nacional de Contratación Pública, establece: “Delegación.- Es la traslación de determinadas facultades y atribuciones de un órgano superior a otro inferior, a través de la máxima autoridad, en el ejercicio de sus competencias y por un tiempo determinado. Son delegables todas las facultades y atribuciones previstas en la Ley para la máxima autoridad de las entidades y organismos que son parte del sistema nacional de contratación pública.”;
+
+Que, el artículo 61 de la Ley in comento expresa: “Delegación.- Si la máxima autoridad de la Entidad Contratante decide delegar la suscripción de los contratos a funcionarios o empleados de la entidad u organismos adscritos a ella o bien a funcionarios o empleados de otras entidades del Estado, deberá emitir la resolución respectiva sin que sea necesario publicarlo en el Registro Oficial, debiendo darse a conocer en el Portal de COMPRAS PÚBLICAS. Esta delegación no excluye las responsabilidades del delegante (…)”;
+
+Que, el artículo 4 del Reglamento General a la Ley Orgánica del Sistema Nacional de Contratación Pública, prescribe: “Art. 4.- Delegación. - En aplicación de los principios de Derecho Administrativo son delegables todas las facultades previstas para la máxima autoridad tanto en la Ley como en este Reglamento General, aun cuando no conste en dicha normativa la facultad de delegación expresa. La Resolución que la máxima autoridad emita para el efecto, determinará el contenido y alcance de la delegación. Las máximas autoridades de las personas jurídicas de derecho privado que actúen como entidades contratantes, otorgarán poderes o emitirán delegaciones, según corresponda, conforme a la normativa de derecho privado que les sea aplicable. En el ámbito de responsabilidades derivadas de las actuaciones, producto de las delegaciones o poderes emitidos, se estará al régimen aplicable a la materia”;
+
+Que, en el artículo 1 del Decreto Ejecutivo Nro. 560 de 14 de noviembre de 2018, el señor Presidente de la República dispuso la transformación del Ministerio de Justicia, Derechos Humanos y Cultos en la Secretaría de Derechos Humanos, como entidad de derecho público, con personalidad jurídica, dotada de autonomía administrativa y financiera;
+
+Que, en el artículo 1 del Decreto Ejecutivo Nro. 216 de 01 de octubre de 2021, el Sr. Guillermo Lasso Mendoza, Presidente Constitucional de la República del Ecuador, decretó: “Artículo 1.- La Secretaría de Derechos Humanos como instancia rectora de la política pública de derechos humanos en el país, a cargo de un Secretario/a con rango de Ministro/a ejercerá las siguientes competencias: - Obligaciones Nacionales e Internacionales en materia de Derechos Humanos; - erradicación de la violencia contra las mujeres, niñas, niños y adolescentes; Protección a pueblos indígenas en aislamiento voluntario; - Movimientos, organizaciones sociales, cultos, libertad de religión, creencia y conciencia; - Erradicación de todas las formas de violencia y discriminación por orientación sexual y/o diversidad sexo-genérica.”;
+
+Que, mediante Decreto Ejecutivo Nro. 420 de 05 de mayo de 2022, el señor Presidente Constitucional de la República, designó a la abogada Paola Elizabeth Flores Jaramillo, como Secretaria de Derechos Humanos;
+
+Que, es necesario actualizar la normativa interna conforme lo determinado en el ordenamiento jurídico al que se ciñe la Secretaría de Derechos Humanos, a fin de coordinar acciones que permitan unificar los criterios de administración, gestión y dirección de las diferentes áreas que conforman la institución; y, En uso de mis atribuciones constitucionales, legales y reglamentarias, RESUELVO:
+
+EXPEDIR REFORMAS A LA RESOLUCIÓN No. SDH-SDH-2022-0010-R, DE 8 DE ABRIL DE 2022, MEDIANTE LA CUAL SE DELEGA ATRIBUCIONES, ADMINISTRATIVAS, FINANCIERAS, TALENTO HUMANO, CONTRATACIÓN PÚBLICA Y JURÍDICA DE LA SECRETARÍA DE DERECHOS HUMANOS
