@@ -1,0 +1,3 @@
+Artículo Único.- Suspender los plazos y términos aplicables al procedimiento administrativo disciplinario del Cuerpo de Seguridad y Vigilancia Penitenciaria, especialmente, en lo relacionado con la potestad sancionadora de faltas leves, graves y muy graves, y reincidencias de faltas, que estén por iniciarse o que estén iniciadas en cualquiera de sus etapas o actuaciones.
+
+La suspensión a la que se refiere este artículo se aplicará desde la suscripción de esta Resolución hasta el viernes 01 de julio de 2022, inclusive, a fin de precautelar las garantías constitucionales del debido proceso y el derecho a la defensa de los servidores del Cuerpo de Seguridad y Vigilancia Penitenciaria.
