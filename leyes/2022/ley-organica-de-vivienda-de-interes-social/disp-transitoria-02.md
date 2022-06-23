@@ -1,0 +1,3 @@
+SEGUNDA. - El ente rector de hábitat y vivienda, dentro del plazo de 6 meses contados a partir de la fecha de publicación de esta Ley en el Registro Oficial, debe reparar integralmente el derecho vulnerado de las familias y personas que han sido desalojadas de Proyectos de Vivienda del Ministerio de Desarrollo Urbano y Vivienda, y que constan en los registros de la Defensoría del Pueblo del Ecuador, como vulnerados sus derechos a la vivienda adecuada y digna. La reparación integral comprende la entrega como beneficiarios, de una vivienda de interés social y terreno 100% subsidiados.
+
+Del cumplimiento de esta disposición encárguese a la Defensoría del Pueblo del Ecuador, quien informará a la Asamblea Nacional de su cumplimiento.

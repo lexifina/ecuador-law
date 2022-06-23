@@ -1,0 +1,1 @@
+TERCERA.- Deróguese la Ley de Desarrollo de Vivienda de Interés Social publicada en el Registro Oficial 233, de 22 julio de 1985 y su reformatoria, la Ley 07, de fecha 22 de agosto de 1985, publicada en el Registro Oficial 255, de 22 de agosto de 1985.

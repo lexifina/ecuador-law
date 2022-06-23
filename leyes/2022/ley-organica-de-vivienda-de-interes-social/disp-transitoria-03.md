@@ -1,0 +1,1 @@
+TERCERA.- Los gobiernos autónomos descentralizados municipales y metropolitanos, dentro del plazo de 60 días contados a partir de la fecha de publicación de esta Ley en el Registro Oficial, expedirán las ordenanzas correspondientes para la aplicación de esta Ley.
