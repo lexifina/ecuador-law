@@ -1,0 +1,1 @@
+QUINTA. - En el plazo de 60 días, el ente rector de rentas internas implementará un “Reporte Tributario Para Terceros” que constituya una certificación con la cual el contribuyente, previa autorización por escrito, pueda acreditar hacia terceros el cumplimiento de sus obligaciones tributarias, que agilite el acceso a préstamos en el sistema financiero nacional.

@@ -1,0 +1,1 @@
+PRIMERA.- El ente rector de hábitat y vivienda, dentro del plazo de 60 días contados a partir de la fecha de publicación de esta Ley en el Registro Oficial, expedirá las normativas técnicas de su competencia, de conformidad con lo que prescribe esta Ley.

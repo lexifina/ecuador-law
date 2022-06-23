@@ -1,0 +1,1 @@
+CUARTA.- Los gobiernos autónomos municipales y metropolitanos, dentro del ámbito de sus competencias, en el plazo de 60 días, deberán emitir una normativa simplificada que permita la regularización del suelo, hasta obtener su titularización, en las zonas urbanas y rurales, a fin de que obtengan su titularización como cuerpo cierto, singularizado e individualizado.
