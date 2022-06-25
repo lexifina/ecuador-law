@@ -1,0 +1,1 @@
+Artículo Único.- Ampliar hasta el 29 de junio del 2022, la suspensión del decurso de los plazos y términos de los procedimientos administrativos tributarios y aduaneros, cuya atención, trámite y/o ejercicio correspondan a las jurisdicciones de las Direcciones Distritales de Quito y Latacunga que constan en la Resolución Nro. SENAE-SENAE-2022-0055-RE.
