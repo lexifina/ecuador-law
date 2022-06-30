@@ -1,0 +1,31 @@
+EL MINISTERIO DE ECONOMÍA Y FINANZAS
+
+Considerando:
+
+QUE de conformidad con lo establecido en el numeral 1 del artículo 154 de la Constitución de la República del Ecuador, una de las atribuciones de las ministras y ministros de Estado es: “Ejercer la rectoría de las políticas públicas del área a su cargo y expedir los acuerdos y resoluciones administrativas que requiera su gestión”;
+
+QUE el inciso primero del artículo 286 de la Constitución de la República respecto al manejo de las finanzas públicas establece que: “Las finanzas públicas, en todos los niveles de gobierno, se conducirán de forma sostenible, responsable y transparente y procurarán la estabilidad económica”;
+
+QUE el artículo 70 del Código Orgánico de Planificación y Finanzas Públicas, define al Sistema Nacional de Finanzas Públicas - SINFIP como: “El SINFIP comprende el conjunto de normas, políticas, instrumentos, procesos, actividades, registros y operaciones que las entidades y organismos del Sector Público, deben realizar con el objeto de gestionar en forma programada los ingresos, gastos y financiamiento públicos, con sujeción al Plan Nacional de Desarrollo y a las políticas públicas establecidas en esa Ley”;
+
+QUE el artículo 71 del Código Orgánico de Planificación y Finanzas Públicas establece: “La rectoría del SINFIP corresponde a la Presidenta o Presidente de la República, quien la ejercerá a través del Ministerio a cargo de las finanzas públicas, que será el ente rector del SINFIP”;
+
+QUE el numeral 6 del artículo 74 del Código Orgánico de Planificación y Finanzas Públicas dispone que una de las atribuciones del ente rector del SINFIP es: “Dictar las normas, manuales, instructivos, directrices, clasificadores, catálogos, glosarios y otros instrumentos de cumplimiento obligatorio por parte de las entidades del sector público para el diseño, implantación y funcionamiento del SINFIP y sus componentes”;
+
+QUE el artículo 86 del Reglamento General al Código Orgánico de Planificación y Finanzas Públicas, publicado en el Registro Oficial Suplemento No. 383 de 26 de noviembre de 2014, prevé: “Las clasificaciones presupuestarias son instrumentos que permiten organizar, registrar y presentar, la información que nace de las operaciones correlativas al proceso presupuestario, las mismas que tendrán el carácter de obligatorio para todo el sector público. Las clasificaciones presupuestarias se expresarán en los correspondientes catálogos y clasificadores que serán definidos y actualizados por el Ministerio de Finanzas, considerando para el efecto los requerimientos institucionales, entre otros” QUE Mediante Decreto Ejecutivo No. 804 de 20 de junio de 2019, publicado en el Registro Oficial Suplemento 529 de 12 de julio de 2019, y sus reformas, se estableció el programa de transferencias monetarias del Sistema de Protección Social Integral que opera a través de los siguientes componentes: Bono de Desarrollo Humano, Bono de Desarrollo Humano con Componente Variable, Pensión Mis Mejores Años, Pensión para Adultos Mayores, Bono Joaquín Gallegos Lara, Pensión Toda Una Vida, Pensión para Personas con Discapacidad y Cobertura de Contingencias;
+
+QUE Mediante Decreto Ejecutivo No. 1211 de 15 de diciembre del 2020, aprobó la implementación de la “Estrategia Nacional Ecuador Crece Sin Desnutrición”, cuyo objetivo es prevenir la desnutrición crónica infantil y reducir su prevalencia en niños y niñas menores de 24 meses de edad, conforme los objetivos planteados en la agenda 2030, a través de la implementación del denominado “Paquete Priorizado” (…)”;
+
+QUE mediante Decreto Ejecutivo Nro. 92 de 07 de julio de 2021 publicado en el Registro Oficial Cuarto Suplemento de 14 de julio de 2021, se transformó la Secretaría Técnica del Plan Toda Una Vida en la Secretaría Técnica Ecuador Crece sin Desnutrición Infantil como una entidad de derecho público adscrita a la Presidencia de la República, encargada de liderar y acompañar las políticas de prevención y reducción de la desnutrición crónica Infantil a nivel nacional;
+
+QUE mediante Decreto Ejecutivo Nro. 435 de 01 de junio de 2022, dispone en su artículo 1 “Créase el Bono 1000 días” destinado a mujeres gestantes, niñas y niños hasta los dos años de vida, el cual consiste en una transferencia monetaria de sesenta dólares de los Estados Unidos de América (USD 60,00), sujetos al cumplimiento de condicionalidades de corresponsabilidad (…);
+
+QUE con Informes Técnicos Nro. MIES-SANCCO-DT-2022-PF-006 de 06 de junio y 20 de abril de 2022, menciona que, en la revisión del Clasificador Presupuestario de Ingresos y Egresos del Sector Público actualizado al 31 de marzo de 2022, no existe un ítem presupuestario que abarque o que se ajuste en su descripción al pago del Bono 1000 días, por lo que concluye indicando que es necesario modificar la descripción de uno que abarque el pago para las Transferencias Monetarias;
+
+QUE con Oficio Nro. MIES-SANCCO-2022-0286-O de 08 de junio de 2022, el señor Subsecretario de Aseguramiento no Contributivo y Operaciones del Ministerio de Inclusión Económica y Social, solicita la modificación de un ítem presupuestario en el grupo de egresos permanentes para la ejecución del Bono 1000 días que cumpla con las características de la naturaleza del gasto, establecido en el Decreto Ejecutivo Nro. 435;
+
+QUE con Informe Técnico No. MEF-SP-DNCP-2022-028 de 20 de mayo de 2022, el Director Nacional de Consistencia Presupuestaria de la Subsecretaría de Presupuesto, recomienda modificar dentro de los Grupos 58 y 78, Subgrupo 05 del Clasificador Presupuestario de Ingresos y Egresos del Sector Público, unos nuevos ítems presupuestarios;
+
+QUE es necesario revisar y proponer cambios en los ítems presupuestarios de egresos permanentes y no permanentes, en función de las bases legales que sustentan el origen, naturaleza y destino de los recursos al Clasificador Presupuestario de Ingresos y Egresos del Sector Público y las cuentas contables correspondientes al Catálogo General de Cuentas del sector público no financiero, lo que permitirá una adecuada identificación, registro y administración de los fondos públicos; y, En ejercicio de la facultad que le confiere el numeral 1 del artículo 154 de la Constitución de la República, y el numeral 6 del artículo 74 del Código Orgánico de Planificación y Finanzas Públicas;
+
+ACUERDA:
