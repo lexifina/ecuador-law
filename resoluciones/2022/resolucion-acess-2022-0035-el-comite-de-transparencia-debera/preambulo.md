@@ -1,0 +1,45 @@
+DIRECTOR EJECUTIVO
+
+Considerando:
+
+Que, el artículo 18 de la Constitución de la República del Ecuador, dispone que las personas de manera individual o colectiva gozan del derecho a buscar, recibir, intercambiar, producir y difundir información veraz, verificada, oportuna, contextualizada, plural, sin censura previa acerca de los hechos, acontecimientos y procesos de interés general, y con responsabilidad ulterior; así como el derecho de acceder libremente a la información generada en entidades públicas, o en las privadas que manejan fondos del Estado o realicen funciones públicas, sin que exista la reserva de información, salvo lo dispuesto por la Ley;
+
+Que, el artículo 227 Ibídem, prevé: “La administración pública constituye un servicio a la colectividad que se rige por los principios de eficacia, eficiencia, calidad, jerarquía, desconcentración, descentralización, coordinación, participación, planificación, transparencia y evaluación”;
+
+Que, el artículo 1 del Decreto Ejecutivo No. 703, publicado en el Suplemento del Registro Oficial Nro. 534 de 1 de julio de 2015, señala: “Crear la Agencia de Aseguramiento de la Calidad de los Servicios de Salud y Medicina Prepagada – ACESS, como un organismo técnico administrativo, adscrito al Ministerio de Salud Pública, con personalidad jurídica de derecho público, autonomía administrativa, técnica, económica, financiera y patrimonio propio, con sede principal en la ciudad de Quito, provincia de Pichincha, con jurisdicción en todo el territorio nacional”;
+
+Que, el artículo 2 del Decreto Ejecutivo No. 703, establece: “La Agencia de Aseguramiento de la Calidad de Servicios de Salud y Medicina Prepagada - ACESS-, será la institución encargada de ejercer la regulación técnica, control técnico y la vigilancia sanitaria de la calidad de los servicios de salud públicos, privados y comunitarios, con o sin fines de lucro, de las empresas de salud y medicina prepagada y del personal de salud”;
+
+Que, el literal a) del artículo 10-1 del Estatuto del Régimen Jurídico Administrativo de la Función Ejecutiva ERJAFE, reconoce: “[...] Agencia de Regulación y Control. - Organismo técnico que tiene por funciones la regulación de las actividades del sector, el control técnico de las actividades realizadas por los agentes que operan en él y la preparación de informes sobre las normas que debería observar el respectivo organismo de control, de acuerdo con la ley. Su ámbito de acción es específico a un sector determinado y estará adscrita a un Ministerio Sectorial o Secretaría Nacional. Dentro de su estructura orgánica tendrá un directorio como máxima instancia de la agencia [...]”;
+
+Que, mediante Acta de Sesión Extraordinaria de Directorio de la Agencia de Aseguramiento de la Calidad de los Servicios de Salud y Medicina Prepagada –ACESS, Nro. DIR-ACESS-001-2021, de fecha 18 de junio de 2021, se resuelve de manera unánime nombrar como Director Ejecutivo de la Agencia de Aseguramiento de la Calidad de los Servicios de Salud y Medicina Prepagada –ACESS, al Dr. Roberto Carlos Ponce Pérez;
+
+Que, mediante acción de personal Nro. ACESS-TH-2021-0217, de fecha 21 de junio de 2021, se nombró al Dr. Roberto Carlos Ponce Pérez, como Director Ejecutivo de la Agencia de Aseguramiento de la Calidad de los Servicios de Salud y Medicina Prepagada –ACESS;
+
+Que, en el numeral 1, literal e) del artículo 77 de la Ley Orgánica de la Contraloría General del Estado, establece entre las atribuciones de los Ministros de Estado y de las máximas autoridades de las instituciones del Estado: “Dictar los correspondientes reglamentos y demás normas secundarias necesarias para el eficiente, efectivo y económico funcionamiento de sus instituciones [...]”;
+
+Que, mediante Registro Oficial Suplemento Nro. 337 de 18 de mayo de 2004, se expidió la Ley Orgánica de Transparencia y Acceso a la Información Pública (LOTAIP), la cual en su artículo 1 determina: "El acceso a la información pública es un derecho de las personas que garantiza el Estado; Toda la información que emane o que esté en poder de las instituciones, organismos y entidades, personas jurídicas de derecho público o privado que, para el tema materia de la información tengan participación del Estado o sean concesionarios de éste, en cualquiera de sus modalidades, conforme lo dispone la Ley Orgánica de la Contraloría General del Estado; las organizaciones de trabajadores y servidores de las instituciones del Estado, instituciones de educación superior que perciban rentas del Estado, las denominadas organizaciones no gubernamentales (ONGs), están sometidas al principio de publicidad; por lo tanto, toda información que posean es pública, salvo las excepciones establecidas en esta Ley".
+
+Que, el artículo 2 de la citada Ley dispone: "La presente Ley garantiza y norma el ejercicio del derecho fundamental de las personas a la información conforme a las garantías consagradas en la Constitución Política de la República, Pacto Internacional de Derechos Civiles y Políticos, Convención Interamericana sobre Derechos Humanos y demás instrumentos internacionales vigentes, de los cuales nuestro país es signatario (...)";
+
+Que, mediante resolución No. 007-DPE-CGAJde 15 de enero de 2015, publicada en el Segundo Registro Oficial Suplemento No. 433 de 06 de febrero de 2015, el Defensor del Pueblo aprueba los parámetros técnicos para el cumplimiento de las obligaciones de transparencia activa establecidas en el artículo 7 de la Ley Orgánica de Transparencia y Acceso a la Información Pública cuyo objetivo fundamental es garantizar la publicación de la información obligatoria que todas las entidades poseedoras de la información pública deben difundir de conformidad con lo establecido en el artículo 7 de la LOTAIP, de manera que sea clara y de fácil acceso para los usuarios y usuarias, además de permitir que los portales institucionales se encuentren permanentemente actualizados y se determinen responsables;
+
+Que, el artículo 2 de la resolución No. 007-DPE-CGAJ antes señalada, se establece la obligación de las autoridades de las entidades poseedoras de información pública, de nombrar mediante acuerdo o resolución el o la responsable de atender la información pública en la institución de conformidad con lo previsto en el literal o) del artículo 7 de la Ley Orgánica de Transparencia y Acceso a la información Pública;
+
+Que, el artículo 8 de la resolución antes referida establece que: "Las autoridades de las entidades poseedoras de información pública, deberán establecer mediante acuerdo o resolución la conformación del Comité de Transparencia, así como su integración y funciones";
+
+Que, el artículo 9 de la resolución No. 007-DPE-CGAJ, emitida por el Defensor del Pueblo, determina la responsabilidad del Comité de Transparencia sobre la recopilación, revisión y análisis de la información; así como la aprobación y autorización para publicar la información en los links de transparencia en los sitios web institucionales y la elaboración y presentación del informe anual a la Defensoría del Pueblo, sobre el cumplimiento del derecho a la información pública para el cumplimiento establecido en el artículo 12 de la Ley Orgánica de Transparencia y acceso a la información Pública;
+
+Que, con fecha 16 de marzo de 2018 la Agencia de Aseguramiento de la Calidad de los Servicios de Salud y Medicina Prepagada – ACESS, emitió la resolución No. ACESS-2018- 0003, mediante la cual se resolvió conformar el Comité de Transparencia de la Agencia de Aseguramiento de la Calidad de los Servicios de Salud y Medicina Prepagada – ACESS;
+
+Que, con fecha 18 de mayo de 2018 la Agencia de Aseguramiento de la Calidad de los Servicios de Salud y Medicina Prepagada – ACESS, emitió la resolución No. ACESS-2018- 00029, mediante la cual resolvió derogar la resolución No. ACESS-2018-0003 de 16 de marzo de 2018;
+
+Que, con fecha 18 de mayo de 2021 la Agencia de Aseguramiento de la Calidad de los Servicios de Salud y Medicina Prepagada – ACESS, emitió la resolución No. ACESS-2021- 00013, mediante la cual resolvió reformar resolución No. ACESS-2018-0003 de 16 de marzo de 2018;
+
+QUE, mediante resolución No. ACESS -2022-0019 de 31 de marzo de 2022 se expidió el Estatuto Orgánico de Gestión Organizacional por Procesos de la Agencia de Aseguramiento de la Calidad de los Servicios de Salud y Medicina Prepagada -ACESS-;
+
+Que, en cumplimiento a lo dispuesto en la resolución No. 007-DPE-CGAJ, emitida por el Defensor del Pueblo y en razón de la nueva estructura institucional determinada en el Estatuto Orgánico de Gestión Organizacional por Procesos de la Agencia de Aseguramiento de la Calidad de los Servicios de Salud y Medicina Prepagada -ACESSexpedido mediante resolución No. ACESS -2022-0019 de 31 de marzo de 2022, es necesario establecer mediante resolución la nueva conformación del Comité de Transparencia, así como su integración y funciones; y, En ejercicio de sus atribuciones legales
+
+RESUELVE:
+
+EXPEDIR EL REGLAMENTO PARA LA CONFORMACIÓN Y FUNCIONAMIENTO DEL COMITÉ DE TRANSPARENCIA DE LA AGENCIA DE ASEGURAMIENTO DE LA CALIDAD DE LOS SERVICIOS DE SALUD Y MEDICINA PREPAGADA – ACESS
