@@ -1,0 +1,1 @@
+ARTÍCULO ÚNICO. - Aprobar y emitir las “Directrices para la Elaboración del Informe de Seguimiento y Evaluación a los Planes de Desarrollo y Ordenamiento Territorial - PDOT”, elaborados y aprobados técnicamente por la Subsecretaría de Evaluación y Subsecretaría de Seguimiento de esta Secretaría; documento que se anexa y forma parte integrante del presente Acuerdo.
