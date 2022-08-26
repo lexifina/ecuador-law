@@ -1,0 +1,35 @@
+EL MINISTERIO DE ECONOMÍA Y FINANZAS
+
+Considerando:
+
+QUE de conformidad con lo establecido en el numeral 1 del artículo 154 de la Constitución de la República del Ecuador, una de las atribuciones de las ministras y ministros de Estado es: “Ejercer la rectoría de las políticas públicas del área a su cargo y expedir los acuerdos y resoluciones administrativas que requiera su gestión”;
+
+QUE el artículo 286 de la Constitución de la República establece que: “Las finanzas públicas, en todos los niveles de gobierno, se conducirán de forma sostenible, responsable y transparente y procurarán la estabilidad económica”;
+
+QUE el artículo 17 del Estatuto de Régimen Jurídico y Administrativo de la Función Ejecutiva, prescribe que los Ministros de Estado son competentes para el despacho de todos los asuntos inherentes a sus ministerios sin necesidad de autorización alguna del Presidente de la República;
+
+QUE el artículo 70 del Código Orgánico de Planificación y Finanzas Públicas, define al Sistema Nacional de Finanzas Públicas - SINFIP como: “El SINFIP comprende el conjunto de normas, políticas, instrumentos, procesos, actividades, registros y operaciones que las entidades y organismos del Sector Público, deben realizar con el objeto de gestionar en forma programada los ingresos, gastos y financiamiento públicos, con sujeción al Plan Nacional de Desarrollo y a las políticas públicas establecidas en esa Ley”;
+
+QUE el artículo 71 del Código Orgánico de Planificación y Finanzas Públicas establece: “La rectoría del SINFIP corresponde a la Presidenta o Presidente de la República, quien la ejercerá a través del Ministerio a cargo de las finanzas públicas, que será el ente rector del SINFIP”;
+
+QUE el numeral 6 del artículo 74 del Código Orgánico de Planificación y Finanzas Públicas dispone que una de las atribuciones del ente rector del SINFIP es: “Dictar las normas, manuales, instructivos, directrices, clasificadores, catálogos, glosarios y otros instrumentos de cumplimiento obligatorio por parte de las entidades del sector público para el diseño, implantación y funcionamiento del SINFIP y sus componentes”;
+
+QUE el artículo 86 del Reglamento General al Código Orgánico de Planificación y Finanzas Públicas, prevé: “Las clasificaciones presupuestarias son instrumentos que permiten organizar, registrar y presentar, la información que nace de las operaciones correlativas al proceso presupuestario, las mismas que tendrán el carácter de obligatorio para todo el sector público. Las clasificaciones presupuestarias se expresarán en los correspondientes catálogos y clasificadores que serán definidos y actualizados por el Ministerio de Finanzas, considerando para el efecto los requerimientos institucionales, entre otros.” QUE mediante Decreto Ejecutivo Nro. 696 de 08 de marzo de 2019, se creó el “Bono para Niños, Niñas y Adolescentes en Situación de Orfandad por Femicidio”, a fin de que, contribuya a la reparación y reconstrucción de su vida en el ámbito familiar y social, garantizando el ejercicio de sus derechos”;
+
+QUE mediante Decreto Ejecutivo Nro. 1186 de 10 de noviembre de 2020 se reformó el Decreto Ejecutivo Nro. 696 de 08 de marzo de 2019, el cual se creó el “Bono para Niños, Niñas y Adolescentes en Situación de Orfandad por Femicidio, con el fin de contribuir con la reparación y la reconstrucción de su vida en el ámbito familiar y social, garantizando el ejercicio de sus derechos”, incluye además que no solamente se observará la sentencia condenatoria ejecutoriada en contra del victimario por el delito de femicidio, sino también que se haya declarado el archivo por motivo de la extinción penal de la causa por muerte del procesado;
+
+QUE mediante Decreto Ejecutivo Nro. 228 de 20 de octubre de 2021 se creó la Unidad de Registro Social cuya misión es coordinar y administrar la Gestión del Registro Social a nivel nacional, implementando modelos de levantamiento y sistemas de gestión de información, que permita a las entidades prestadoras de servicios identificar beneficiarios de programas sociales y subsidios estatales;
+
+QUE mediante Decreto Ejecutivo Nro. 370 de 08 de marzo de 2022, se creó el “Bono para Niñas, Niños y Adolescentes en Situación de Orfandad por Muerte Violenta de su Madre o Progenitora”. Además, incluye como beneficiarios de este bono a las niñas, niños y adolescentes comprendidos entre los 0 y 18 años de edad que se encuentren en orfandad a causa del cometimiento de los delitos en contra de su madre o progenitora como asesinato, femicidio, homicidio y violación con resultado de muerte;
+
+QUE con Oficio Nro. GADMCUENCA-EMUCE EP-2022-0002-O de 16 de junio de 2022, la Gerente General de EMUCE EP solicita que, en base al giro específico del negocio de prestación de servicios de cementerios, sala de velaciones y exequias está dirigido a todos los usuarios que lo requieran y no exclusivamente a personas de grupos prioritarios o vulnerables, en situación de riesgo y emergencia, discapacidad, pobreza o extrema pobreza, con enfermedades terminales, catastróficas, raras o huérfanas;
+
+QUE con Informe Nro. MIES-SANCCO-DT-2022-PF-008 de 15 de julio de 2022, señala que actualmente dentro del Clasificador Presupuestario actualizado al 31 de marzo de 2022, constan los ítems del “Bono para niños, niñas y adolescentes en situación de orfandad por femicidio” por lo que en virtud de la emisión del Decreto Nro. 370 concluye indicando que es necesario modificar la descripción ya que se amplió el pago del Bono a efectos de la protección integral y compensación económica y dar cumplimiento con lo establecido en el citado Decreto;
+
+QUE con Oficio Nro. MIES-SANCCO-2022-0357-O de 19 de julio de 2022, el señor Subsecretario de Aseguramiento No Contributivo y Operaciones del Ministerio de Inclusión Económica y Social, solicita la modificación de los ítems presupuestarios en el grupo de egresos permanentes y no permanentes para la ejecución del Bono para niños, niñas y adolescentes en situación de orfandad por muerte violenta de su madre o progenitora para que cumpla con las características de la naturaleza del gasto, establecido en el Decreto Ejecutivo Nro. 370;
+
+QUE con Informe Técnico No. MEF-SP-DNCP-2022-041 de 20 de julio de 2022, el Director Nacional de Consistencia Presupuestaria de la Subsecretaría de Presupuesto, recomienda modificar dentro del Grupo 53 Subgrupo 02 así como los Grupos 58 y 78 Subgrupo 05 del Clasificador Presupuestario de Ingresos y Egresos del Sector Público;
+
+QUE con memorando Nro. MEF-CGJ-2022-0657 de 05 de agosto de 2022, la Coordinación General Jurídica emite el criterio jurídico sobre el proyecto de Acuerdo Ministerial para la modificación de ítems del Clasificador Presupuestario de Ingresos y Egresos del Sector Público, al vigente Clasificador Presupuestario de Ingresos del Sector Público, recomendando se continúe con el trámite correspondiente para su suscripción; y, En ejercicio de la facultad que le confiere el numeral 1 del artículo 154 de la Constitución de la República, y el numeral 6 del artículo 74 del Código Orgánico de Planificación y Finanzas Públicas;
+
+ACUERDA:
