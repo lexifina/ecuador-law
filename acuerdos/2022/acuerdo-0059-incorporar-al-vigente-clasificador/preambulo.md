@@ -1,0 +1,25 @@
+EL MINISTERIO DE ECONOMÍA Y FINANZAS
+
+Considerando:
+
+QUE de conformidad con lo establecido en el numeral 1 del artículo 154 de la Constitución de la República del Ecuador, corresponde a las ministras y ministros de Estado expedir los acuerdos y resoluciones que requiera su gestión;
+
+QUE el artículo 286 de la Constitución de la República, establece que las finanzas públicas, en todos los niveles de gobierno se conducirán de forma sostenible, responsable y transparente y procurarán la estabilidad económica;
+
+QUE el artículo 17 del Estatuto de Régimen Jurídico y Administrativo de la Función Ejecutiva, prescribe que los Ministros de Estado son competentes para el despacho de todos los asuntos inherentes a sus ministerios sin necesidad de autorización alguna del Presidente de la República;
+
+QUE el artículo 70 del Código Orgánico de Planificación y Finanzas Públicas, define al Sistema Nacional de Finanzas Públicas - SINFIP como: “El SINFIP comprende el conjunto de normas, políticas, instrumentos, procesos, actividades, registros y operaciones que las entidades y organismos del Sector Público, deben realizar con el objeto de gestionar en forma programada los ingresos, gastos y financiamiento públicos, con sujeción al Plan Nacional de Desarrollo y a las políticas públicas establecidas en esa Ley”;
+
+QUE el artículo 71 del Código Orgánico de Planificación y Finanzas Públicas, establece que la rectoría del SINFIP corresponde a la Presidenta o Presidente de la República, quien la ejercerá a través del Ministerio a cargo de las finanzas públicas, que será el ente rector del SINFIP;
+
+QUE, el numeral 6 del artículo 74 del Código Orgánico de Planificación y Finanzas Públicas, establece que es atribución del ente rector del SINFIP dictar las normas, manuales, instructivos, directrices, clasificadores, catálogos, glosarios y otros instrumentos de cumplimiento obligatorio por parte de las entidades del sector público para el diseño, implantación y funcionamiento del SINFIP y sus componentes;
+
+QUE el artículo 86 del Reglamento General al Código Orgánico de Planificación y Finanzas Públicas, prevé: “Las clasificaciones presupuestarias son instrumentos que permiten organizar, registrar y presentar, la información que nace de las operaciones correlativas al proceso presupuestario, las mismas que tendrán el carácter de obligatorio para todo el sector público. Las clasificaciones presupuestarias se expresarán en los correspondientes catálogos y clasificadores que serán definidos y actualizados por el Ministerio de Finanzas, considerando para el efecto los requerimientos institucionales, entre otros.” QUE el artículo 12-A de la Ley de Hidrocarburos dispone “Son contratos de participación para la exploración y/o explotación de hidrocarburos, aquellos celebrados por el Estado, titular de los recursos, por intermedio del Ministerio del Ramo, mediante los cuales delega a la contratista la facultad de explorar y/o explotar hidrocarburos en el área del contrato, realizando por su cuenta y riesgo todas las inversiones, costos y gastos requeridos para la exploración, desarrollo y producción. La contratista, una vez iniciada la producción tendrá derecho a una participación en la producción del área del contrato, la cual se calculará a base de los porcentajes ofertados y convenidos en el mismo, en función del volumen de hidrocarburos producidos. Esta participación, valorada al precio de venta de los hidrocarburos del área del contrato, que en ningún caso será menor al precio de referencia, constituirá el ingreso bruto de la contratista del cual efectuará las deducciones y pagará el impuesto a la renta, en conformidad con las reglas previstas en la Ley de Régimen Tributario Interno. (…).”.
+
+QUE mediante Oficio Nro. MEM-SACHAA-2022-0306-OF, de 13 de julio de 2022, el Ministerio de Energía y Minas solicita la incorporación de ítems presupuestarios de ingresos que permitan el registro de los depósitos por ventas directas y regalías de los Contratos de Participación de Exploración y Explotación de Petróleo Crudo suscritos entre el Estado ecuatoriano y las Contratistas privadas;
+
+QUE la Dirección Nacional de Ingresos, a través del INFORME Nro. MEF-SP-DNI-2022-0073 de 26 de julio de 2022, concluye que es pertinente la incorporación de los de (sic) ítems presupuestarios de ingresos, ítems que permitan el registro de los depósitos por ventas directas y regalía de los Contratos de Participación de Exploración y Explotación de Petróleo Crudo suscritos entre el Estado ecuatoriano y las Contratistas privadas;
+
+QUE con memorando Nro. MEF-CGJ-2022-0657-M de 05 de agosto de 2022, la Coordinación General Jurídica emite el criterio jurídico sobre el proyecto de Acuerdo Ministerial para la incorporación de ítems, al vigente Clasificador Presupuestario de Ingresos del Sector Público, recomendando se continúe con el trámite correspondiente para su suscripción; y, En ejercicio de la facultad que le confiere el numeral 1 del artículo 154 de la Constitución de la República, y el numeral 6 del artículo 74 del Código Orgánico de Planificación y Finanzas Públicas.
+
+ACUERDA:
