@@ -1,0 +1,71 @@
+SECRETARÍA DE DERECHOS HUMANOS SECRETARIA DE DERECHOS HUMANOS SUBROGANTE
+
+Considerando:
+
+Que, la Constitución de la República del Ecuador, en su artículo 3 señala los deberes primordiales del Estado, de ahí que los numerales 1 y 8 indican “1. Garantizar sin discriminación alguna el efectivo goce de los derechos establecidos en la Constitución y en los instrumentos internacionales, en particular la educación, la salud, la alimentación, la seguridad social y el agua para sus habitantes; (...) 8. Garantizar a sus habitantes el derecho a una cultura de paz, a la seguridad integral y a vivir en una sociedad democrática y libre de corrupción";
+
+Que, el artículo 82 de la Constitución de la República del Ecuador indica que “El derecho a la seguridad jurídica se fundamenta en el respeto a la Constitución y en la existencia de normas jurídicas previas, claras, públicas y aplicadas por las autoridades competentes";
+
+Que, el artículo 83 numeral 3 de la Constitución de la República señala que “El Estado garantizará la distribución equitativa y solidaria del presupuesto para la ejecución de las políticas públicas y la prestación de bienes y servicios públicos";
+
+Que, el artículo 83 numeral 8 de la Constitución de la República del Ecuador determina como deber de todos los ecuatorianos “Administrar honradamente y con apego irrestricto a la ley el patrimonio público, y denunciar y combatir los actos de corrupción";
+
+Que, en virtud del numeral 1 del artículo 154 de la Constitución de la República del Ecuador, los Ministros de Estado están facultados para expedir los acuerdos y resoluciones administrativas que requiera su gestión;
+
+Que, el artículo 226 de la Constitución de la República del Ecuador, determina que “Las instituciones del Estado, sus organismos, dependencias, las servidoras o servidores públicos y las personas que actúen en virtud de una potestad estatal ejercerán solamente las competencias y facultades que les sean atribuidas en la Constitución y la ley. Tendrán el deber de coordinar acciones para el cumplimiento de sus fines y hacer efectivo el goce y ejercicio de los derechos reconocidos en la Constitución”;
+
+Que, el artículo 227 de la Constitución de la República del Ecuador, ordena que: “La administración pública constituye un servicio a la colectividad que se rige por los principios de eficacia, eficiencia, calidad, jerarquía, desconcentración, descentralización, coordinación, participación, planificación, transparencia y evaluación.”;
+
+Que, el artículo 233 de la Constitución de la República del Ecuador, determina que: “Ninguna servidora ni servidor público estará exento de responsabilidades por los actos realizados en el ejercicio de sus funciones o por omisiones, y serán responsable administrativa, civil y penalmente por el manejo y administración de fondos, bienes o recursos públicos”;
+
+Que, el artículo 292 de la Constitución de la República del Ecuador define al presupuesto general del Estado como el “instrumento para la determinación y gestión de los ingresos y egresos del Estado, e incluye todos los ingresos y egresos del sector público";
+
+Que, el artículo 70 del Código Orgánico de Planificación y Finanzas Públicas, define al Sistema Nacional de Finanzas Públicas (SINFIP) como: “El SINFIP comprende el conjunto de normas, políticas, instrumentos, procesos, actividades, registros y operaciones que las entidades y organismos del Sector Público, deben realizar con el objeto de gestionar en forma programada los ingresos, gastos y financiamiento públicos, con sujeción al Plan Nacional de Desarrollo y a las políticas públicas establecidas en esa Ley”
+
+Que, el artículo 71 del Código Orgánico de Planificación y Finanzas Públicas establece: “La rectoría del SINFIP corresponde a la Presidenta o Presidente de la República, quien la ejercerá a través del Ministerio a cargo de las finanzas públicas, que será el ente rector del SINFIP”;
+
+Que, el artículo 3 de la Ley Orgánica de la Contraloría General del Estado señala: “Para efecto de esta Ley se entenderán por recursos públicos, todos los bienes, fondos, títulos, acciones, participaciones, activos, rentas, utilidades, excedentes, subvenciones y todos los derechos que pertenecen al Estado y a sus instituciones, sea cual fuere la fuente de la que procedan, inclusive los provenientes de préstamos, donaciones y entregas que, a cualquier otro título realicen a favor del Estado o de sus instituciones, personas naturales o jurídicas u organismos nacionales o internacionales. (...)”
+
+Que, el artículo 77, literales a), d) y e) de la Ley Orgánica de la Contraloría General del Estado establece que las máximas autoridades y titulares de las instituciones del Estado son responsables de los actos, contratos o resoluciones emanados de su autoridad, además de dirigir y asegurar la implantación, funcionamiento y actualización del sistema de control interno y de los sistemas de administración financiera, planificación, organización, información de recursos humanos, materiales, tecnológicos, ambientales y más sistemas administrativosÍ¾ de cumplir y hacer cumplir las disposiciones legales y reglamentarias expedidas por la Contraloría General del EstadoÍ¾ y, dictar los correspondientes reglamentos y demás normas secundarias necesarias para el eficiente, efectivo y económico funcionamiento de sus instituciones;
+
+Que, el artículo 121 del Código Orgánico de Planificación y Finanzas Públicas señala: “Los presupuestos anuales del sector público se clausurarán el 31 de diciembre de cada año. Después de esa fecha no se podrán contraer compromisos ni obligaciones, ni realizar acciones u operaciones de ninguna naturaleza, que afecten al presupuesto clausurado. Los compromisos del presupuesto anual que al último día de diciembre de cada año no se hayan transformado total o parcialmente en obligaciones, se tendrán por anulados en los valores no devengados. Los compromisos plurianuales de ejercicios fiscales no clausurados no se anulan, pero podrán ser susceptibles de reprogramación de conformidad con los actos administrativos determinados por las entidades. (...)";
+
+Que, el artículo 165 del Código Orgánico de Planificación y Finanzas Públicas indica que “Las entidades y organismos del sector público pueden establecer fondos de reposición para la atención de pagos urgentes, de acuerdo a las normas técnicas que para el efecto emita el ente rector de las finanzas públicas. La liquidación de estos fondos se efectuará dentro del ejercicio fiscal correspondiente";
+
+Que, la Disposición General Primera del Código Orgánico de Planificación y Finanzas Públicas señala: “Cualquiera sea el origen de los recursos, las entidades y organismos del sector público no podrán crear cuentas, fondos u otros mecanismos de manejo de ingresos y egresos que no estén autorizadas por el ente rector del Sistema de finanzas Publicas.”;
+
+Que, el artículo 123 del Reglamento del Código Orgánico de Planificación y Finanzas Públicas indica: “El ejercicio presupuestario del año fiscal se clausurará el 31 de diciembre de cada año.
+
+Las entidades como requisito previo para el cierre contable del ejercicio fiscal correspondiente, efectuarán los ajustes y regulaciones que permitan depurar los saldos de las cuentas que utilizan, entre otras: la de anticipos de fondos (incluidas las de fondos rotativos, cajas chicas fondos a rendir cuentas y fondos para fines específicos), las provisiones para incobrables, amortización de inversiones diferidas y prepagos, consumos de existencias, depreciaciones, acumulaciones de costos en proyectos y programas de inversión. Se prohíbe contraer compromisos y obligaciones o efectuar movimientos presupuestarios con cargos a presupuestos de ejercicios clausurados”Í¾
+
+Que, mediante Acuerdo Ministerial 103 de fecha 31 de diciembre de 2020, el Mgs. Fabián Carrillo Jaramillo, Viceministro de Finanzas del Ministerio de Economía y Finanzas expide la Normativa Técnica del Sistema Nacional de las Finanzas Públicas -SINFIP, que en anexo al presente contiene el conjunto de lineamientos, directrices, procedimientos, técnicas, instrumentos y mecanismos necesarios para la gestión financiera de las entidades públicas en el marco de los distintos Componentes del Sistema Nacional de las Finanzas Públicas -SINFIP, constituyéndose en obligatorias de su cumplimiento para las entidades que forman parte del Presupuesto General del Estado y referenciales para las demás instituciones públicas.
+
+Que, en el anexo sección NNT5 de la Normativa Técnica del Sistema Nacional de las Finanzas Públicas -SINFIP establece: “Fondo Rotativo 26.- Es un fondo para cubrir obligaciones que por su característica no pueden ser realizados de manera concurrente con los procesos normales de la gestión financiera institucional, su manejo deberá observar lo dispuesto en la Ley Orgánica del Sistema Nacional de Contratación Pública, normal de Control Interno para las Entidades, Organismos del Sector Público y de las personas jurídicas de derecho privado que dispongan los recursos públicos y demás normativa aplicable”.
+
+Que, mediante Decreto Ejecutivo No. 420 de 05 de mayo de 2022, el Presidente Constitucional de la República el señor Guillermo Lasso, nombró a la señora abogada Paola Flores Jaramillo, como Secretaria de Derechos Humanos;
+
+Que, mediante Resolución Nro. SDH-SDH-2021-0001-R del 13 de enero de 2021, se emite el Estatuto Orgánico de Gestión Organizacional por Procesos de la Secretaría de Derechos Humanos;
+
+Que, el Artículo 10 numeral 1, sub numeral 14 de la Resolución Nro. SDH-SDH-2021-0001-R del 13 de enero de 2021, dispone: “Despacho Secretaría de Derechos Humanos (...) Responsable:
+
+Secretario/a de Derechos Humanos. Atribuciones y Responsabilidades: (...) 14. Expedir resoluciones de carácter interno que normen la gestión institucional.”;
+
+Que, el Artículo 10, numeral 1.3.1.2, sub numeral 4 de la Resolución Nro. SDH-SDH-2021-0001-R del 13 de enero de 2021, establece: “1.3.1.2 Gestión de Asesoría Jurídica (...) Responsable:
+
+Director/a de Asesoría Jurídica. Atribuciones y Responsabilidades: (...) Elaborar y/o revisar proyectos de leyes, decretos, acuerdos, resoluciones, contratos, convenios, y otros instrumentos jurídicos y administrativos que corresponden a la Secretaría de Derechos Humanos”;
+
+Que, el Artículo 10, numeral 1.3.2.1, sub numeral 2 de la Resolución Nro. SDH-SDH-2021-0001-R del 13 de enero de 2021, establece: “1.3.2.1 Gestión General Administrativa Financiera (...) Responsable: Coordinador/a General Administrativa Financiera. Atribuciones y Responsabilidades:
+
+(...) 2. Validar técnicamente la formulación de estrategias de fortalecimiento de la gestión institucional en el ámbito del desarrollo institucional, talento humano, administrativos y financieros”;
+
+Que, mediante Informe de necesidad para la creación de un fondo rotativo para la implementación de Centros Violetas, elaborado por la abogada. Elizabeth Maila Carrillo, Especialista en Compras Públicas y Arq. Dayana Martínez Marmol, Especialista de Infraestructura de Centros Violeta, aprobado por la doctora Tula Amary Jiménez Córdova, Directora de Atención, Protección Especial y Reparación a Víctimas de Violencia, Explotación, Trata, Tráfico y Otros Grupos de Atención Prioritaria de fecha 18 de octubre de 2022, se concluye y recomienda lo siguiente: “5 CONCLUSIÓN DE LA NECESIDAD DE LA CREACIÓN DEL FONDO ROTATIVO: Por considerarse una necesidad urgente para el cumplimento de los objetivos del Proyecto de Centros Violeta, de acuerdo a los antecedentes expuestos y considerando que se prevé la intervención parcial a los espacios físicos donde funcionarán los centros de ESMERALDAS, CANTÓN ESMERALDAS; SUCUMBÍOS, CANTÓN LAGO AGRIO; COTOPAXI, CANTÓN LATACUNGA y PICHINCHA, CANTÓN QUITO, es necesaria en el marco de la Ley, la creación de un FONDO ROTATIVO por una sola vez, que permitan poner operativos estos Centros con el objeto de fortalecer los procesos de prevención, promoción, atención, reparación y monitoreo enfocado a mujeres, niñas, niños y adolescentes víctimas de violencia de género. 6. RECOMENDACIÓN.- Se recomienda la creación del FONDO ROTATIVO por el valor de 70.000,00 (SETENTA MIL 00/100 DÓLARES DE LOS ESTADOS UNIDOS DE AMÉRICA), que permita cubrir los gastos para adecuaciones, remodelaciones y mantenimientos de los espacios físicos donde funcionarán los Centros Violeta de ESMERALDAS, CANTÓN ESMERALDAS; SUCUMBÍOS, CANTÓN LAGO AGRIO; COTOPAXI, CANTÓN LATACUNGA y PICHINCHA, CANTÓN QUITO, sobre la base de la normativa legal vigente.”;
+
+Que, mediante Memorando Nro. SDH-DAPERVVETT-2022-1604-M de 18 de octubre de 2022, la doctora Tula Amary Jiménez Córdova, Directora de Atención, Protección Especial y Reparación a Víctimas de Violencia, Explotación, Trata, Tráfico y Otros Grupos de Atención Prioritaria, solicita a la Coordinación General Administrativa Financiera, “la creación de un fondo rotativo para implementación de los Centros Violeta de ESMERALDAS, CANTÓN ESMERALDAS;
+
+SUCUMBIOS, CANTÓN LAGO AGRIO; COTOPAXI, CANTÓN LATACUNGA; PICHINCHA, CANTÓN QUITO, debido a que los inmuebles donde se entrarán en operación estos Centros requieren una serie de intervenciones físicas específicas de acuerdo al estado actual de cada inmueble, además de considerar que su ubicación en el caso de ESMERALDAS, CANTÓN ESMERALDAS; SUCUMBÍOS, CANTÓN LAGO AGRIO, son lugares poco habituales para la provisión de materiales, todos los inmuebles donde funcionarán los Centros Violeta deben ser atendidos de manera urgente y no pueden ser realizadas mediante procesos normales de gestión administrativa financiera institucional, por cuanto se debe procurar su disponibilidad inmediata de recursos para resolver estas necesidades.” En Ejercicio de las atribuciones que me confiere el numeral 1) del artículo 154 de la Constitución de la República del Ecuador, el Código Orgánico de Planificación y Finanzas Públicas y el Decreto Ejecutivo No. 420 de 05 de mayo de 2022.
+
+RESUELVE:
+
+Expedir el: REGLAMENTO INTERNO QUE REGULA EL MANEJO DEL FONDO ROTATIVO QUE PERMITA CUBRIR LOS GASTOS PARA ADECUACIONES Y REMODELACIONES DE LOS ESPACIOS FÍSICOS DONDE FUNCIONARÁN LOS CENTROS VIOLETA DE ESMERALDAS, CANTÓN ESMERALDAS; SUCUMBÍOS, CANTÓN LAGO AGRIO;
+
+COTOPAXI, CANTÓN LATACUNGA Y PICHINCHA, CANTÓN QUITO.
