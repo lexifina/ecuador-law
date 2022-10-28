@@ -1,0 +1,1 @@
+ARTÍCULO 9.- El presente permiso de operación sustituye al otorgado anteriormente por el Consejo Nacional de Aviación Civil mediante Acuerdo No. 018/2017 de 15 de septiembre de 2017, modificado por la Dirección General de Aviación Civil con Acuerdo No. 18/2020 de 23 de junio de 2020, los mismos que quedarán sin efecto el 19 de septiembre de 2022.
