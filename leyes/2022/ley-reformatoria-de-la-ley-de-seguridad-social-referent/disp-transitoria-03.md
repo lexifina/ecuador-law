@@ -1,0 +1,1 @@
+TERCERA.- El Consejo Nacional Electoral en un plazo no mayor a los sesenta (60) días contados a partir de la publicación de esta Ley en el Registro Oficial, expedirá la reglamentación necesaria para el cumplimiento del proceso eleccionario.
