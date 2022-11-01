@@ -1,0 +1,1 @@
+CUARTA.- En el plazo máximo de sesenta (60) días contados a partir de la publicación del Reglamento para las elecciones de los vocales principales y suplentes, el Consejo Nacional Electoral deberá convocar a las elecciones respectivas.
