@@ -1,0 +1,49 @@
+MINISTRA DE TELECOMUNICACIONES Y DE LA SOCIEDAD DE LA INFORMACIÓN
+
+Considerando:
+
+Que el numeral 1 del artículo 154 de la Constitución de la República dispone que: “A las ministras y ministros de Estado, además de las atribuciones establecidas en la ley, les corresponde: 1. Ejercer la rectoría de las políticas públicas del área a su cargo y expedir los acuerdos y resoluciones administrativas que requiera su gestión”;
+
+Que el artículo 226 de la Constitución de la República señala que: “Las instituciones del Estado, sus organismos, dependencias, las servidoras o servidores públicos y las personas que actúen en virtud de una potestad estatal ejercerán solamente las competencias y facultades que les sean atribuidas en la Constitución y la ley. Tendrán el deber de coordinar acciones para el cumplimiento de sus fines y hacer efectivo el goce y ejercicio de los derechos reconocidos en la Constitución”;
+
+Que el artículo 227 de la Constitución de la República del Ecuador establece que: “La Administración Pública constituye un servicio a la colectividad que se rige por los principios de eficacia, eficiencia, calidad, jerarquía, desconcentración, descentralización, coordinación, participación, planificación, transparencia y evaluación”;
+
+Que el artículo 1 de la Ley Orgánica para la Optimización y Eficiencia de Trámites Administrativos determina: “Esta Ley tiene por objeto disponer la optimización de trámites administrativos, regular su simplificación y reducir sus costos de gestión, con el fin de facilitar la relación entre las y los administrados y la Administración Pública y entre las entidades que la componen (…)”;
+
+Que el artículo 3 de la Ley de Optimización y Eficiencia de Trámites Administrativos determina como un principio: “3. Control posterior.- Por regla general, las entidades reguladas por esta Ley verificarán el cumplimiento del ordenamiento jurídico aplicable a un trámite administrativo con posterioridad al otorgamiento de la correspondiente autorización, permiso, certificado, título habilitante o actuación requerida en virtud de un trámite administrativo, empleando mecanismos meramente declarativos determinados por las entidades y reservándose el derecho a comprobar la veracidad de la información presentada y el cumplimiento de la normativa respectiva”;
+
+Que el numeral 5 del artículo 18 de la Ley Orgánica para la Optimización y Eficiencia de Trámites Administrativos establece como obligación de las entidades públicas: “(…) 5. Implementar mecanismos, de preferencia electrónicos, para la gestión de trámites administrativos, tales como la firma electrónica y cualquier otro que haga más eficiente la Administración Pública”;
+
+Que el artículo 148 del Código Orgánico de la Economía Social de los Conocimientos, Creatividad e Innovación determina que:“(…)En caso no sea posible por el órgano público o pertinente la adquisición o desarrollo de software de código abierto con servicios, con un importante componente de valor agregado ecuatoriano, el órgano público involucrado en la adquisición deberá justificar la adquisición de otras tecnologías de otras características ante el ente de Regulación en materia de Gobierno Electrónico que determine el Presidente de la República mediante reglamento”;
+
+Que el artículo 13 del Código Orgánico Administrativo establece lo siguiente: “Principio de evaluación.
+
+Las administraciones públicas deben crear y propiciar canales permanentes de evaluación de la satisfacción de las personas frente al servicio público recibido”;
+
+Que de conformidad con lo dispuesto en el artículo 17 del Estatuto del Régimen Jurídico Administrativo de la Función Ejecutiva los Ministros de Estado son competentes para el despacho de todos los asuntos inherentes a sus ministerios sin necesidad de autorización alguna del Presidente de la República, salvo los casos expresamente señalados en leyes especiales;
+
+Que mediante Decreto Ejecutivo Nro. 8, publicado en el Registro Oficial Nro. 10 de 24 de agosto de 2009, el Presidente de la República creó el Ministerio de Telecomunicaciones y de la Sociedad de la Información;
+
+Que el artículo 1 del Decreto Ejecutivo Nro. 981, de 28 de enero de 2020, establece: “Del gobierno electrónico.- La implementación del gobierno electrónico en la Función Ejecutiva, consiste en el uso de las tecnologías de la información y comunicación por parte de las entidades para transformar las relaciones con los ciudadanos, entre entidades de gobierno y empresas privadas a fin de mejorar la calidad de los servicios gubernamentales a los ciudadanos, promover la interacción con las empresas privadas, fortalecer la participación ciudadana a través del acceso a la información y servicios gubernamentales eficientes y eficaces y coadyuvar con la transparencia, participación y colaboración ciudadana”.
+
+Que el artículo 2 del Decreto Ejecutivo No. 981, de 28 de enero de 2020, establece: “El Ministerio de Telecomunicaciones y de la Sociedad de la Información será la entidad rectora en gobierno electrónico de la Función Ejecutiva. Para la correcta implementación del gobierno electrónico ejercerá las siguientes atribuciones y responsabilidades: “(…) 2. Emitir la normativa y lineamientos necesarios para la implementación del gobierno electrónico y desarrollar los planes, programas o proyectos sobre gobierno electrónico que sean necesarias para su implementación”, (…)”, “4. Emitir políticas, directrices, acuerdos, convenios y desarrollar proyectos respecto a datos abiertos de la Función Ejecutiva” y “5. Articular y coordinar con las demás entidades de la Función Ejecutiva, así como con las otras Funciones del Estado y demás actores públicos y privados que directa o indirectamente coadyuvan a la aplicación del presente Decreto; y (…)”;
+
+Que la Disposición General Primera del referido Decreto Ejecutivo determina que: “La viabilidad técnica de todo programa o proyecto sobre gobierno electrónico que corresponda a las entidades de la Función Ejecutiva deberá ser aprobada por el Ministerio de Telecomunicaciones y Sociedad de la Información, en forma previa a la aprobación del Gabinete Sectorial correspondiente, y de la priorización realizada por la Secretaría Técnica Planifica Ecuador y demás entidades competentes”;
+
+Que el artículo 1 del Decreto Ejecutivo No. 1073, que contiene el Reglamento para la Adquisición de Software por parte de las Entidades Contratantes del Sector Público, establece: “Ente de regulación.- El Ministerio de Telecomunicaciones y de la Sociedad de la Información, será el ente de regulación en materia de Gobierno Electrónico para las entidades que conforman la Administración Pública Central”;
+
+Que la Disposición Transitoria Primera del Reglamento para la Adquisición de Software por parte de las Entidades Contratantes del Sector Público establece: “En el término de treinta (30) días contados a partir de la publicación del presente Decreto Ejecutivo, el Ministerio de Telecomunicaciones y de la Sociedad de la Información publicará una norma técnica para todos los órdenes de prelación en el cual se establecerá un procedimiento simplificado de autorización de viabilidad técnica basado en un mecanismo declarativo, de conformidad con el artículo 3 número 3 de la Ley Orgánica para la Optimización y Eficiencia de Trámites Administrativos”;
+
+Que mediante Decreto Ejecutivo Nro. 23 de 24 de mayo de 2021, el Presidente de la República del Ecuador designó a la señora Vianna Di María Maino Isaías como Ministra de Telecomunicaciones y de la Sociedad de la Información;
+
+Que mediante Acuerdo Ministerial No. 031-2020 de 21 de octubre de 2020, publicado en el Registro Oficial Edición Especial No. 1293 de 11 de noviembre de 2020, se emitió la Norma Técnica que regula el proceso para la evaluación de viabilidad técnica de proyectos de gobierno electrónico y autorización de criticidad de software y servicios relacionados;
+
+Que con memorando No. MINTEL-SGERC-2022-0311-M de 20 de octubre de 2022, el Subsecretario de Gobierno Electrónico y Registro Civil remitió a la Coordinación General Jurídica el Informe Técnico de Motivación para la emisión de la Norma Técnica que regula el procedimiento para la aprobación de viabilidad técnica de proyectos de gobierno electrónico y para la autorización de criticidad de software y servicios relacionados al software, en el cual concluye y recomienda: “CONCLUSIONES: Del análisis realizado se concluye que es necesario la emisión de la presente norma ya que en la actual se omitió disposiciones para los proyectos de Gobierno Electrónico con montos inferiores a veinte mil (20.000) dólares, así como cumplir con la Ley Orgánica de Optimización y Eficiencia de Trámites Administrativos (…) 7. RECOMENDACIONES En función del análisis realizado en el presente informe, y en virtud de las atribuciones conferidas al Ministerio de Telecomunicaciones y de la Sociedad de la Información en la Ley Orgánica de Optimización y Eficiencia de Trámites Administrativos, Código Orgánico de la Economía Social de los Conocimientos, Creatividad e Innovación, Decreto Ejecutivo No. 981 de 28 de enero de 2020, se recomienda a la Máxima Autoridad o su delegado la emisión de la Norma Técnica que regula el proceso para la aprobación de viabilidad técnica de proyectos de gobierno electrónico y la autorización de criticidad de software y servicios relacionados al software que se propone en el presente informe técnico (…)”;
+
+En ejercicio de las atribuciones que le confieren el artículo 154, numeral 1 de la Constitución de la República del Ecuador y el artículo 17 del Estatuto del Régimen Jurídico y Administrativo de la Función Ejecutiva.
+
+ACUERDA:
+
+EMITIR LA NORMA TÉCNICA QUE REGULA EL PROCEDIMIENTO PARA LA APROBACIÓN DE VIABILIDAD TÉCNICA DE PROYECTOS DE GOBIERNO ELECTRÓNICO Y PARA LA AUTORIZACIÓN DE CRITICIDAD DE SOFTWARE Y SERVICIOS RELACIONADOS AL SOFTWARE
+
+CAPÍTULO I DE LAS GENERALIDADES DE LA NORMA
