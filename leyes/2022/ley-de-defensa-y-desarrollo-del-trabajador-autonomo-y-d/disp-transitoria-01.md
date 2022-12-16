@@ -1,0 +1,1 @@
+PRIMERA.- Los gobiernos autónomos descentralizados del país dentro del plazo de seis meses, contado a partir de la vigencia de esta Ley, armonizarán su normativa jurídica de conformidad con la Constitución de la República y esta Ley.
