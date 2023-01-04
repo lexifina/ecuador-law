@@ -1,0 +1,14 @@
+TÍTULO I DERECHOS Y OBLIGACIONES
+Capítulo I Derechos
+Capítulo II Obligaciones
+TÍTULO II EDUCACIÓN
+TÍTULO III TRABAJO
+Capítulo I Uso y consumo de drogas, sustancias catalogadas sujetas a fiscalización y medicamentos que las contengan
+TÍTULO V MOVILIDAD HUMANA
+TÍTULO VI INSTITUCIONALIDAD
+Capítulo I Rectoría
+DISPOSICIÓN TRANSITORIA
+DISPOSICIÓN DEROGATORIA
+DISPOSICIÓN FINAL
+DISPOSICIONES TRANSITORIAS
+DISPOSICIÓN FINAL

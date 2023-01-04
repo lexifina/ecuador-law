@@ -1,0 +1,3 @@
+SEGUNDA.- En el plazo de 90 días, el ente rector en materia de vialidad publicará de manera oficial los valores correspondientes a las variables de la fórmula de cálculo del criterio de número de kilómetros existentes, planificados y proyectados de vías rurales, establecida en el literal “h” del artículo 195 del Código Orgánico de Organización Territorial, Autonomía y Descentralización. Cada año, dichos valores deberán ser actualizados. Esta información será Página 6 de 7
+
+remitida también al ente rector de las finanzas públicas, el Consejo Nacional de Competencias y el organismo nacional de planificación; debiendo ser considerada en el Presupuesto General del Estado y la transferencia de recursos.
