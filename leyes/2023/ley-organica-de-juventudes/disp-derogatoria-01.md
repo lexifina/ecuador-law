@@ -1,0 +1,1 @@
+ÚNICA.- Se deroga expresamente la Ley de la Juventud, publicada en el Registro Oficial No. 439 de 24 de octubre de 2001; y, toda la normativa de igual o menor jerarquía que se oponga a la presente Ley. Página 22 de 23
