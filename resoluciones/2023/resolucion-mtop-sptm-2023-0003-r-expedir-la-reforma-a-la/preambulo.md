@@ -1,0 +1,17 @@
+LA SUBSECRETARIA DE PUERTOS Y TRANSPORTE MARÍTIMO Y FLUVIAL
+
+Considerando:
+
+Que, el artículo 82 de la Constitución de la República establece: "El derecho a la seguridad jurídica se fundamenta en el respeto a la Constitución y en la existencia de normas jurídicas previas, claras, públicas y aplicadas por las autoridades competentes.";
+
+Que, el artículo 227 de la Constitución de la República determina: "La administración pública constituye un servicio a la colectividad que se rige por los principios de eficacia, eficiencia, calidad, jerarquía, desconcentración, descentralización, coordinación, participación, planificación, transparencia y evaluación;
+
+Que, el artículo 7 literal c) de la Ley General de Transporte Marítimo y Fluvial determina: " La Dirección de la Marina Mercante y del Litoral como ejecutora de la política de transporte por agua determinada por el Consejo Nacional de la Marina Mercante y Puertos, tendrá las siguientes funciones y atribuciones: c) Velar y tomar acción para la aplicación de las normas internacionales o tratados de los que el Ecuador sea signatario...";
+
+2015, establece en el artículo 2 numeral 1 literal d), que El Ministerio de Transporte y Obras Públicas, a través de la Subsecretaría de Puertos y Transporte Marítimo y Fluvial, en su calidad de Autoridad Portuaria Nacional y del Transporte Acuático, tendrá las atribuciones relacionadas con el transporte marítimo y la actividad portuaria nacional, constantes en leyes, reglamentos y demás instrumentos normativos, en especial las establecidas en los siguientes cuerpos legales, entre ellas, lo ordenado en la Ley General del Transporte Marítimo y Fluvial; del 07 de agosto de 2015, señala como atribución del Ministerio de Transporte y Obras Públicas, a través de la Subsecretaría de Puertos y Transporte Marítimo y Fluvial, en su calidad de Autoridad Portuaria Nacional y del Transporte Acuático: Regular y controlar la autorización de embarque de carga peligrosa;
+
+Que, mediante Resolución Nro. MTOP-SPTM-2019-0009-R del 27 de febrero de 2019, se actualizaron las “NORMAS PARA ESTABLECER LOS PROCEDIMIENTOS PARA LA EMISIÓN DE CERTIFICADO DE PRE-EMBARQUE DE HARINA DE PESCADO”;
+
+Que, mediante Informe Técnico No. DDP - ES - CGP - 005/2023 del 09 de enero del 2023, la Dirección de Puertos concluye que la Resolución Nro. MTOP-SPTM-2019-0009-R del 27 de febrero de 2019, no contempla un plazo para que la Entidades Técnicas Reconocidas puedan tramitar las renovaciones de su calificación cuando estas caduquen, y el artículo 5 de la NORMATIVA TARIFARIA POR SERVICIOS PRESTADOS POR LA SUBSECRETARIA DE PUERTOS Y TRANSPORTE MARÍTIMO Y FLUVIAL-SPTMF, establece que todos los valores establecidos en la normativa tarifaria serán reajustados anualmente en el 100% del incremento porcentual del índice de precios al consumidor establecido por el Instituto Nacional de Estadística y Censos -INEC-correspondiente al año inmediato anterior, lo cual impide que el solicitante de la renovación cancele la respectiva tasa para la renovación hasta que la SPTMF realice los respectivos ajustes y actualice el sistema, afectando la continuidad de las actividades que realizan estas compañías y por ende las exportaciones de harina de pescado; y, recomienda la inclusión de una Disposición General que señale lo siguiente: “La renovación de la calificación como Entidad Técnica Reconocida podrá tramitarse en un plazo máximo de treinta (30) días (…); y, En uso de las atribuciones que confiere el Decreto Ejecutivo No. 723, de fecha 09 de julio de 2015, publicado
+
+RESUELVE:
