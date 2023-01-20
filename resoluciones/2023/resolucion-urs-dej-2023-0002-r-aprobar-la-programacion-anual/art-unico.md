@@ -1,0 +1,1 @@
+Artículo Único. - Aprobar la Programación Anual de la Política Pública de Gasto de Inversión del año 2023 de la Unidad del Registro Social; la cual se adjunta como anexo y forma parte integral de la presente Resolución.
