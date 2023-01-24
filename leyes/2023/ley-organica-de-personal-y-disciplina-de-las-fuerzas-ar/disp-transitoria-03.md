@@ -1,0 +1,3 @@
+TERCERA.- Normativa aplicables a los procedimientos en sustanciación. Los procedimientos administrativos disciplinarios que actualmente se encuentran sustanciándose serán resueltos de conformidad con la normativa vigente de cuando se iniciaron hasta su conclusión, respetando los plazos y términos correspondientes y de conformidad con el Reglamento Sustitutivo al Reglamento de Disciplina Militar y el Reglamento Disciplinario y de Página 114 de 117
+
+Recompensas de los/las Aspirantes de las Escuelas de Formación de las Fuerzas Armadas, según corresponda. La imposición de la sanción se realizará en el sentido más favorable a la infractora o infractor.
