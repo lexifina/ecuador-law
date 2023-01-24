@@ -1,0 +1,1 @@
+OCTAVA.- Plan de Carrera. Las Fuerzas, en un plazo de noventa días a partir de la publicación de la presente Ley, elaborarán el Plan de Carrera de sus miembros en su clasificación de arma, técnicos, servicios y especialistas.

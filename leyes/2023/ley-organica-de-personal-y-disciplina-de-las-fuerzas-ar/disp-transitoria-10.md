@@ -1,0 +1,1 @@
+DÉCIMA.- Patrocinio institucional. Para el personal militar en servicio activo y pasivo que, con anterioridad a la vigencia de la presente Ley, se encuentre inmerso en un proceso judicial derivado de los actos del servicio, se proporcionará el patrocinio en los términos previstos en la presente Ley. DISPOSCIONES DEROGATORIAS
