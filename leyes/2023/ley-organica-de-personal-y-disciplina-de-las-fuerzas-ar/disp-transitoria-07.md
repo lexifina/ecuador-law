@@ -1,0 +1,1 @@
+SÉPTIMA.- Cuadro valorativo de incapacidad laboral. La Dirección General de Sanidad de las Fuerzas Armadas, dentro del plazo de noventa días a partir de la publicación de la presente Ley, en coordinación con el Instituto de Seguridad Social de las Fuerzas Armadas, elaborará el cuadro valorativo de incapacidad laboral del personal militar.
