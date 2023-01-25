@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Salvo lo dispuesto en el artículo que antecede, los demás términos y condiciones del Acuerdo No. 011/2019 de 16 de abril de 2019, emitido por el Consejo Nacional de Aviación Civil, y posteriormente modificado por la Dirección General de Aviación Civil a través de Acuerdo Nros. 11/2020 de 10 de marzo de 2020, se mantienen vigentes y sin ninguna modificación.
