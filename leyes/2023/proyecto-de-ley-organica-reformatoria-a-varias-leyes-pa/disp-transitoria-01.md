@@ -1,0 +1,1 @@
+ÚNICA.- Dentro del plazo de noventa (90) días posteriores a la publicación de esta Ley en el Registro Oficial, el Presidente de la República, deberá disponer la expedición del Reglamento General de Aplicación o las reformas en los reglamentos o disposiciones de orden secundario que permitan la plena vigencia de la presente Ley Reformatoria.
