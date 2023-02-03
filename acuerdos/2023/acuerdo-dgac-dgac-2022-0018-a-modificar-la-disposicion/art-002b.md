@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Salvo lo dispuesto en el artículo precedente, los demás términos y condiciones del Acuerdo Nro. 011/2021 de 19 de abril de 2021, emitido por el Consejo Nacional de Aviación Civil, se mantienen vigentes y sin ninguna modificación.
