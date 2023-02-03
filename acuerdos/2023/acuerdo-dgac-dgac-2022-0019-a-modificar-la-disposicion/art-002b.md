@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Salvo lo dispuesto en el artículo precedente, los demás términos y condiciones del Acuerdo Nro. 038/2019 de 31 de octubre de 2019, y sus posteriores modificaciones, se mantienen vigentes y sin ninguna modificación.
