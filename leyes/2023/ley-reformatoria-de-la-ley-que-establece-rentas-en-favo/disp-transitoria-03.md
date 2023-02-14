@@ -1,0 +1,1 @@
+TERCERA.- Los Gobiernos Autónomos Descentralizados referidos en los articulos 2 y 3 de la presente Ley, deberán implementar la normativa respectiva para la administración de los recursos transferidos en el plazo de 60 días contados a partir de la promulgación ce la presente Ley.
