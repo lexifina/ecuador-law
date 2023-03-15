@@ -1,0 +1,1 @@
+SEGUNDA.- En el numeral 5 del artículo 263 de la Ley de Compañías, deróguese la siguiente frase: “, y, de manera particular, cuando conozcan que el capital de la compañía ha disminuido, a fin de que resuelva si se la pone en liquidación conforme a lo dispuesto en el Art. 198”.
