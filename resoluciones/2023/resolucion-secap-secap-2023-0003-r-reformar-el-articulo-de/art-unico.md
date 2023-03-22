@@ -1,0 +1,1 @@
+Articulo Único. - REFORMAR el artículo de la Resolución No. SECAP-DE-013-2018, Comité de Transparencia del Servicio Ecuatoriano de Capacitación Profesional -SECAP- para la "Difusión de la Información Pública y Presentación de Informes" de conformidad a la Ley Orgánica de Transparencia y Acceso a la Información Pública–LOTAIP- de la siguiente manera:
