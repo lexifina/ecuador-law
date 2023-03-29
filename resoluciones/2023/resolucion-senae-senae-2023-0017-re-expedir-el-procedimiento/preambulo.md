@@ -1,0 +1,17 @@
+SERVICIO NACIONAL DE ADUANA DEL ECUADOR
+
+Considerando:
+
+Que, el artículo 227 de la Constitución de la República del Ecuador señala que: “La administración pública constituye un servicio a la colectividad que se rige por los principios de eficacia, eficiencia, calidad, jerarquía, desconcentración, descentralización, coordinación, participación, planificación, transparencia y evaluación.”;
+
+Que, el segundo inciso del Artículo 297 de la Constitución de la República del Ecuador señala “…Las instituciones y entidades que reciban o transfieran bienes o recursos públicos se someterán a las normas que las regulan y a los principios y procedimientos de transparencia, rendición de cuentas y control público.”.
+
+Que, en el Capítulo I, Naturaleza y Atribuciones, Título IV de la Administración Aduanera, regulado en el Código Orgánico de la Producción, Comercio e Inversiones, publicado en el Suplemento del Registro Oficial No. 351 del 29 de diciembre de 2010, indica en el artículo 212: “...Del Servicio Nacional de Aduana del Ecuador.- El Servicio Nacional de Aduana del Ecuador es una persona jurídica de derecho público, de duración indefinida, con autonomía técnica, administrativa, financiera y presupuestaria, domiciliada en la ciudad de Guayaquil y con competencia en todo el territorio nacional. Es un organismo al que se le atribuye en virtud de este Código, las competencias técnico-administrativas, necesarias para llevar adelante la planificación y ejecución de la política aduanera del país y para ejercer, en forma reglada, las facultades tributarias de determinación, de resolución, de sanción y reglamentaria en materia aduanera, de conformidad con este Código y sus reglamentos".;
+
+Que, de conformidad a las competencias y atribuciones que tiene el Director General del Servicio Nacional de Aduana del Ecuador, se encuentra determinado en el literal l) del Art. 216 del Código Orgánico de la Producción, Comercio e Inversiones, que contempla “... l. Expedir, mediante resolución los reglamentos, manuales, instructivos, oficios circulares necesarios para la aplicación de aspectos operativos, administrativos, procedimentales, de valoración en aduana y para la creación, supresión y regulación de las tasas por servicios aduaneros, así como las regulaciones necesarias para el buen funcionamiento de la administración aduanera y aquellos aspectos operativos no contemplados en este Código y su reglamento...”;
+
+Que, mediante Resolución Nro. CPCCS-PLE-SG-069-2021-476, el Consejo de Participación Ciudadana y Control Social (CPCCS) expide el Reglamento de Rendición de Cuentas, que en su artículo 1 señala: "El presente Reglamento tiene por objeto establecer los mecanismos de rendición de cuentas: procedimientos, cronograma, contenidos y herramientas, que deben implementar los sujetos obligados a rendir cuentas con la participación ciudadana para evaluar la gestión pública".
+
+Que, mediante Decreto Ejecutivo Nro. 38 de fecha 24 de mayo de 2021, la Sra. Carola Soledad Ríos Michaud fue designada Directora General del Servicio Nacional de Aduana del Ecuador, de conformidad con lo establecido en el artículo 215 del Código Orgánico de la Producción, Comercio e Inversiones; y el artículo 11, literal d) del Estatuto del Régimen Jurídico y Administrativo de la Función Ejecutiva; y, En tal virtud, la Directora General del Servicio Nacional de Aduana del Ecuador, en ejercicio de las atribuciones y competencias dispuestas en el literal l) del artículo 216 del Código Orgánico de la Producción, Comercio e
+
+RESUELVE:
