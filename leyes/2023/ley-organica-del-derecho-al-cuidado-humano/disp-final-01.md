@@ -1,0 +1,1 @@
+ÚNICA.- La presente Ley entrará en vigencia desde su publicación en el Registro Oficial, siendo de obligatorio cumplimiento por parte de todas las autoridades, sin perjuicio de la expedición de los reglamentos y actos previstos en las disposiciones transitorias.

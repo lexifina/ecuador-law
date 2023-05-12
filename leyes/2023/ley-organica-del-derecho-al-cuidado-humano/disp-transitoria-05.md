@@ -1,0 +1,1 @@
+QUINTA.- En el plazo de ciento ochenta (180) días el órgano rector de la política normativa en Educación Superior deberá implementar las regulaciones reglamentarias que permitan la plena vigencia de esta Ley. Página 22 de 23
