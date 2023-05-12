@@ -1,0 +1,1 @@
+ÚNICA.- Quedan derogadas todas las disposiciones generales y especiales, incluidas los reglamentos, resoluciones, acuerdos o cualquier tipo de norma de igual o inferior rango o jerarquía que se opongan a lo dispuesto en la presente Ley.

@@ -1,0 +1,1 @@
+CUARTA.- En el plazo de ciento ochenta (180) días el Ministerio de Inclusión Económica y Social deberá implementar las Unidades Técnicas de Adopción desconcentradas para el cumplimiento de los derechos de las niñas, niños, adolescentes y familias adoptivas.
