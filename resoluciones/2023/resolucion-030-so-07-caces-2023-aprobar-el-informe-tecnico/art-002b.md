@@ -1,0 +1,1 @@
+Art. 2.- Ámbito. - Las disposiciones de este Reglamento son de aplicación obligatoria para el personal del Consejo de Aseguramiento de la Calidad de la Educación Superior (CACES), especialistas, ciudadanía postulante y evaluada, y
