@@ -1,0 +1,3 @@
+Artículo 3.- Sustitúyase el artículo 16 por lo siguiente:
+
+“Control de infiltraciones del depósito. - La superficie interior del depósito deberá minimizar las infiltraciones desde el vaso, para lo cual se deberá realizar estudios técnicos para determinar el método aplicable que evite infiltraciones por fuera del área de implantación. Los métodos de minimización de infiltraciones previo al tratamiento del terreno con materiales arcillosos u otros impermeabilizantes pueden ser diseños de ingeniería como pantallas, núcleos de baja permeabilidad, pozos de infiltración o serie de estratos impermeables y permeables-drenantes, entre otros.”
