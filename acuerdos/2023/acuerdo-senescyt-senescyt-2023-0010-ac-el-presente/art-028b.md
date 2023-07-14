@@ -1,0 +1,3 @@
+Artículo 28. Examen de suficiencia para las y los aspirantes en las carreras de artes.- Las y los aspirantes que deseen optar por un cupo en los conservatorios e institutos superiores de artes, que no cuenten con un título de bachiller en artes, deberán aprobar un examen de suficiencia como requisito para el ingreso en cada periodo de acceso.
+
+Los conservatorios e institutos superiores de artes implementarán el examen de suficiencia con anterioridad a la toma de la evaluación para el ingreso a la educación superior; y, remitirán a la SENESCYT los resultados de la aplicación del examen de suficiencia en cada periodo de acceso, conforme el cronograma y formatos que se establezca para el efecto, en los casos que corresponda.
