@@ -1,0 +1,1 @@
+Art. 8.8. - Calificación de las ofertas. - En el día y hora señalados para el efecto, la Comisión Técnica, procederá a calificar las ofertas técnicas de los participantes, de acuerdo a las condiciones definidas en las Bases del Concurso.
