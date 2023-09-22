@@ -1,0 +1,1 @@
+Art. 8.7.- Método de evaluación de las ofertas. - La Comisión Técnica revisará que las ofertas cumplan los requisitos establecidos en las Bases del Concurso y rechazará aquellas que no den cumplimiento a los mismos.

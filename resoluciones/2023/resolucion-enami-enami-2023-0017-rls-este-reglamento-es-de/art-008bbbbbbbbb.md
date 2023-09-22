@@ -1,0 +1,3 @@
+Art. 8.9.- Informe final de la Comisión Técnica. - Una vez finalizada la etapa de calificación técnica y económica, la Comisión Técnica deberá emitir el informe final debidamente motivado sobre el proceso ejecutado dentro del concurso público, debiendo incluir la recomendación de adjudicación o declaratoria de desierto del Concurso Público de Cesión y Transferencia de derechos mineros.
+
+La Comisión Técnica deberá velar porque en el proceso de selección, se escoja al proponente que ofrezca los mayores beneficios económicos y estratégicos para la ENAMI EP, precautelando siempre los intereses empresariales.
