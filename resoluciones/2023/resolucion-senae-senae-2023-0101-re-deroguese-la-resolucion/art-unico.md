@@ -1,0 +1,3 @@
+Artículo Único.- Deróguese la Resolución N°. SENAE-SENAE-2023-0082-RE de fecha 27 de septiembre de 2023, que expidió la “LA NORMA GENERAL PARA LA REGULARIZACIÓN DE DEPÓSITOS DE UNIDADES DE CARGA VACÍA” misma que fue promulgada en el segundo suplemento 412, 06 de Octubre de 2023
+
+DISPOSICIÓN TRANSITORIA Única.- La Subdirección General de Normativa, en coordinación con la Dirección de Autorizaciones de Expedientes OCEs y la Dirección Nacional de Intervención, en el término de noventa (90) días, contados a partir de la expedición de la presente resolución, elaborará el acto normativo de carácter administrativo que contengan las disposiciones que regulen la actividad de los Depósitos de Unidades de Carga Vacía.
