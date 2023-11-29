@@ -1,0 +1,1 @@
+Artículo único: Derogar la resolución Nro. SENAE-SENAE-2023-0100-RE, de fecha 10 de noviembre de 2023, expedida por Ralph Suástegui, Director General del Servicio Nacional de Aduana del Ecuador actuante en dicha fecha.
