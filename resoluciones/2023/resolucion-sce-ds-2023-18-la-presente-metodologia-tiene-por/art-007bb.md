@@ -1,0 +1,1 @@
+Art. 7.2.- En casos de infracciones graves y muy graves de concentraciones económicas.- En los casos de sanción de las infracciones señaladas en la LORCPM, 78 2 d y 78 3 c, se empleará beta concentración g y beta concentración mg, respectivamente, además en estos casos el parámetro 𝜏𝜏 equivaldrá a 0,5.
