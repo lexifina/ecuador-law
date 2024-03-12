@@ -1,0 +1,5 @@
+CAPÍTULO
+CAPÍTULO II
+DISPOSICIONES TRANSITORIAS
+DISPOSICIÓN TRANSITORIA ÚNICA.- El Reglamento para la aplicación de esta Ley será dictado
+DISPOSICIÓN FINAL
