@@ -1,0 +1,1 @@
+DISPOSICIONES TRANSITORIAS PRIMERA.- Dentro del plazo de 90 días contados a partir de la publicación de la presente Ley Orgánica Reformatoria a la Ley Orgánica de Gestión de la Identidad y Datos Civiles, en el Registro Oficial, el Presidente de la República actualizará y adecuará el Reglamento correspondiente.
