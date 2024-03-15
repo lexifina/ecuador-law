@@ -1,0 +1,85 @@
+El Consejo de Aseguramiento de la Calidad de la Educación Superior
+
+Considerando:
+
+Que el artículo 26 de la Constitución de la República del Ecuador establece: “La educación es un derecho de las personas a lo largo de su vida y un deber ineludible e inexcusable del Estado.
+
+Constituye un área prioritaria de la política pública y de la inversión estatal, garantía de la igualdad e inclusión social y condición indispensable para el buen vivir. Las personas, las familias y la sociedad tienen el derecho y la responsabilidad de participar en el proceso educativo”;
+
+Que el artículo 82 de la Constitución de la República del Ecuador determina: “El derecho a la seguridad jurídica se fundamenta en el respeto a la Constitución y en la existencia de normas jurídicas previas, claras, públicas y aplicadas por las autoridades competentes”;
+
+Que el artículo de 226 de la Constitución de la República del Ecuador preceptúa: “Las instituciones del Estado, sus organismos, dependencias, las servidoras o servidores públicos y las personas que actúen en virtud de una potestad estatal ejercerán solamente las competencias y facultades que les sean atribuidas en la Constitución y la ley. Tendrán el deber de coordinar acciones para el cumplimiento de sus fines y hacer efectivo el goce y ejercicio de los derechos reconocidos en la Constitución;
+
+Que el artículo 350 de la Constitución de la República dispone: “El sistema de educación superior tiene como finalidad la formación académica y profesional con visión científica y humanista; la investigación científica y tecnológica; la innovación, promoción, desarrollo y difusión de los saberes y las culturas; la construcción de soluciones para los problemas del país, en relación con los objetivos del régimen de desarrollo”;
+
+Que el artículo 353 de la Constitución de la República del Ecuador determina que: "El sistema de educación superior se regirá por: (...) 2. Un organismo público técnico de acreditación y aseguramiento de la calidad de instituciones, carreras y programas, que no podrá conformarse por representantes de las instituciones objeto de regulación.";
+
+Que el artículo 104 de la Ley Orgánica de Educación Superior (LOES) determina: “El Consejo de Aseguramiento de la Calidad de la Educación Superior, desarrollará un examen de habilitación para el ejercicio profesional, en aquellas carreras que pudieran comprometer el interés público, poniendo en riesgo esencialmente la vida, la salud y la seguridad de la ciudadanía. El órgano rector de la política pública de educación superior en coordinación con el Consejo de Educación Superior, determinará las carreras que son de interés público. Para estas carreras, los planes de estudio deberán tener en cuenta los contenidos curriculares básicos y los criterios sobre intensidad de la formación práctica que establezca el Consejo de Educación Superior en coordinación con las instituciones de educación superior y la autoridad competente del ejercicio profesional de estas carreras. El Consejo de Aseguramiento de la Calidad de la Educación Superior en coordinación con el órgano rector de la política pública de la educación superior determinarán la obligatoriedad de este examen y, el Consejo de Aseguramiento de la Calidad de la Educación Superior expedirá el certificado de habilitación correspondiente. Cuando el ejercicio profesional esté regulado por norma específica, este certificado será un requisito previo a la habilitación que emita el órgano competente. Para el caso de las carreras del campo de la salud el examen será requisito previo para el ejercicio del año de práctica determinado en la normativa sanitaria correspondiente”;
+
+Que el artículo 171 de la LOES señala que el Consejo de Aseguramiento de la Calidad de la Educación Superior (CACES): “Es el organismo público técnico, con personería jurídica y patrimonio propio, con independencia administrativa, financiera y operativa que tiene a su cargo la regulación, planificación y coordinación del sistema de aseguramiento de la calidad de la educación superior; tendrá facultad regulatoria y de gestión (...)”;
+
+Que el artículo 173 de la Ley ibidem establece: “El Consejo de Aseguramiento de la Calidad de la Educación Superior normará la autoevaluación institucional, y ejecutará los procesos de evaluación externa, acreditación y apoyará el aseguramiento interno de la calidad de las instituciones de educación superior. Las instituciones de educación superior, tanto públicos como particulares, sus carreras y programas, deberán someterse en forma obligatoria a la evaluación externa y a la acreditación; además, deberán organizar los procesos que contribuyan al aseguramiento interno de la calidad (...)”;
+
+Que el artículo 174 de la LOES manifiesta que son funciones del Consejo de Aseguramiento de la Calidad de la Educación Superior, entre otros: “(...) b) Planificar, regular, coordinar y ejecutar acciones para la eficaz operación del sistema de aseguramiento de la calidad de la educación superior; (...) t) Los demás que determine esta ley y sus [sic] reglamento”;
+
+Que el artículo 32 del Reglamento a la LOES dispone: “El Consejo de Aseguramiento de la Calidad de la Educación Superior expedirá el reglamento para el diseño, aplicación y resultados del examen de habilitación para el ejercicio profesional. Los componentes del examen serán actualizados según sea necesario, para que garanticen que los profesionales posean las competencias requeridas”;
+
+Que el artículo 3 del Reglamento Interno del CACES dispone: “El Pleno del Consejo es la máxima autoridad de deliberación y decisión del CACES”;
+
+Que el artículo 7 del Reglamento ibidem determina: “Son atribuciones y deberes del Pleno del Consejo, las siguientes: (…) g) Aprobar acuerdos y resoluciones”;
+
+Que el artículo 8 del Reglamento ibidem determina: “El Pleno del Consejo aprobará sus actos administrativos y normativos por mayoría simple y en un solo debate, a través de resoluciones.”;
+
+Que el artículo 27 de la norma ibidem prescribe: “Las comisiones del CACES serán permanentes u ocasionales y su funcionamiento se sujetará a lo dispuesto en el presente Reglamento.
+
+Son comisiones permanentes del CACES: (…) 5. Comisión de Habilitación para el Ejercicio Profesional (…);
+
+Que el artículo 28 del Reglamento ibidem, establece: “Son funciones generales de las comisiones permanentes y ocasionales del Consejo: (…) c) Proponer al Pleno del Consejo proyectos de actos administrativos, normativos y documentos técnicos, vinculados a su ámbito de acción (…)”;
+
+Que el artículo 29 del Reglamento ibidem dispone: “Las comisiones permanentes del CACES tendrán como atribuciones: (…) 5. Comisión de Habilitación para el Ejercicio Profesional. - Planificar, dirigir, coordinar y supervisar la habilitación para el ejercicio profesional (…)”;
+
+Que el Estatuto Orgánico de Gestión Organizacional por Procesos del CACES en su numeral 1.2 Procesos Gobernantes:
+
+1.2.1 Nivel Directivo.- 1.2.1.1 Direccionamiento Estratégico determina: “Comisiones permanentes y ocasionales del Consejo de Aseguramiento de la Calidad de la Educación Superior - Son comisiones consultivas especializadas, que asesoran, gestionan y orientan las decisiones del CACES, con capacidad de proponer políticas, normativa, lineamientos, directrices, estrategias, instrumentos de evaluación y otras relacionadas, en concordancia con los objetivos del Sistema de Educación Superior. Las comisiones del CACES se dividen en dos: en permanentes y las ocasionales, de acuerdo con la temática a resolver. Las Comisiones permanentes estarán conformadas por: 1. Dos Consejeros designados por el Pleno; y, 2. El presidente/a del Consejo de Aseguramiento de la Calidad de la Educación Superior o su delegado (…)”;
+
+Que mediante Decreto Ejecutivo No. 595 de 15 de noviembre de 2022, el señor Guillermo Lasso Mendoza, Presidente Constitucional de la República del Ecuador, decretó: “(…) Artículo 2.- Designar a la doctora Ximena María Córdova Vallejo como delegada del Presidente de la República ante el Consejo de Aseguramiento de la Calidad de la Educación Superior (…)”;
+
+Que mediante Resolución No. 175-SE-26-CACES-2022 de 21 de noviembre de 2022, el Pleno del CACES resolvió: “Artículo Único. - Elegir a la doctora Ximena María Clemencia Córdova Vallejo, como Presidenta del Consejo de Aseguramiento de la Calidad de la Educación Superior (CACES), de conformidad con lo dispuesto en el artículo 176 de la Ley Orgánica de Educación Superior”;
+
+Que mediante Resolución No. 015-SO-03-CACES-2024 de 23 de enero de 2024, el Pleno del CACES resolvió: “Artículo 1.- Designar como Presidenta de la Comisión Permanente de Habilitación para el Ejercicio Profesional a la Dra. Tangya del Carmen Tandazo Arias, quien deberá cumplir con las atribuciones y deberes establecidos en el artículo 33 del Reglamento Interno del CACES (…)”;
+
+Que mediante Resolución Nro. 018-SE-06-CACES-2021 de 31 de marzo de 2021, el Pleno del CACES expidió el “Reglamento para el diseño, aplicación y resultados del examen de habilitación para el ejercicio profesional”, cuyo objeto es regular el diseño, la aplicación y los resultados del Examen de Habilitación para el Ejercicio Profesional (EHEP) establecido en la LOES;
+
+Que mediante Memorando Nro. CACES-ST-2024-0076-M de 04 de marzo de 2024, el Ing. Paúl Darío Rodríguez Alarcón, Secretario Técnico remitió a la Dra. Tangya Tandazo Arias, Consejera, el “Informe técnico para la expedición del Reglamento para el diseño, aplicación y resultados del examen de habilitación para el ejercicio profesional” así como el “Informe técnico de actualización de los instrumentos del examen de habilitación para el ejercicio profesional”;
+
+Que el “Informe técnico para la expedición del Reglamento para el diseño, aplicación y resultados del examen de habilitación para el ejercicio profesional” signado con el código Nro. GEA-DE-REG-01-2024-011 de 04 de marzo de 2024, emitido por la Secretaría Técnica y la Dirección de Exámenes concluye y recomienda lo siguiente:
+
+“CONCLUSIONES En el presente informe se proponen y justifica la expedición de un nuevo Reglamento para el Diseño, Aplicación y Resultados del Examen de Habilitación para el Ejercicio Profesional que regirá para sus próximas aplicaciones. Con esto, se mantiene el proceso de mejora continua de la normativa; así como, la actualización de los procesos acorde a las nuevas condiciones del Sistema de Educación Superior. La propuesta permite clarificar las disposiciones reglamentarias que realiza el CACES para que la ciudadanía y los diferentes actores del proceso realicen sus actividades dentro de un mayor grado de certeza y seguridad.
+
+RECOMENDACIONES Se recomienda a la Comisión Permanente de Habilitación para el Ejercicio Profesional realizar las acciones pertinentes con el fin de que esta propuesta se ponga en vigencia dentro de la normativa que expida el CACES”;
+
+Que el “Informe técnico de actualización de los instrumentos del examen de habilitación para el ejercicio profesional” signado con el código Nro. GEA-DE-REG-01-2024- 010 de 04 de marzo de 2024, emitido por la Secretaría Técnica y la Dirección de Exámenes concluye y recomienda lo siguiente: “5 Conclusiones Entregar a los postulantes un documento con las preguntas que se aplicarán en el EHEP no valora las competencias profesionales de la carrera y se convierte un examen que resalta la memorización de las preguntas, por lo que, la configuración de las preguntas por componente pierde su validez y objetividad. El proceso logístico para la aplicación del EHEP se desarrolló dentro de lo planificado y según el cronograma y el Manual para el diseño y aplicación de los exámenes, desarrollado para este proceso. El personal del CACES y el personal asignado a los CATE, realizaron sus actividades cabalmente y dentro de los alcances de responsabilidad de sus funciones.
+
+Se sistematizó la retroalimentación del EHEP con los actores del CACES, analizando cada una de las exposiciones y obteniendo seis (6) propuestas de mejora al proceso logístico del EHEP por parte de la Dirección de Exámenes. Los hallazgos contenidos en el presente documento evidencian opciones de mejora para la construcción del examen, las mismas pueden solventarse con las propuestas de escenarios sobre los procesos de elaboración, validación, ensamble, aplicación y determinación de resultados del EHEP. 6 Recomendación Se recomienda que se considere el escenario dos de la metodología de elaboración y validación de preguntas como del ensamble del instrumento de evaluación para valorar en los postulantes las competencias mínimas requeridas para ejercer la profesión y asegurar la vida y la salud de la sociedad ecuatoriana. Se recomienda a la Comisión Permanente de Habilitación para el Ejercicio Profesional acoger el presente informe que propone acciones de mejora a ser implementadas en la próxima aplicación del proceso; y, remitirlo al Pleno del CACES para su resolución. El Manual para el Diseño y Aplicación de Exámenes contempla todo el proceso de construcción del examen, lo cual es muy extenso para la revisión de los postulantes. Se recomienda generar un nuevo documento con información específica para los postulantes sobre la aplicación del examen”;
+
+Que mediante Memorando Nro. CACES-CP-HEP-2024-0001-M de 04 de marzo de 2024, la Dra. Tangya Tandazo, Presidenta de la Comisión Permanente de Habilitación para el Ejercicio Profesional solicitó a la Abg. Estefanía Ortiz Torres, Procuradora del CACES lo siguiente: “(…) De conformidad con lo dispuesto en el apartado 1.4.1.1. del Estatuto Orgánico de Gestión Organizacional por Procesos del CACES, que determina como uno de los entregables de la "Gestión de Normativa" de la Procuraduría, a los “Informes de revisión de proyectos de reglamento, instructivos, manuales de procedimientos y demás normativa interna. Solicito la elaboración del mismo y sus respectivos considerandos, respecto a los proyectos presentados.”;
+
+Que mediante Memorando Nro. CACES-PR-2024-0094-M de 05 de marzo 2024, la Abg. Estefanía Ortiz Torres, Procuradora del CACES remitió a la Dra. Tangya Tandazo Arias, Presidenta de la Comisión Permanente de Habilitación para el Ejercicio Profesional el Informe de revisión legal de la propuesta de “Reglamento para el Diseño, Aplicación y Evaluación del Examen de habilitación para el ejercicio profesional”, el cual concluye y recomienda lo siguiente: “4. CONCLUSIÓN En ejercicio de las atribuciones y responsabilidades establecidas en el Estatuto Orgánico de Gestión Organizacional por Procesos del CACES, esta Procuraduría procedió a revisar el proyecto normativo remitido mediante Memorando Nro. CACES-CP-HEP-2024-0001-M de 04 de marzo de 2024, determinando que el mismo guarda armonía con la normativa vigente; sin embargo, debe ajustarse a las disposiciones de técnica legislativa, para lo cual se han efectuado observaciones de orden jurídico las mismas que se puntualizan en el presente informe. 5.
+
+RECOMENDACIÓN De acuerdo con el análisis jurídico plasmado en el presente documento, se recomienda a su Autoridad se realicen los ajustes necesarios a fin de que la propuesta normativa no se contraponga con la técnica legislativa y garantía de los principios y derechos constitucionales.
+
+Una vez que el proyecto normativo se acople en su totalidad a lo detallado en el presente informe jurídico, corresponde al Pleno del CACES conocer y de considerarlo pertinente resolver expedir la normativa relativa al procedimiento del EHEP”;
+
+Que el 05 de marzo 2024, la Comisión Permanente de Habilitación para el Ejercicio Profesional desarrolló su Primera Sesión en la que acordó lo siguiente:
+
+“ACUERDO No. 01-SC-01-CPHEP-CACES-2024 Acoger el proyecto de Reglamento para el Diseño, Aplicación y Resultados del Examen de Habilitación para el Ejercicio Profesional y remitirlo al Pleno del CACES para su resolución.”;
+
+Que mediante Memorando Nro. CACES-CP-HEP-2024-0005-M de 07 de marzo de 2024, la Presidenta de la Comisión Permanente de Habilitación para el Ejercicio Profesional, solicitó a la Presidenta del CACES, incluir como punto del orden del día de la próxima sesión del Pleno, el siguiente: “Reglamento para el Diseño, Aplicación y Resultados del Examen de Habilitación para el Ejercicio Profesional.”;
+
+Que mediante sumilla inserta el 07 de marzo de 2024, a través del Sistema de Gestión Documental Quipux, en el Memorando citado en el considerando que precede, la Presidenta del CACES solicitó a la Secretaria del Pleno del Consejo de Aseguramiento de la Calidad de la Educación Superior, Encargada, incluir en el orden del día de la sesión del Pleno de este Consejo el punto referido en el considerando que antecede; y, En ejercicio de las atribuciones establecidas en la Constitución de la República del Ecuador, la Ley Orgánica de Educación Superior; el Reglamento a la LOES; y, el Reglamento Interno del CACES, el Pleno del CACES,
+
+RESUELVE:
+
+Expedir el siguiente:
+
+REGLAMENTO PARA EL DISEÑO, APLICACIÓN Y RESULTADOS DEL EXAMEN DE HABILITACIÓN PARA EL EJERCICIO PROFESIONAL Título I ASPECTOS GENERALES Capítulo I OBJETO, ÁMBITO Y DEFINICIÓN
