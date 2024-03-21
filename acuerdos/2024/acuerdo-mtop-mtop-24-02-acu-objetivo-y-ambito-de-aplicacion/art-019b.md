@@ -1,0 +1,1 @@
+Artículo 19.- Equipo Caminero, Maquinaria Pesada y Embarcaciones. - Constituyen el conjunto de bienes destinados por el Ministerio de Transporte y Obras Públicas al proceso de construcción, mantenimiento de la infraestructura del transporte y a la logística y operaciones de los Terminales Petroleros.
