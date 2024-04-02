@@ -1,0 +1,1 @@
+Art. 2.- Derógase en forma expresa toda disposiciones transitorias estipuladas anteriormente en la Resolución MTOP-SPTM-2018-0082-R, del 13 de agosto del 2018, publicada en el registro Oficial No. 338 del 01 de diciembre de 2018.
