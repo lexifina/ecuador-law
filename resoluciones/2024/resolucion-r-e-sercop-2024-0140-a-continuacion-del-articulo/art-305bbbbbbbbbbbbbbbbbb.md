@@ -1,0 +1,3 @@
+Art. 305.19.- Forma de pago.- Los pagos por las adquisiciones a través del catálogo electrónico de Alimentación Escolar se realizarán con cargo a los fondos provenientes de las partidas presupuestarias correspondientes de la entidad contratante; y, se realizarán contra entrega, según la cantidad efectivamente entregada de raciones alimenticias.
+
+La entrega, los pagos y el acta de entrega recepción de las raciones alimenticias podrán ser parciales, de acuerdo a lo determinado en la orden de entrega. Sin perjuicio de esto, se deberá realizar la liquidación económica final de la orden de compra, y su respectiva acta de entrega recepción definitiva.
