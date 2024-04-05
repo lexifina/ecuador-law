@@ -1,0 +1,1 @@
+Art. 305.22.- Obligaciones de los proveedores.- Los suscriptores del Convenio Marco están obligados a proveer las raciones alimenticias, de acuerdo a las condiciones establecidas en el pliego, formulario de adhesión y convenio marco, en cuanto a plazo, precio, calidad, lugar de entrega y garantías establecidas.
