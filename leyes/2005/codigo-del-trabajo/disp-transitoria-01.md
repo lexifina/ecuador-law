@@ -1,0 +1,3 @@
+PRIMERA.- Las organizaciones laborales constituidas antes de la vigencia de la Ley No. 133 promulgada en el Suplemento del Registro Oficial No. 817 del 21 de noviembre de 1991, con un número de trabajadores inferior al mínimo exigido para el efecto en dicha reforma, conservarán su personería jurídica y todos los derechos que le correspondan. SEGUNDA.- Se respetarán los días de descanso obligatorio pactados en los contratos colectivos de trabajo vigentes a la fecha de publicación de la Ley No. 55 promulgada en el Suplemento del Registro Oficial No. 462 del 15 de junio de 1994.
+
+De la Ley 2003-13, Reformatoria al Código del Trabajo, promulgada en el Registro Oficial No. 146 del 13 de agosto del 2003
