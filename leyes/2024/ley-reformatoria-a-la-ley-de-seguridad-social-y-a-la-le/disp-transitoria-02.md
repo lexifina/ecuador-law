@@ -1,0 +1,1 @@
+SEGUNDA.- A partir de la vigencia de la presente ley, el ente rector de economía y finanzas y el Director General del IESS acordarán un plan de pagos de las deudas que tiene que cancelar el Estado al Instituto Ecuatoriano de Seguridad Social, que no excederá su pago en diez años, dicho rubro deberá constar en el Presupuesto General del Estado, desde el año 2025.
