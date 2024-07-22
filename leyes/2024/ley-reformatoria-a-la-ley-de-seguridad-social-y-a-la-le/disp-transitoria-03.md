@@ -1,0 +1,1 @@
+TERCERA.- En el plazo de 6 meses el Consejo Directivo del IESS deberá aprobar un plan de reingeniería institucional, tendiente a la transformación digital, transparencia y eficiencia y con ello en 60 días reglamentar el plan de carrera institucional, manual de funciones y cargos, con sus respectivos perfiles profesionales.
