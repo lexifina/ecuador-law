@@ -1,0 +1,3 @@
+CAPÍTULO II Reformas a la Ley del Banco del Instituto Ecuatoriano de Seguridad Social
+DISPOSICIONES TRANSITORIAS PRIMERA.- El Instituto Ecuatoriano de Seguridad Social y el Gobierno Central, a través de su ente rector de finanzas públicas, en un plazo máximo de cuatro meses determinará los valores de deuda, a través de un proceso de conciliación de cuentas a llevarse a cabo entre las dos entidades; proceso que determinará el monto de deuda real del Estado hacia el Instituto, que incluirá intereses, para lo cual se suscribirá un convenio de pago a través de un cronograma, con el aval de una de
+DISPOSICIÓN FINAL ÚNICA.- La presente Ley entrará en vigor a partir de la fecha de su publicación en el Registro Oficial.
