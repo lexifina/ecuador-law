@@ -1,0 +1,1 @@
+ÚNICA.- Inclúyase en el artículo 264 del Código Aeronáutico Ecuatoriano, un inciso final que disponga lo siguiente: “Todo ingenio aeroespacial que haya sido declarado Blanco de Interés (BDI), Tráfico no Identificado (TNI), sospechoso u hostil, deberá someterse a la aplicación inmediata de la Ley Orgánica para el Control del Espacio Aéreo Nacional.”
