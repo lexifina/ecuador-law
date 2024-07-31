@@ -1,0 +1,1 @@
+Artículo 7. Declaraciones de IVA mensuales.- Los contribuyentes sujetos al RIMPE, quienes, según la normativa vigente, deban presentar las declaraciones del impuesto de manera mensual, para la atención de solicitudes de devolución del IVA, deberán hacerlo dentro de los plazos establecidos para el efecto.
