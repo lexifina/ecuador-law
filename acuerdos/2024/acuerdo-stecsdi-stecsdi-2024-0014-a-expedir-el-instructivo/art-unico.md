@@ -1,0 +1,1 @@
+Artículo Único.- Expedir el instructivo referido en el Acuerdo Nro. STECSDI-STECSDI-2024-0012-A, de 16 de agosto de 2024, a través del cual se Conforma la “Red De Aliados Estratégicos Por La Nueva Infancia”, denominado “Operativización y Ejecución de la Red de Aliados Estratégicos por la Nueva Infancia” y demás anexos en relación a la Red.
