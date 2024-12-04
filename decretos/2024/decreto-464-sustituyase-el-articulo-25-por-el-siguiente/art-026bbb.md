@@ -1,0 +1,1 @@
+Artículo 26.5.- Del carácter vinculante de las resoluciones.- Las resoluciones adoptadas por el Comité Nacional de Ciberseguridad son de carácter vinculante y obligatorio para las entidades sujetas al ámbito de aplicación de la Ley Orgánica de Transformación Digital y Audiovisual y su Reglamento General.
