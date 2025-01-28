@@ -1,0 +1,55 @@
+SUBSECRETARÍA DE PUERTOS Y TRANSPORTE MARÍTIMO Y FLUVIAL
+
+Considerando:
+
+Que, el segundo inciso del artículo 314 de la Constitución de la República determina que: “El Estado garantizará que los servicios públicos y su provisión respondan a los principios de obligatoriedad, generalidad, uniformidad, eficiencia, responsabilidad, universalidad, accesibilidad, regularidad, continuidad y calidad. El Estado dispondrá que los precios y tarifas de los servicios públicos sean equitativos, y establecerá su control y regulación”;
+
+Que, el artículo 1 de la Ley de Régimen Administrativo de Terminales Petroleros publicada en el Registro Oficial 288 de 04 de marzo de 1977, establece que los Terminales Petroleros serán considerados como puertos especiales y contarán para el cumplimiento de sus funciones como Superintendencias organizadas, entidades portuarias de derecho público con personería jurídica, patrimonio y fondos propios y sujetos a la Ley General de Puertos, Ley de Régimen Administrativo Portuario Nacional, en lo que no se opongan a la presente Ley, y al reglamento expedido por la Dirección de la Marina Mercante y del Litoral;
+
+Que, el artículo 11, ibídem señala que son funciones y atribuciones de las Superintendencias de los Terminales Petroleros entre otras la de recaudar las tasas, multas y más recargos o derechos relativos a los servicios de acuerdo a las tarifas que fueren aprobadas por el Consejo Nacional de la Marina Mercante y Puertos, ahora Subsecretaría de Puertos y transporte Marítimo y Fluvial, o que consten en Leyes Especiales”;
+
+Que, el artículo 1 del Decreto Ejecutivo N° 723, de fecha 09 de julio del 2015, publicado en el obras Públicas, a través de la Subsecretaría de Puertos y Transporte Marítimo y Fluvial, tendrá a su cargo la rectoría, planificación, regulación y control técnico del Sistema de Transporte Marítimo y Fluvial y de Puertos; y, se ratifica la gestión de las competencias, atribuciones y delegaciones relacionadas directamente con el manejo de las Superintendencias de los Terminales Petroleros a cargo del Ministerio de Transporte y Obras Públicas;
+
+Que, mediante Acuerdo Ministerial Nro. 006-2019 del 01 de marzo del 2019, se emite la Reforma al Estatuto Orgánico por Procesos del Ministerio de Transporte y Obras Públicas, que incorpora a las Superintendencias de los Terminales Petroleros de La Libertad, Balao y El Salitral, en calidad de procesos desconcentrados de la institución;
+
+Que, con Acuerdo Ministerial 204, publicado en el Registro Oficial 548 del 21 de julio de 2015, el Ministerio de Finanzas expide la “Normativa del Procedimiento para la aprobación de tasas por venta de bienes, prestación de servicios públicos, cobro con facturación electrónica y su registro”, cuyo artículo 1 señala.- Para el caso en que las instituciones que conforman el Presupuesto General del Estado requieran la creación o modificación de tasas, por la venta de bienes y prestación de servicios que brinden, conforme la facultad prevista en el Código Orgánico de Planificación y Finanzas Públicas y su Reglamento General, deberán remitir al Ministerio de Finanzas el respectivo proyecto de acto administrativo (Acuerdo, Resolución, etc.) así como, el correspondiente informe técnico que deberá contener: análisis de costos, demanda de servicios, políticas públicas, comparación con estándares internacionales, e impactos presupuestarios, ente otros, del cual se desprenda la necesidad de la creación o modificación de la tasa.; y, Art. 2.- El Ministerio de Finanzas, sobre la base de la citada información, procederá al análisis técnico -legal del proyecto de reforma legal que establece y/o modifica las tasas expidiendo para el efecto el correspondiente dictamen;
+
+Que, el artículo 2 de las Normas que Regulan los Servicios Portuarios en el Ecuador hace las siguientes definiciones: “Operador portuario.- Se refiere a la persona jurídica que debidamente matriculada y habilitada ante la Subsecretaría de Puertos y Transporte Marítimo y Fluvial, está en capacidad de brindar los servicios portuarios establecidos en las presentes normas y para el cual está habilitado”; “Operador Portuario de Servicios Conexos (OPSC).- Es la persona jurídica habilitada que brinda servicios técnicos especializados y adicionales de apoyo a la nave, carga o pasajeros";
+
+Que, en el apartado a) del numeral 3.2 del artículo 3 de las Normas que regulan los servicios portuarios en el Ecuador, indica que los servicios portuarios se podrán prestar en forma indirecta a través de operadores portuarios, en los siguientes términos: “Mediante el otorgamiento del respectivo “Permiso de Operación” a favor de aquellas personas jurídicas que como operadores portuarios hayan obtenido la matrícula en la SPTMF y cumplido con los requisitos técnicos establecidos por cada Autoridad Portuaria, sus delegatarios o concesionarios, Puertos Especiales, Terminales Portuarios Habilitados y/o Facilidades Portuarias Privadas, siempre que el servicio no involucre el uso y la explotación de la infraestructura portuaria y facilidades públicas y/o privadas pre existentes, en cuyo caso, se seguirá el proceso de delegación señalado en el literal siguiente”;
+
+Que, mediante Resolución Nro. MTOP-SPTM-2024-0067-R, de fecha 29 de agosto de 2024, publicada en Registro Oficial Suplemento Nro. 643 del 13 de septiembre de 2024, se resuelve:
+
+“Art. 1.- Reformar el siguiente ítem de las tarifas de los niveles tarifarios de Tráfico de Cabotaje de la Superintendencia del Terminal Petrolero de La Libertad, aprobados mediante Resolución Nro. 08/10 de 28 de diciembre de 2010 publicada en R.O. Nro. 371 del 26 de enero de 2011, por lo siguiente:
+
+Nomenclatura TARIFA USD x UNIDAD II.4 SERVICIOS GENERALES II.4.1 Alquiler de cercos flotantes$24,25
+
+Art. 2.- Reformar el siguiente ítem de las tarifas de los niveles tarifarios de Tráfico Internacional de la Superintendencia del Terminal Petrolero de La Libertad, aprobados mediante Resolución Nro. 038/11 de 18 de noviembre de 2011 publicada en R.O. Nro. 631 del 01 de febrero de 2012, por lo siguiente:
+
+Nomenclatura TARIFA USD x UNIDAD II.4 SERVICIOS GENERALES II.4.1 Alquiler de cercos flotantes$34.19
+
+Que, la Resolución Nro. MTOP-SPTM-2024-0074-R, de fecha 26 de septiembre de 2024, Único.- Reformar la Resolución Nro. MTOP-SPTM-2016-0060-R, de fecha 30 de marzo de 2016, en la que se expidió "Las Normas que regulan los Servicios Portuarios en el Ecuador", con lo siguiente:
+
+1. Agréguese en el "Artículo 2.- DEFINICIONES": Cercos flotantes.- Los cercos flotantes en terminales petroleras son equipos esenciales utilizados para prevenir la dispersión de hidrocarburos en caso de derrames durante la carga y descarga de buques o en operaciones de transferencia de petróleo. Son una medida clave de seguridad y prevención en la gestión de riesgos ambientales en terminales petroleras.
+
+2. Agréguese en el "Artículo 4.- CLASIFICACIÓN DE LOS SERVICIOS PORTUARIOS", en el numeral 4.5.6. Servicio de lanchas: El literal c) Transporte de Cercos flotantes.
+
+3. Agréguese en el "Artículo 4.- CLASIFICACIÓN DE LOS SERVICIOS PORTUARIOS", en el numeral 4.5.11. Otros servicios conexos: El literal i) Servicio de alquiler de cercos flotantes.
+
+4. Agréguese en el "Artículo 6.2.- LOS REQUISITOS" en el acápite "Requisitos Específicos":
+
+Servicio de alquiler de cercos flotantes: Para obtener la habilitación y brindar este servicio como operador portuario de servicios conexos, la persona jurídica interesada, cumplirá con los siguientes requisitos: 1. Matrícula de OPSC con el servicio habilitado de: Servicio de lanchas: transporte de cercos flotantes. La empresa cumplirá con los requisitos obligatorios establecidos en la normativa vigente para la habilitación del servicio de lanchas; es decir, la documentación habilitante de la lancha que utilizará para el transporte y colocación de los cercos. 2. Lista del personal contratado con el que prestará el servicio y sus respectivas matrículas vigentes de personal de gente de mar. 3. Documentos que demuestren la disponibilidad de mínimo ciento cincuenta (150) metros de cercos flotantes diseñados para prevenir contaminación.
+
+Para la prestación de este servicio en terminales petroleras, se deberán cumplir además los requisitos operativos que éstos establezcan. Una vez que la OPSC inicie operaciones con este servicio en cualquier terminal petrolera, deberá comunicar la(s) lancha(s) utilizada(s) y el permiso de operación obtenido. Asimismo, deberá mantener actualizada toda la información presentada ante la SPTMF, informando de cualquier cambio que ocurra para su debido registro”.
+
+Que, mediante Memorando Nro. MTOP-SUINLI-2025-0015-M del 08 de enero de 2025, el Superintendente del Terminal Petrolero de La Libertad remite los informes técnicos y económico a fin de justificar que el estado ecuatoriano a través de la Superintendencia del Terminal Petrolero de La Libertad perciba una contribución económica, garantizando la continuidad del servicio de alquiler, colocación, retiro y monitoreo de cercos flotantes para la prevención de derrame de hidrocarburos, autorizando su prestación a través de una o varias Operadoras Portuarias de Servicios Conexos (OPSC), asegurando la seguridad jurídica tanto del terminal como de sus usuarios;
+
+Que, con Oficio Nro. MTOP-SPTM-25-44-OF del 14 de enero de 2025, se solicitó al Ministerio de Economía y Finanzas la emisión del dictamen favorable necesario para aprobar la contribución económica que el Estado ecuatoriano percibirá, a través de la Superintendencia del Terminal Petrolero de La Libertad, por la prestación del servicio de alquiler, colocación, retiro y monitoreo de cercos flotantes destinados a la prevención de derrames de hidrocarburos, mismo que será ejecutado por una o varias operadoras portuarias de servicios conexos, con el objetivo de garantizar su continuidad y la seguridad jurídica del terminal y de sus usuarios;
+
+Que, mediante Oficio Nro. MEF-VGF-2025-0035-O, del 21 de enero de 2025, el señor Viceministro de Finanzas del Ministerio de Economía y Finanzas emite dictamen favorable respecto a la contribución económica que el Estado ecuatoriano percibirá, a través de la Superintendencia del Terminal Petrolero de La Libertad, por la prestación del servicio de alquiler, colocación, retiro y monitoreo de cercos flotantes destinados a la prevención de derrames de hidrocarburos, mismo que será ejecutado por una o varias operadoras portuarias de servicios conexos, con el objetivo de garantizar su continuidad y la seguridad jurídica del terminal y de sus usuarios;
+
+Que, con Informe Técnico Nro. DDP-INF-10/2025 la Dirección de Puertos concluye la viabilidad técnica, operativa y normativa del procedimiento operativo para la prestación del servicio de alquiler, colocación, retiro y monitoreo de cercos flotantes para la prevención de derrames de hidrocarburos en la jurisdicción del Terminal Petrolero de La Libertad (SUINLI).
+
+En uso de la facultad contemplada en el Decreto Ejecutivo N° 723, de fecha 09 de julio del
+
+RESUELVE:
