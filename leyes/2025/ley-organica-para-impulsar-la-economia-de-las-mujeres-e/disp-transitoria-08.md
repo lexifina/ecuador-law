@@ -1,0 +1,5 @@
+OCTAVA.- Las mujeres emprendedoras formalizadas, se encuentren o no inscritas en el Registro Nacional de Emprendimiento, Innovación y la Competitividad y que no hayan podido cumplir con sus obligaciones tributarias con el Servicio de Rentas Internas hasta el periodo fiscal 2024, podrán acceder a facilidades de pago para el cumplimiento de
+
+dichas obligaciones hasta por un máximo de 24 meses.
+
+Para las facilidades de pago contenidas en esta disposición no será necesario abonar la cuota inicial establecida en el Código Tributario. Las mujeres emprendedoras formalizadas que no hubieren podido cumplir sus obligaciones generadas por concepto de aportes, fondos de reserva y responsabilidad patronal con el Instituto Ecuatoriano de Seguridad Social - IESShasta la publicación de la presente Ley en el Registro Oficial, podrán acceder a facilidades de pago sin que sea necesario el abono como cuota inicial de los valores de intereses de mora, conforme la normativa emitida por el Consejo Directivo del IESS,
