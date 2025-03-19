@@ -1,0 +1,1 @@
+Art. 83.2.- Objeto.- Establecer la metodología para identificar las entidades de importancia sistémica con el fin de establecer un requerimiento de patrimonio técnico primario adicional por riesgo sistémico.
