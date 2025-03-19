@@ -1,0 +1,3 @@
+Art. 83.4.- De la constitución del porcentaje adicional de requerimiento de capital por importancia sistémica: Las entidades de importancia sistémica que sean identificadas por primera vez como tales o cuyo grado de importancia sistémica se hubiese incrementado, deberán mantener el requerimiento adicional de patrimonio técnico primario, conforme a la presente metodología y se sujetarán al cronograma establecido por el organismo de control para su implementación.
+
+Cuando una entidad de importancia sistémica sea clasificada en un grado inferior al que mantenía, o deje de ser considerada como tal, dicha entidad podrá disponer del porcentaje adicional al que se refiere este artículo de manera inmediata.
