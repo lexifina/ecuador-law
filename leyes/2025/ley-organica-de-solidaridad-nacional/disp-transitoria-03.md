@@ -1,0 +1,1 @@
+TERCERA.-Todos los procesos penales iniciados antes de la promulgación de la presente Ley que se encuentren en trámite en la Función Judicial por las conductas tipificadas en esta Ley como contravención “Usurpación de uniformes e insignias”, se seguirán procesando y juzgando con el tipo penal con el que se les formularon cargos.
