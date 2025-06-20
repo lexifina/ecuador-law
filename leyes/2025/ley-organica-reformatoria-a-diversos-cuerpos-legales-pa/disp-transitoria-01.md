@@ -1,0 +1,1 @@
+ÚNICA.- En la Ley Orgánica del Servicio Exterior sustitúyase en todas sus disposiciones en las que se haga referencia a la “Ley Orgánica de Servicio Civil y Carrera Administrativa y de Unificación y Homologación de las Remuneraciones del Sector Público”, por “Ley Orgánica del Servicio Público”.
