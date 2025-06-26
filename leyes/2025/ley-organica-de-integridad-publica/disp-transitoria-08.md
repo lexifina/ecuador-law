@@ -1,0 +1,1 @@
+Octava.- Todas las instituciones que conforman el Sector Público, en el término máximo de ciento ochenta (180) días contados desde la publicación en el Registro Oficial de esta Ley, deberán revisar, actualizar y remitir al Ministerio del Trabajo sus Manuales Institucionales de Puestos, conforme los lineamientos técnicos que el mismo Ministerio del Trabajo dicte para el efecto.
