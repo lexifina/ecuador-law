@@ -1,0 +1,1 @@
+Segunda.- Deróguese los artículos 22.1, 41, 42, 50, 51, 52 y 59.1 de la Ley Orgánica del Sistema Nacional de Contratación Pública; y su Disposición Transitoria Primera emitida mediante las reformas publicadas en el Registro Oficial Suplemento 100 de 14 de octubre del 2013.

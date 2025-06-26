@@ -1,0 +1,1 @@
+Tercera.- En el plazo de cuarenta y cinco (45) días, contados a partir de la publicación de la presente Ley en el Registro Oficial, el Presidente de la República dictará el Reglamento General a la Ley Orgánica del Sistema Nacional de Contratación Pública.
