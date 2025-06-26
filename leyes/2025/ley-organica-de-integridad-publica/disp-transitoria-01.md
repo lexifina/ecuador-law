@@ -1,0 +1,1 @@
+Primera.- A los procedimientos precontractuales, reclamos presentados y los contratos iniciados antes de la vigencia de esta Ley, se les continuará aplicando la normativa vigente a la fecha de su inicio, presentación o su suscripción según corresponda.
