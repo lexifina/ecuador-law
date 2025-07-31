@@ -1,0 +1,69 @@
+SECRETARIO DE EDUCACIÓN SUPERIOR, CIENCIA, TECNOLOGÍA E INNOVACIÓN.
+
+Considerando:
+
+Que, el artículo 154, numeral 1 de la Constitución de la República del Ecuador, establece que, las ministras y ministros de Estado, además de las atribuciones establecidas en la ley, les corresponde:
+
+“Ejercer la rectoría de las políticas públicas del área a su cargo y expedir los acuerdos y resoluciones administrativas que requiera su gestión”;
+
+Que, el artículo 35 de la Constitución de la República del Ecuador, establece: “Las personas adultas mayores, niñas, niños y adolescentes (…) recibirán atención prioritaria y especializada en los ámbitos público y privado”;
+
+Que, el artículo 44 de la Constitución de la República del Ecuador manda: “El Estado, la sociedad y la familia promoverán de forma prioritaria el desarrollo integral de las niñas, niños y adolescentes, y asegurarán el ejercicio pleno de sus derechos; se atenderá al principio de su interés superior y sus derechos prevalecerán sobre los de las demás personas. Las niñas, niños y adolescentes tendrán derecho a su desarrollo integral, entendido como proceso de crecimiento, maduración y despliegue de su intelecto y de sus capacidades, potencialidades y aspiraciones, en un entorno familiar, escolar, social y comunitario de afectividad y seguridad. Este entorno permitirá la satisfacción de sus necesidades sociales, afectivo-emocionales y culturales, con el apoyo de políticas intersectoriales nacionales y locales”;
+
+Que, el artículo 226 de la Constitución de la República del Ecuador, determina: “Las instituciones del Estado, sus organismos, dependencias, las servidoras o servidores públicos y las personas que actúen en virtud de una potestad estatal ejercerán solamente las competencias y facultades que les sean atribuidas en la Constitución y la ley. Tendrán el deber de coordinar acciones para el cumplimiento de sus fines y hacer efectivo el goce y ejercicio de los derechos reconocidos en la Constitución”;
+
+Que, el artículo 227 de la Constitución de la República, prescribe: “La administración pública constituye un servicio a la colectividad que se rige por los principios de eficacia, eficiencia, calidad, jerarquía, desconcentración, descentralización, coordinación, participación, planificación, transparencia y evaluación”;
+
+Que, el artículo 19 de la Convención sobre los Derechos del Niño, establece: “1. Los Estados Partes adoptarán todas las medidas legislativas, administrativas, sociales y educativas apropiadas para proteger al niño contra toda forma de perjuicio o abuso físico o mental, descuido o trato negligente, malos tratos o explotación, incluido el abuso sexual, mientras el niño se encuentre bajo la custodia de los padres, de un representante legal o de cualquier otra persona que lo tenga a su cargo. 2. Estas medidas de protección deberían comprender, según corresponda, procedimientos eficaces para el establecimiento de programas sociales con objeto de proporcionar la asistencia necesaria al niño y a quienes cuidan de él, así como para otras formas de prevención y para la identificación, notificación, remisión a una institución, investigación y observación ulterior de los casos antes descritos de malos tratos al niño y, según corresponda, la intervención judicial”;
+
+Que, el artículo 47 del Código Orgánico Administrativo - COA, señala: “Representación legal de las administraciones públicas. La máxima autoridad administrativa de la correspondiente entidad pública ejerce su representación para intervenir en todos los actos, contratos y relaciones jurídicas sujetas a su competencia. Esta autoridad no requiere delegación o autorización alguna de un órgano o entidad superior, salvo en los casos expresamente previstos en la ley”;
+
+Que, el artículo 69 del COA, preceptúa: “Delegación de competencias. Los órganos administrativos pueden delegar el ejercicio de sus competencias, incluida la de gestión, en: 1. Otros órganos o entidades de la misma administración pública, jerárquicamente dependientes. // 2. Otros órganos o entidades de otras administraciones. // 3. Esta delegación exige coordinación previa de los órganos o entidades afectados, su instrumentación y el cumplimiento de las demás exigencias del ordenamiento jurídico en caso de que existan. // 4. Los titulares de otros órganos dependientes para la firma de sus actos administrativos. // 5. Sujetos de derecho privado, conforme con la ley de la materia. // La delegación de gestión no supone cesión de la titularidad de la competencia”;
+
+Que, el artículo 70 del COA, determina: “Contenido de la delegación. - La delegación contendrá: // 1.
+
+La especificación del delegado. // 2. La especificación del órgano delegante y la atribución para delegar dicha competencia. // 3. Las competencias que son objeto de delegación o los actos que el delegado debe ejercer para el cumplimiento de las mismas. // 4. El plazo o condición, cuando sean necesarios. // 5. El acto del que conste la delegación expresará además lugar, fecha y número. // 6. Las decisiones que pueden adoptarse por delegación // La delegación de competencias y su revocación se publicarán por el órgano delegante, a través de los medios de difusión institucional”;
+
+Que, el artículo 71 del COA establece: “Efectos de la delegación.- Son efectos de la delegación: // 1. Las decisiones delegadas se consideran adoptadas por el delegante. // 2. La responsabilidad por las decisiones adoptadas por el delegado o el delegante, según corresponda”;
+
+Que, el artículo 182 de la Ley Orgánica de Educación Superior, dispone: “La Secretaría Nacional de Educación Superior, Ciencia, Tecnología e Innovación, es el órgano que tiene por objeto ejercer la rectoría de la política pública de educación superior y coordinar acciones entre la Función Ejecutiva y las instituciones del Sistema de Educación Superior (…)”;
+
+Que, el literal c) del artículo 11 de la Ley de Seguridad Pública y del Estado, determina: “(…) la prevención y la protección de la convivencia y seguridad ciudadanas, corresponden a todas las entidades del Estado y a los gobiernos autónomos descentralizados. En el ámbito de prevención para proteger la convivencia y seguridad, todas las entidades coordinarán con el ministerio rector de la seguridad ciudadana, protección interna y orden público (…)”;
+
+Que, el artículo 41 del Reglamento a la Ley de Seguridad Pública y del Estado, señala:
+
+“Responsabilidades en prevención. - Todas las entidades del Estado, en el ámbito de sus competencias, y los gobiernos autónomos descentralizados son responsables en la prevención para tiempos de crisis o grave conmoción social, como también en la prevención del delito y la criminalidad (…)”;
+
+Que, el artículo 17 del Estatuto del Régimen Jurídico y Administrativo de la Función Ejecutiva, dispone “De los Ministros.- Los ministros de Estado son competentes para el despacho de todos los asuntos inherentes a sus ministerios sin necesidad de autorización alguna del Presidente de la República, salvo los casos expresamente señalados en leyes especiales. (…)”;
+
+Que, el artículo innumerado agregado a continuación del artículo 17.2 del Estatuto del Régimen Jurídico y Administrativo de la Función Ejecutiva, señala “De las Secretarías.- Organismos públicos con facultades de rectoría, planificación, regulación, gestión y control sobre temas específicos de un sector de la Administración Pública. Estarán representadas por un secretario que tendrá rango de ministro de Estado”;
+
+Que, mediante Decreto Ejecutivo Nro. 304 de fecha 18 de junio de 2024, el Presidente Constitucional de la República, designó como Secretario de Educación Superior, Ciencia, Tecnología e Innovación, al señor César Augusto Vásquez Moncayo; designación ratificada a través del Decreto Ejecutivo Nro. 11 de 27 de mayo de 2025;
+
+Que, mediante Decreto Ejecutivo Nro. 21 de 05 de junio de 2025, el Presidente Constitucional de la República, dispuso la creación del Comité para la Prevención y Erradicación del Reclutamiento, Uso y Utilización de Niños, Niñas y Adolescentes, como una instancia de coordinación interinstitucional para formular, conocer, implementar y ejecutar políticas públicas, planes, programas, proyectos y estrategias para prevenir y erradicar el fenómeno del reclutamiento, uso y utilización de niños, niñas y adolescentes, por parte de grupos armados organizados, grupos terroristas, grupos de delincuencia organizada, organizaciones delictivas, y cualquier otro actor que comprometa su seguridad y desarrollo, con el objetivo de promover la protección integral, frente a situaciones de violencia;
+
+Que, mediante Resolución Nro. COPRUUNNA-2025-001 de 17 de junio de 2025, se expidió el “Reglamento de Funcionamiento del Comité para la Prevención y Erradicación del Reclutamiento, Uso y Utilización de Niños, Niñas y Adolescentes” cuyo artículo 5 establece la conformación de dicho cuerpo colegiado integrado; siendo una de ellas: “14. Entidad rectora de educación superior, ciencia, tecnología e innovación”;
+
+Que, el artículo 8 de la invocada Resolución, contempla: “El Comité, podrá conformar subcomités permanentes u ocasionales, que serán los encargados de llevar a cabo los temas que les sean designados para gestión, análisis u otros. // Los subcomités se constituirán a través de las resoluciones del Comité y serán integrados por servidores públicos de las instituciones que conforman el Comité y/o de otras entidades del sector público, previa su aceptación, que cuenten con experiencia en los temas según los objetivos y las materias que se les encargue. // Estarán presididos por el/ la funcionario/a delegado/a de la entidad que resuelva el Comité. Los subcomités permanentes y ocasionales deberán presentar los respectivos informes al Comité, dentro de los plazos que se les otorgue para el efecto y bajo la metodología que le sea dispuesta por el mismo Comité. // Para el correcto cumplimiento de las actividades encomendadas, los subcomités podrán solicitar, por intermedio de quien les presida, información a las instituciones miembros del Comité o a cualquier otra entidad del sector público.
+
+Quienes presidan los subcomités tendrán las atribuciones que el Comité les otorgue”;
+
+Que, en la Primera Sesión Ordinaria del Comité para la Prevención y Erradicación del Reclutamiento, Uso y Utilización de Niños, Niñas y Adolescentes, se resolvió conformar el “Subcomité Ocasional para la Planificación Técnica de la Implementación de la Estrategia para la Prevención y Erradicación del Reclutamiento, Uso y Utilización de Niños, Niñas y Adolescentes";
+
+Que, a través de la Resolución Nro. COPRUUNNA-2025-004 de 17 de junio de 2025, se dispuso en su artículo único: “Conformar el Subcomité Ocasional para la Planificación Técnica de la "Estrategia para la Prevención y Erradicación del Reclutamiento, Uso y Utilización de Niños, Niñas y Adolescentes". El Subcomité será responsable de elaborar los documentos técnicos que resulten necesarios para viabilizar y operativizar la implementación de la referida Estrategia. // La instancia ocasional será presidida por la o el delegado de la Vicepresidencia de la República, y estará conformada por la o el delegado designado por cada una de las entidades que conforman el Comité. Los delegados deberán contar con experiencia en los temas según los objetivos y las materias encargadas al Subcomité”;
+
+Que, la máxima Autoridad de esta Secretaría de Estado, a través del Acuerdo Nro. SENESCYT-SENESCYT-2025-0044-AC de 10 de julio de 2025, delegó al Subsecretario/a de Instituciones de Educación Superior para que actúe como Representante ante el “Comité para la Prevención y Erradicación del Reclutamiento, Uso y Utilización de Niñas, Niños y Adolescentes (COPRUUNNA)” y al Director/a de Gestión Académica de Tercer y Cuarto Nivel para que actúe en el “Subcomité Ocasional para la Planificación Técnica de la “Estrategia para la Prevención y Erradicación del Reclutamiento, Uso y Utilización de Niños, Niñas y Adolescentes”;
+
+Que, con oficio Nro. MDI-DMI-2025-1933-OF de 28 de julio de 2025, el Ministro del Interior convocó a los miembros del Comité para la Prevención y Erradicación del Reclutamiento, Uso y Utilización de Niños, Niñas y Adolescentes a la Segunda Sesión Ordinaria de dicho cuerpo colegiado;
+
+Que, por medio de sumilla inserta en el referido documento la Subsecretaria General de Educación Superior, Ciencia, Tecnología e Innovación dispuso a la Coordinación General de Asesoría Jurídica cambiar la delegación del Subcomité;
+
+Que, con memorando No. SENESCYT-CGAJ-2025-0518-MI de 31 de julio de 2025, la Coordinación General de Asesoría Jurídica, remitió a la máxima Autoridad de esta Secretaría de Estado, el Informe Jurídico Nro. SENESCYT-CGAJ-2025-013-IJ de 31 de julio de 2025, para la reforma al artículo 2 del Acuerdo Nro. SENESCYT-SENESCYT-2025-0044-AC de 10 de julio de 2025 a fin conferir la Delegación a favor del/la Subsecretario/a de Fortalecimiento del Talento Humano para el “Subcomité Ocasional para la Planificación Técnica de la “Estrategia para la Prevención y Erradicación del Reclutamiento, Uso y Utilización de Niños, Niñas y Adolescentes”;
+
+Que, mediante sumilla inserta en la hoja de ruta del referido documento, la máxima Autoridad dispuso a la Coordinación General de Asesoría Jurídica: "(...) autorizado proceder con la elaboración del instrumento legal (...)";
+
+Que, con memorando Nro. SENESCYT-CGAJ-2025-0519-MI, del 31 de julio de 2025, la Coordinación General de Asesoría Jurídica emitió aval jurídico favorable para que la máxima autoridad institucional emita el presente acuerdo por encontrarse conforme la normativa vigente;
+
+En ejercicio de las atribuciones que le confieren el numeral 1 del artículo 154 de la Constitución de la República del Ecuador, artículos 69, 70 y 71 del Código Orgánico Administrativo; y artículo 17 del Estatuto del Régimen Jurídico y Administrativo de la Función Ejecutiva,
+
+ACUERDA:
