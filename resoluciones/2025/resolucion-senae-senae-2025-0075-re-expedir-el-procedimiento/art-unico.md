@@ -1,0 +1,3 @@
+Artículo Único.- Expedir el procedimiento documentado denominado:
+
+SENAE-ISEE-3-2-030-V1 INSTRUCTIVO DE SISTEMAS PARA EL REGISTRO DE LA ADMINISTRACIÓN DE USUARIOS DE ZEDE Y ZONA FRANCA.
