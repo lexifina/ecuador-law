@@ -1,0 +1,1 @@
+Primera.- Lo establecido en el artículo 39.2 y 39.2.1 de la Ley de Régimen Tributario Interno, incorporado en virtud del presente cuerpo normativo, será aplicable a partir del primer día del mes siguiente a la publicación de la presente Ley en el Registro Oficial.

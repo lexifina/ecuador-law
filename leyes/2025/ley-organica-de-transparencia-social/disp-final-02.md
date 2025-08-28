@@ -1,0 +1,1 @@
+Segunda.- Los dividendos percibidos por personas naturales residentes en el Ecuador, entre el 1 de enero de 2025 y el día anterior a la fecha de aplicación de lo previsto en el artículo 39.2 de la Ley de Régimen Tributario Interno, se consolidarán con la renta global y serán sometidos a imposición de conformidad con la tabla progresiva correspondiente.
