@@ -1,0 +1,1 @@
+Octava.- El plazo establecido en la Disposición Transitoria Quinta de la Ley Orgánica para el Fortalecimiento de Áreas Protegidas, será de noventa (90) días. Una vez cumplido el plazo se entenderán extintas todas las obligaciones y la empresa en liquidación quedará facultada a dar de baja de sus registros contables las cuentas por pagar.
