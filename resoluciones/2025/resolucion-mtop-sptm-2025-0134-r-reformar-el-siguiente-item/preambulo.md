@@ -1,0 +1,41 @@
+SUBSECRETARÍA DE PUERTOS Y TRANSPORTE MARÍTIMO Y FLUVIAL
+
+Considerando:
+
+Que, el segundo inciso del artículo 314 de la Constitución de la República determina que: “El Estado garantizará que los servicios públicos y su provisión respondan a los principios de obligatoriedad, generalidad, uniformidad, eficiencia, responsabilidad, universalidad, accesibilidad, regularidad, continuidad y calidad. El Estado dispondrá que los precios y tarifas de los servicios públicos sean equitativos, y establecerá su control y regulación”;
+
+Que, el artículo 1 de la Ley de Régimen Administrativo de Terminales Petroleros publicada en el Registro Oficial 288 de 04 de marzo de 1977, establece que los Terminales Petroleros serán considerados como puertos especiales y contarán para el cumplimiento de sus funciones como Superintendencias organizadas, entidades portuarias de derecho público con personería jurídica, patrimonio y fondos propios y sujetos a la Ley General de Puertos, Ley de Régimen Administrativo Portuario Nacional, en lo que no se opongan a la presente Ley, y al reglamento expedido por la Dirección de la Marina Mercante y del Litoral;
+
+Que, el artículo 3 de la Ley ibídem, prescribe que son fines específicos de los Terminales Petroleros dentro de su respectiva jurisdicción, planear, construir, mejorar, financiar, administrar, operar, mantener y controlar las instalaciones y equipos a su cargo, sujetos en cada caso a las limitaciones de las Leyes respectivas;
+
+Que, el artículo 11 de la mencionada Ley ibídem, establece; “Son funciones y atribuciones de las Superintendencias de los Terminales Petroleros las siguientes: (...) d) Aplicar las Leyes y reglamentos referentes a los Terminales Petroleros.”;
+
+Que, el artículo 4 de la Ley General de Puertos, estipula que el Consejo Nacional de la Marina Mercante y Puertos ahora Subsecretaría de Puertos y Transporte Marítimo y Fluvial es el más alto Organismo de asesoramiento del Gobierno en materia naviera y portuaria y le corresponde, y como una de sus atribuciones tiene la de: “Aprobar el Reglamento Tarifario de las entidades portuarias y los cambios o modificaciones que se pusieren a su consideración.”;
+
+Que, mediante Acuerdo Ministerial No. 040 de 16 de mayo de 2013, publicada en el Registro Oficial No. 8 del 05 de junio del 2013 el Ministerio de Transporte y Obras Públicas asume la gestión de las competencias, atribuciones y delegaciones relacionada directamente con el manejo de los Terminales Petroleros, a través de las Superintendencias de Balao, La Libertad y el Salitral;
+
+Que, mediante artículo 1 del Decreto Ejecutivo 723 de 09 de julio de 2015, publicado en el Registro Oficial No. 561 del 07 de agosto de 2015, se establece que “El Ministerio de Transporte y Obras Públicas, a través de la Subsecretaría de Puertos y Transporte Marítimo y Fluvial, tendrá a su cargo la rectoría, planificación, regulación y control técnico del sistema de transporte marítimo, fluvial y de puertos”; y en el numeral 1 del artículo 2, la Subsecretaría de Puertos y Transporte Marítimo y Fluvial, tiene entre sus competencias, atribuciones y delegaciones, las establecidas en la Ley General de Puertos y la Ley de Régimen Administrativo de los Terminales Petroleros; y, en el numeral 9 “Aprobar y controlar la aplicación del reglamento tarifario de los puertos públicos y privados en el ámbito de su competencia.”; y, en el numeral 13 del artículo 2, dispone que el Ministerio de Transporte y Obras Públicas, a través de la Subsecretaría de Puertos y Transporte Marítimo y Fluvial, en su calidad de Autoridad Portuaria Nacional y del Transporte Acuático, tiene entre sus atribuciones las relacionadas con:
+
+“La gestión de las competencias, atribuciones y delegaciones, relacionadas directamente con el manejo de los Terminales Petroleros.”;
+
+Que, mediante Acuerdo Ministerial Nro. 006-2019 del 01 de marzo del 2019, se emite la Reforma al Estatuto Orgánico por Procesos del Ministerio de Transporte y Obras Públicas, que incorpora a las Superintendencias de los Terminales Petroleros de La Libertad, Balao y El Salitral, en calidad de procesos desconcentrados de la institución;
+
+Que, con Acuerdo Ministerial 204, publicado en el Registro Oficial 548 del 21 de julio de 2015, el Ministerio de Finanzas expide la “Normativa del Procedimiento para la aprobación de tasas por venta de bienes, prestación de servicios públicos, cobro con facturación electrónica y su registro”, en su artículo 1 señala.- Para el caso en que las instituciones que conforman el Presupuesto General del Estado requieran la creación o modificación de tasas, por la venta de bienes y prestación de servicios que brinden, conforme la facultad prevista en el Código Orgánico de Planificación y Finanzas Públicas y su Reglamento General, deberán remitir al Ministerio de Finanzas el respectivo proyecto de acto administrativo (Acuerdo, Resolución, etc.) así como, el correspondiente informe técnico que deberá contener: análisis de costos, demanda de servicios, políticas públicas, comparación con estándares internacionales, e impactos presupuestarios, ente otros, del cual se desprenda la necesidad de la creación o modificación de la tasa.; y, Art. 2.- El Ministerio de Finanzas, sobre la base de la citada información, procederá al análisis técnico -legal del proyecto de reforma legal que establece y/o modifica las tasas expidiendo para el efecto el correspondiente dictamen; del 3 de febrero de 2011, la Dirección Nacional de los Espacios Acuáticos acordó aprobar la actualización de las tarifas de los niveles tarifarios de tráfico de cabotaje de la Superintendencia del Terminal Petrolero de Balao;
+
+Que, mediante Resolución No. 037/11 de 18 de noviembre de 2011, publicada en Registro Oficial No. 630 del 31 de enero de 2012, el Consejo Nacional de la Marina Mercante y Puertos resolvió aprobar los niveles tarifarios de la Superintendencia del Terminal Petrolero de Balao para tráfico Internacional;
+
+Que, con Resolución No. 036/11, del 18 de noviembre del 2011, publicada en el Registro Oficial Nro. 636 del 08 de febrero de 2012, el Consejo Nacional de la Marina Mercante y Puertos aprobó la “Normativa y Estructura Tarifaria para Tráfico Internacional y Tráfico de Cabotaje para las Superintendencias de los Terminales Petroleros de Balao, La Libertad y El Salitral” y sus reformas;
+
+Que, en la norma ibidem se establece que: “4. Los niveles tarifarios de tráfico internacional y tráfico de cabotaje serán reajustados anualmente de acuerdo al valor total del índice de la inflación señalada por el Instituto Nacional de Estadística y Censos (INEC) para el año inmediato anterior”;
+
+Que, en el Reglamento de operaciones, seguridad, protección y control de contaminación para el Terminal Petrolero de Balao aplicable al tráfico Internacional y de Cabotaje, publicado en el Registro Oficial Suplemento No. 431 de fecha 20 de abril de 2011, se indica: “Toda nave que realice operaciones de bunkereo o alije, deberá utilizar obligatoriamente los cercos flotantes o una embarcación dotada con equipos de control de contaminación proporcionada por SUINBA, como medida preventiva a la contaminación (...)”
+
+Que, mediante Memorando Nro. MTOP-SUINBA-SUP-2025-0483-M del 28 de julio de 2025, el Superintendente del Terminal Petrolero de Balao remite los informes técnicos y económico a fin de recomendar el incremento de las tarifas por prestación de servicios de cercos flotantes tanto para tráfico internacional y de cabotaje en la Superintendencia del Terminal Petrolero de Balao (SUINBA);
+
+Que, con Oficio Nro. MTOP-SPTM-25-793-OF del 28 de julio de 2025, se solicitó al Ministerio de Economía y Finanzas la emisión del dictamen favorable necesario para reformar los niveles tarifarios para el Tráfico Internacional y de Cabotaje en la Superintendencia del Terminal Petrolero de Balao (SUINBA);
+
+Que, mediante Oficio Nro. MEF-VGF-2025-0561-O del 2 de septiembre de 2025, el señor viceministro de Finanzas del Ministerio de Economía y Finanzas emite dictamen favorable para el proyecto de resolución que reformará los niveles tarifarios para el tráfico internacional y de cabotaje en la Superintendencia del Terminal Petrolero de Balao (SUINBA).
+
+En uso de la facultad contemplada en el Decreto Ejecutivo No. 723, de fecha 09 de julio del 2015,
+
+RESUELVE:
