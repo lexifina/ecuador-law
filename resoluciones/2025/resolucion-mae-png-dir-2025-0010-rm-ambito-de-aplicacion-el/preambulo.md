@@ -1,0 +1,51 @@
+Director del Parque Nacional Galápagos
+
+Considerando:
+
+Que, el artículo 76, numeral 7, literal l), de la Constitución de la República, determina, “… En todo proceso en el que se determinen derechos y obligaciones de cualquier orden, se asegurará el derecho al debido proceso que incluirá las siguientes garantías básicas: (…) l) “…Las resoluciones de los poderes públicos deberán ser motivadas. No habrá motivación si en la resolución no se enuncian las normas o principios jurídicos en que se funda y no se explica la pertinencia de su aplicación a los antecedentes de hecho. Los actos administrativos, resoluciones o fallos que no se encuentren debidamente motivados se consideraran nulos. Las servidoras o servidores responsables serán sancionados…”.
+
+Que, el artículo 85 de la Constitución de la República del Ecuador define a las políticas públicas como garantías constitucionales de los derechos, y por tanto es necesario establecer los roles que ejercen los distintos actores públicos, sociales y ciudadano en el ámbito del proceso de formulación, ejecución, evaluación y control.
+
+Que, el artículo 212 de la mismas Carta del Estado, determina las funciones principales de la Contraloría General del Estado, entre las más principales: 2. “…Determinar responsabilidades administrativas, civiles culposas e indicios, relacionados con los aspectos y gestiones sujetas a su control, sin perjuicio de las funciones que en esta materia sean propias de la Fiscalía General del Estado…”.
+
+Que, el artículo 226 de la Constitución de la República del Ecuador dispone que las instituciones del Estado, sus organismos, dependencias las servidoras o servidores públicos y las personas que actúen en virtud de una potestad estatal ejercerán solamente las competencias y facultades que les sean atribuidas en la Constitución y la Ley, tendrá el deber de coordinar acciones para el cumplimiento de sus fines y hacer efectivo el goce y el ejercicio de los derechos reconocidos en la Constitución;
+
+Que, el artículo 227 de la Constitución de la República del Ecuador, establece que la administración pública constituye un servicio a la colectividad que se rige por los principios de eficacia, eficiencia, calidad, jerarquía, desconcentración, descentralización, coordinación, participación, planificación, transparencia y evaluación.
+
+Que, el artículo 229 de la Constitución de la República del Ecuador define que "Serán servidoras o servidores públicos todas las personas que en cualquier forma o a cualquier título trabajen, presten servicios o ejerzan un cargo, función o dignidad dentro del sector público (...) "
+
+Que, el primer inciso del artículo 233 de la Constitución de la República del Ecuador dispone que: "Ninguna servidora ni servidor público estará exento de responsabilidades por los actos realizados en el ejercicio de sus funciones, o por sus omisiones, y serán responsables administrativa, civil y penalmente por el manejo y administración de fondos, bienes o recursos públicos";
+
+Que, el artículo 242 de la Constitución de la República del Ecuador, instituye a la provincia de Galápagos como Régimen Especial por razones de conservación medio ambiental: en tanto que el artículo 258 ibídem determina que su planificación y desarrollo se organizará en función de un estricto apego a los principios de conservación del patrimonio natural del Estado y del buen vivir, de conformidad con lo que la Ley determine, por lo que para su protección se limitan los derechos de migración interna, trabajo o cualquier otra actividad pública o privada que pueda afectar el ambiente;
+
+Que, el artículo 314 de la Constitución de la República del Ecuador, en el segundo inciso determina, “…El Estado garantizará que los servicios públicos y su provisión respondan a los principios de obligatoriedad, generalidad, uniformidad, eficiencia, responsabilidad, universalidad, accesibilidad, regularidad, continuidad y calidad…”;
+
+Que, la Ley Orgánica del Servicio Público en su artículo 22 literal e) establece que uno de los deberes de los servidores públicos es: “Velar por la economía y recursos del Estado y por la conservación de los documentos, útiles, equipos, muebles y bienes en general confiados a su guarda, administración o utilización de conformidad con la ley y las normas secundarias”.
+
+Que, la ley Orgánica de la Contraloría General del Estado, publicada en el suplemento del Registro Oficial Nro. 595 del 12 de junio del 2002, establece en su artículo 9 el control interno que constituye un proceso aplicado por la máxima autoridad, la dirección y el personal de cada institución, que proporciona seguridad razonable de que se protegen los recursos públicos y se alcancen los objetivos institucionales.
+
+Que, el literal e) del artículo 77 de la Ley Orgánica de la Contraloría General del Estado señala que “(…) las máximas autoridades de las instituciones del Estado son responsables de los actos, contratos o resoluciones emanados de su autoridad. Además, se establecen las siguientes atribuciones y obligaciones específicas; (…) e) Dictar los correspondientes reglamentos y demás normas secundarias necesarias para el eficiente, efectivo y económico funcionamiento de sus instituciones (…)”
+
+Que, el artículo 16 de la Ley Orgánica de Régimen Especial de la Provincia de Galápagos, publicada en el Galápagos. El Parque Nacional Galápagos y la Reserva Marina de Galápagos forman parte del Sistema Nacional de Áreas Protegidas (SNAP). El régimen jurídico administrativo de estas áreas protegidas es especial y se sujetará a lo previsto en la Constitución, la presente Ley y normas vigentes sobre la materia.”;
+
+Que, la Ley Orgánica de Régimen Especial de la Provincia de Galápagos (LOREG) señala en su artículo 20 que la Autoridad Ambiental Nacional contará con una unidad administrativa desconcentrada a cargo de las Áreas Naturales Protegidas de la Provincia de Galápagos, en cuyas zonas ejercerá jurisdicción y competencia sobre el uso, manejo, y aprovechamiento de los recursos naturales y las actividades que en dichas áreas se realicen de conformidad con el Sistema Nacional de áreas Protegidas y y el artículo 21 de la Ley Orgánica de Régimen Especial de la Provincia de Galápagos prescribe entre las atribuciones de la Dirección del Parque Nacional Galápagos, la de administrar y controlar el Parque Nacional Galápagos y la Reserva Marina de Galápagos, dentro del ámbito de su competencia;
+
+Que, el artículo 19 del Reglamento de la LOREG dispone que la Dirección del Parque Nacional Galápagos, con sede en el cantón Santa Cruz, es la unidad administrativa desconcentrada de la Autoridad Ambiental Nacional, a cuyo cargo estará la administración de las áreas naturales protegidas de la provincia de Galápagos, en cuyas zonas ejercerá jurisdicción y competencia sobre el uso, manejo y aprovechamiento de los recursos naturales y las actividades que en dichas áreas se realicen conforme lo dispuesto en la Ley Orgánica de Régimen Especial de la Provincia de Galápagos y demás legislación vigente;
+
+Que, con Resolución 46 emitida por la DPNG y publicada en el Registro Oficial Edición Especial 349 de 16 de octubre del 2012, se expide el Estatuto Orgánico de Gestión Organizacional por Procesos de la Dirección del Parque Nacional Galápagos, y en el artículo 9 numeral 1.2.1 se señala las atribuciones y responsabilidades del Director del Parque Nacional Galápagos, constando entre otras las siguientes (…) t) Aprobar manuales, procedimientos e instructivos (…)”;
+
+Que, el Ministerio de Relaciones Laborales mediante Acuerdo Ministerial No. MRL-2014-0165, publicado en el Segundo Suplemento del Registro Oficial 326 de 04 de septiembre de 2014, emitió la Norma Técnica para el pago de viáticos, subsistencias, movilizaciones y alimentación, dentro del país para las y los servidores y las y los obreros en las instituciones del Estado, en su Disposición General Segunda establece que las instituciones comprendidas en el artículo 3 de la Ley Orgánica del Servicio Público, en razón de las particularidades propias de la respectiva institución, podrán elaborar sus propios reglamentos para la aplicación de lo establecido en este cuerpo normativo. El reglamento interno de viáticos no podrá establecer de forma alguna, otro valor, ni fórmula de cálculo o modo de pago que no se ajusten a lo dispuesto en la presente norma técnica, ni podrá contradecirla";
+
+Que, con Memorando Nro. MAATE-PNG/DIR-2023-0291-M suscrito por el señor Director de la DPNG, informa que mediante Oficio 0960-DPG-2023, con fecha 08 agosto 2023, la Contraloría General del Estado remite el Informe Aprobado DPG-0009-2023 el 2 de agosto del 2023, correspondiente al examen especial al pago de viáticos, alimentación, movilización y pasajes en las comisiones de servicios institucionales en la Dirección del Parque Nacional Galápagos, por el periodo comprendido entre el 1 de enero de 2018 y el 31 de diciembre 2022,
+
+Que, con memorando Nro. MAATE-DPNG/DAF/-2023-0636-M, de noviembre 21 de 2023 la Directora Administrativa Financiera realiza la insistencia en la presentación inmediata de los justificativos para la elaboración del Reglamento Interno de Viáticos a los directores de Ecosistemas y Uso Público.
+
+Que, con memorando Nro. MAATE-DPNG/DAF/-2025-0209-M, de junio 2 de 2025, la directora Administrativa Financiera solicitó la actualización del informe y su legalización con todos los involucrados hasta el día jueves 05 de junio de 2025, con la finalidad de contar con los insumos para el informe final y reglamento;
+
+Que, con memorando Nro. MAATE-DPNG/DE-2025-0428-M de junio 9 de 2025, se informa que se remite el informe técnico suscrito por los En ejercicio de las atribuciones concedidas por el artículo 21 numerales 2 y 14 de la Ley Orgánica de Régimen Especial para la Provincia de Galápagos en armonía con el Acuerdo Ministerial No. MRL-2014-0165, publicado en el Segundo Suplemento del Registro Oficial 326 de 04 de septiembre de 2014 y literal t) del numeral 1.2.1 del artículo 9 del Estatuto Orgánico de Gestión Organizacional por Procesos del Parque Nacional Galápagos y artículo 226 de la Constitución de la República del Ecuador
+
+RESUELVE:
+
+EXPEDIR EL REGLAMENTO INTERNO DE VIÁTICOS DE LA DIRECCIÓN DEL PARQUE NACIONAL GALÁPAGOS
+
+CAPITULO I
