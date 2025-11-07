@@ -1,0 +1,3 @@
+Artículo Único.- Expedir el procedimiento documentado denominado:
+
+SENAE-MEE-2-2-048-V2 “MANUAL ESPECÍFICO PARA EL PROCESO DE IMPORTACIÓN A CONSUMO DE DONACIONES PROVENIENTES DEL EXTERIOR”.
