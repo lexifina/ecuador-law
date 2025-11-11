@@ -1,0 +1,1 @@
+Art. 15.- Modificación al plan anual de control. - La Dirección Nacional de Auditoría Interna Institucional podrá solicitar por escrito, a través de su Director/a, la modificación del Plan Anual de Control, adjuntando los justificativos correspondientes, al Contralor/a General del Estado o su delegado/a, para su aprobación.
