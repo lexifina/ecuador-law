@@ -1,0 +1,27 @@
+EL CONCEJO DEL GOBIERNO AUTONOMO DESCENTRALIZADO MUNICIPAL DEL CANTON MANTA
+
+Considerando:
+
+Que, el artículo 21 de la Constitución de la República del Ecuador, establece que las personas tienen derecho a construir y mantener su propia identidad cultural, a decidir sobre su pertenencia a una o varias comunidades culturales y a expresar dichas elecciones; a la libertad estética; a conocer la memoria histórica de sus culturas y a acceder a su patrimonio cultural; a difundir sus propias expresiones culturales y tener acceso a expresiones culturales diversas;
+
+Que, el artículo 23 de la Constitución de la República del Ecuador, determina que las personas tienen derecho a acceder y participar del espacio público como ámbito de deliberación, intercambio cultural, cohesión social y promoción de la igualdad en la diversidad. El derecho a difundir en el espacio público las propias expresiones culturales se ejercerá sin más limitaciones que las que establezca la ley, con sujeción a los principios constitucionales;
+
+Que, el artículo 31 de la Constitución de la República del Ecuador, prescribe que, las personas tienen derecho al disfrute pleno de la ciudad y de sus espacios públicos, bajo los principios de sustentabilidad, justicia social, respeto a las diferentes culturas urbanas y equilibrio entre lo urbano y lo rural. El ejercicio del derecho a la ciudad se basa en la gestión democrática de ésta, en la función social y ambiental de la propiedad y de la ciudad, y en el ejercicio pleno de la ciudadanía;
+
+Que, el artículo 226 de la Constitución de la República del Ecuador, señala que las instituciones del Estado, sus organismos, dependencias, las servidoras o servidores públicos y las personas que actúen en virtud de una potestad estatal ejercerán solamente las competencias y facultades que les sean atribuidas en la Constitución y la ley. Tendrán el deber de coordinar acciones para el cumplimiento de sus fines y hacer efectivo el goce y ejercicio de los derechos reconocidos en la Constitución;
+
+Que, la Constitución de la República del Ecuador en el artículo 238 establece, que los gobiernos autónomos descentralizados gozarán de autonomía política, administrativa y financiera, y se regirán por los principios de solidaridad, subsidiaridad, equidad interterritorial, integración y participación ciudadana;
+
+Que, el artículo 240 de la Constitución de la República del Ecuador, señala que los gobiernos autónomos descentralizados cantonales tendrán facultades legislativas en el ámbito de sus competencias y jurisdicciones territoriales;
+
+Que, según lo previsto en el artículo 5 del Código Orgánico de Organización Territorial, Autonomía y Descentralización (COOTAD), la autonomía política, administrativa y financiera de los gobiernos autónomos descentralizados y regímenes especiales prevista en la Constitución comprende el derecho y la capacidad efectiva de estos niveles de gobierno para regirse mediante normas y órganos de gobierno propios; la autonomía política se expresa, entre otras cosas, en el pleno ejercicio de las facultades normativas y ejecutivas sobre las competencias de responsabilidad de los gobiernos autónomos descentralizados; la autonomía administrativa consiste en el pleno ejercicio de la facultad de organización, entre otras; y, la autonomía   financiera, presupone, entre otras capacidades, la de administrar sus propios recursos de conformidad con la Constitución y la ley;
+
+Que, el artículo 7 del COOTAD, reconoce al Concejo Municipal, la capacidad para dictar normas de carácter general a través de ordenanzas, acuerdos y resoluciones, aplicables dentro de su circunscripción territorial;
+
+Que, el literal a) del artículo 57, del COOTAD establece las atribuciones del Concejo Municipal, por lo tanto, al concejo municipal le corresponde: a) El ejercicio de la facultad normativa en las materias de competencia del gobierno autónomo descentralizado municipal, mediante la expedición de ordenanzas cantonales, acuerdos y resoluciones;
+
+Que, el artículo 57 literales r) y a) del COOTAD, otorgan al Concejo Municipal la facultad de Conformar las comisiones permanentes, especiales y técnicas que sean necesarias, respetando la proporcionalidad de la representación política y poblacional urbana y rural existente en su seno, y aprobar la conformación de comisiones ocasionales sugeridas por el alcalde o alcaldesa; y, emitir políticas que contribuyan al desarrollo de las culturas de su jurisdicción, de acuerdo con las leyes sobre la materia;
+
+Que, todos los principios y los derechos son inalienables, irrenunciables, indivisibles, interdependientes y de igual jerarquía, siendo que todas las personas tienen derecho a construir y mantener su propia identidad cultura, a la libertad estética, a conocer la memoria histórica de sus culturas y acceder a su patrimonio cultural, a difundir sus propias expresiones culturales, a tener acceso a expresiones culturales diversas, y desarrollar su capacidad creativa y al ejercicio digno y sostenido de las actividades culturales y artísticas; y En ejercicio de sus facultades constitucionales y legales, EXPIDE la siguiente:
+
+“PROYECTO NORMATIVO DE REFORMA AL CÓDIGO LEGAL MUNICIPAL DEL CANTÓN MANTA, LIBRO 2 TERRITORIAL, TÍTULO I, DE LA PLANIFICACIÓN, GESTIÓN Y CONTROL DEL TERRITORIO, CAPÍTULO V “DEL PROCEDIMIENTO PARA LA NOMINACIÓN Y NOMENCLATURA DE LAS VÍAS URBANAS, RURALES, ESPACIOS PÚBLICOS Y EQUIPAMIENTOS URBANÍSTICOS DEL CANTÓN MANTA”.
