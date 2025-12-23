@@ -1,0 +1,1 @@
+Art. 1607.2.- Sujeto activo. - El sujeto activo de la Tasa Servicio de Aseo en Eventos Públicos u Otros, es el Gobierno Autónomo Descentralizado del Distrito Metropolitano de Quito, a través de la Empresa Pública Metropolitana de Aseo de Quito (EMASEO EP).
