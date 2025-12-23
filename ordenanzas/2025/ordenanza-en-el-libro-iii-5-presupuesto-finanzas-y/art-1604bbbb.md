@@ -1,0 +1,1 @@
+Art. 1604.4 .- Base imponible. - La TGIRS-NP se determina en función del servicio prestado por el Sistema de Gestión Integral de Residuos Sólidos No Peligrosos, conforme a los parámetros definidos en esta Sección.
