@@ -1,0 +1,3 @@
+Art. 1606.3.- De la administración de flujos en modelos asociativos.-. Los ingresos presentes y futuros provenientes de la TGIRS-NP podrán ser comprometidos, transferidos o aportados, total o parcialmente para modelos asociativos establecidos en la ley, a fideicomisos mercantiles de administración, garantía y/o fuente de pago, constituidos conforme a la normativa vigente, exclusivamente para financiar, respaldar o ejecutar proyectos, infraestructura, operaciones o modelos de gestión directamente relacionados con la prestación del servicio de Gestión Integral de Residuos Sólidos No Peligrosos del Distrito Metropolitano de Quito.
+
+En ningún caso los recursos podrán destinarse a finalidades ajenas al servicio que constituye el hecho generador de la tasa.
