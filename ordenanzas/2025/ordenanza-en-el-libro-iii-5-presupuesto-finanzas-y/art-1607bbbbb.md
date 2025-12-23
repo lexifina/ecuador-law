@@ -1,0 +1,1 @@
+Art. 1607.5.- Exigibilidad. - El sujeto activo emitirá la liquidación de obligaciones tributarias por la prestación del Servicio de Aseo en Eventos Públicos u Otros, siendo exigible a partir del día siguiente al vencimiento que conste en dicho documento.
