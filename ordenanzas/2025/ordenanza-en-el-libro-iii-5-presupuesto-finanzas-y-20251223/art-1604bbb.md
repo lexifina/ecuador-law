@@ -1,0 +1,1 @@
+Art. 1604.3 .- Sujetos pasivos.- Son sujetos pasivos de la TGIRS-NP todas las personas naturales o jurídicas, públicas o privadas, usuarias del servicio de Gestión Integral de Residuos Sólidos No Peligrosos, dentro de la circunscripción territorial del Distrito Metropolitano de Quito.

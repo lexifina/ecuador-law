@@ -1,0 +1,1 @@
+Art. 1604.5.- Del pago y exigibilidad. - La tasa se emitirá de manera mensual y por concepto del Servicio de Gestión Integral de Residuos Sólidos No Peligrosos, siendo exigible a partir del día siguiente al vencimiento que conste en el documento de cobro de obligaciones tributarias.
