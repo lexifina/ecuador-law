@@ -1,0 +1,1 @@
+Artículo 3.- “Principio de eficacia. Las actuaciones administrativas se realizan en función del cumplimiento de los fines previstos para cada órgano o entidad pública, en el ámbito de sus competencias.”
