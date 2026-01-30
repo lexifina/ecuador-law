@@ -1,0 +1,3 @@
+Artículo Único. – A continuación del Capítulo LXV “De las personas jurídicas no financieras que, como parte del giro de su negocio, realicen ventas a plazo o realicen operaciones de crédito”, Título II “Sistema Financiero Nacional”, Libro I “Sistema Monetario y Financiero” de la Codificación de Resoluciones Monetarias, Financieras, de Valores y Seguros, agréguese el siguiente capítulo:
+
+“CAPÍTULO LXVI: NORMA PARA EL ESTABLECIMIENTO DE LAS MEDIDAS MÍNIMAS DE SEGURIDAD, SEAN FÍSICAS O NO, PARA LA OPERACIÓN Y FUNCIONAMIENTO DE LAS OFICINAS, PUNTOS DE ATENCIÓN Y CUALQUIER OTRO DE LAS ENTIDADES DEL SISTEMA FINANCIERO NACIONAL”
