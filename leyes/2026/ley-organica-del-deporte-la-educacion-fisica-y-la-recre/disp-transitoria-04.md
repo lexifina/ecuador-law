@@ -1,0 +1,1 @@
+CUARTA. - Mientras no se promulgue el Reglamento a la presente ley, continuarán en vigor todas las disposiciones reglamentarias vigentes que sean compatibles con lo previsto en ella. Página 155 de 159
