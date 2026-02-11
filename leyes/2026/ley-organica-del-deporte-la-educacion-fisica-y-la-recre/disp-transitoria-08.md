@@ -1,0 +1,1 @@
+OCTAVA. - Todas las organizaciones deportivas que conformen el sistema deportivo nacional deberán realizar obligatoriamente una reforma a su estatuto para adecuarlo a la Legislación del Deporte vigente, en un plazo máximo de hasta 180 días contados desde la expedición del Reglamento pertinente.
