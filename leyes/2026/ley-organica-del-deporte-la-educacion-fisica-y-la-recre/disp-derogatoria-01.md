@@ -1,0 +1,1 @@
+ÚNICA. - Deróguese la Ley del Deporte, Educación Física y Recreación, publicada en el Registro Oficial No. 255 del 11 de agosto de 2010, el reglamento sustitutivo de su reglamento general y todas las normas que se opongan a la presente ley.
