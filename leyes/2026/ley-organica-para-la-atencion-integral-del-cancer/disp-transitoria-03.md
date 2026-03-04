@@ -1,0 +1,1 @@
+Tercera. - La autoridad sanitaria nacional continuará implementando y ejecutando lo dispuesto en el Reglamento a la Ley para la Prevención y Control del Cáncer Cérvico Uterino hasta la publicación en el Registro Oficial del Reglamento de aplicación de la presente ley.
