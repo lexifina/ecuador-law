@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. - El presente Reglamento tiene por objeto normar el ejercicio de la capacidad asociativa y de contratación de la Empresa Nacional Minera (“ENAMI EP),”, para el cumplimiento de sus fines, objetivos empresariales y gestión del sector estratégico minero para su aprovechamiento, en todas sus fases.
