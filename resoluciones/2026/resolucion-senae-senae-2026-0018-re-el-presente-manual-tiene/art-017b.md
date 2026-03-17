@@ -1,0 +1,3 @@
+Artículo 17.- Novedades en el acto de aforo.- En el caso de detectarse novedades en el acto de aforo, sean estas de propiedad intelectual, sobrantes de mercancías u obtención de documentos de control previo, se suspenderán los tiempos establecidos para la ejecución del proceso de duda razonable. Para el efecto, dichas novedades deberán ser registradas en el sistema informático aduanero.
+
+Una vez resueltas las novedades identificadas en el acto de aforo, el servidor aduanero competente procederá con la emisión del Informe Preliminar de Resultados o Informe de Resultados Definitivo, según corresponda, a fin de culminar con el proceso de duda razonable iniciado.
