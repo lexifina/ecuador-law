@@ -1,0 +1,1 @@
+QUINTA. - El Consejo de Aseguramiento de la Calidad de la Educación Superior en el término de ciento ochenta (180) días contados a partir de la publicación de la presente Ley en el Registro Oficial, incluirá en los modelos de evaluación externa con fines de acreditación, un indicador específico referente a la formación dual.
