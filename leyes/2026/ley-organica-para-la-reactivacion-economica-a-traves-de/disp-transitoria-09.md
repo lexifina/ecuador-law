@@ -1,0 +1,1 @@
+NOVENA. - La Junta de Política y Regulación Financiera y Monetaria en el término de noventa (90) días contados a partir de la publicación de la presente Ley en el Registro Oficial, emitirá la normativa para la aplicación de los segmentos de crédito preferente para el fortalecimiento institucional establecido en los incentivos de la presente Ley.
