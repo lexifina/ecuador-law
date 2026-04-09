@@ -1,0 +1,1 @@
+SEXTA. - El Consejo de Aseguramiento de la Calidad de la Educación Superior en el término de ciento ochenta (180) días contados a partir de la publicación de la presente Ley en el Registro Oficial, incluirá modelos de evaluación específica para las carreras que se impartan en formación dual.
