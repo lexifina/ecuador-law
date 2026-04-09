@@ -1,0 +1,1 @@
+OCTAVA. - El Servicio de Rentas Internas en el término de noventa (90) días contados a partir de la publicación de la presente Ley en el Registro Oficial, actualizará la normativa para aplicación de los incentivos establecidos en el artículo 613 del Código Orgánico de la Economía Social de los Conocimientos, Creatividad e Innovación.

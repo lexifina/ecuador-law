@@ -1,0 +1,1 @@
+CUARTA. - El Consejo de Educación Superior en el término máximo de sesenta (60) días contados a partir de la publicación de la presente Ley en el Registro Oficial, emitirá la normativa para la implementación de los clústeres académicos productivos nacional y territoriales.
