@@ -1,0 +1,3 @@
+Artículo Único.- Expedir el procedimiento documentado denominado:
+
+SENAE-ISEW-2-2-002-V1 “INSTRUCTIVO DE SISTEMAS PARA EL LLENADO DEL FORMULARIO DE REGISTRO ADUANERO EN LÍNEA (FRA)”.
