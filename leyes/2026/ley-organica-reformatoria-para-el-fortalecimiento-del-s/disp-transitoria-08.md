@@ -1,0 +1,3 @@
+OCTAVA. - En el plazo máximo de noventa (90) días contados desde la publicación de la presente Ley en el Registro Oficial, el Organismo Técnico del Sistema Nacional de Rehabilitación Social implementará el programa intensivo de formación penitenciaria previo a la incorporación excepcional y temporal de servidores policiales y militares en servicio pasivo, quienes deberán cumplir con los requisitos y reglas establecidas en la presente ley.
+
+La incorporación tendrá carácter excepcional y temporal, se realizará para fortalecer las capacidades operativas del sistema penitenciario y se mantendrá únicamente hasta que se cuente con el personal mínimo requerido del Cuerpo de Seguridad y Vigilancia Penitenciaria.

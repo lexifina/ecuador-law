@@ -1,0 +1,1 @@
+NOVENA. - Los trámites de apelación judicial de traslados de personas privadas de libertad y beneficios penitenciarios que, a la entrada en vigencia de la presente ley, se encuentren en trámite ante jueces de garantías penitenciarias y no tengan resolución, continuarán sustanciándose conforme al régimen vigente al tiempo de su formulación.
