@@ -1,0 +1,1 @@
+QUINTA. - En el plazo máximo de ciento veinte (120) días contados desde la vigencia de la presente ley, el Organismo Técnico del Sistema Nacional de Rehabilitación Social expedirá el Reglamento de Carrera para el Cuerpo de Seguridad y Vigilancia Penitenciaria.
