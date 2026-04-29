@@ -1,0 +1,1 @@
+CUARTA. - En el plazo máximo de ciento veinte (120) días contados a partir de la entrada en vigencia de la presente ley, el Organismo Técnico del Sistema Nacional de Rehabilitación Social adecuará la normativa que regula la organización y funcionamiento del Centro de Formación y Capacitación Penitenciaria, en concordancia con la normativa aplicable.
