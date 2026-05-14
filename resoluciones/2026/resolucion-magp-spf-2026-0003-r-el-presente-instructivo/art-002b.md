@@ -1,0 +1,3 @@
+Art. 2 del mencionado acuerdo.
+
+CAPÍTULO V CIERRE FINANCIERO Y BAJA CONTABLE
