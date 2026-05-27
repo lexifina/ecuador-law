@@ -1,0 +1,5 @@
+ARTÍCULO ÚNICO.- Crear el Capítulo VIII “Norma de control para la creación y funcionamiento de la cuenta sueldo para el pago de remuneraciones y beneficios sociales de la trabajadora y trabajador de vigilancia y seguridad privada en el sector financiero privado”, Título XXIII “Disposiciones Generales”, Libro I “Normas de control para las entidades de los sectores financieros público y privado” de la Codificación de las Normas de la Superintendencia de Bancos, por el siguiente:
+
+“CAPÍTULO VIII.- NORMA DE CONTROL PARA LA CREACIÓN Y FUNCIONAMIENTO DE LA CUENTA SUELDO PARA EL PAGO DE REMUNERACIONES Y BENEFICIOS SOCIALES DE LA TRABAJADORA Y TRABAJADOR DE VIGILANCIA Y SEGURIDAD PRIVADA EN EL SECTOR FINANCIERO PRIVADO”
+
+SECCIÓN I.- DISPOSICIONES PRELIMINARES ARTÍCULO 1.- Objeto. Normar la creación y funcionamiento de la “Cuenta sueldo para el pago de remuneraciones y beneficios sociales de la trabajadora y trabajador de vigilancia y seguridad privada en el sector financiero privado”, a la cual en adelante se le denominará “cuenta sueldo”.
