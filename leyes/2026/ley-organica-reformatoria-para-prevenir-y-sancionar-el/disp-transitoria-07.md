@@ -1,0 +1,3 @@
+SÉPTIMA. - En el plazo máximo de ciento ochenta (180) días contados desde la publicación de la presente Ley en el Registro Oficial, las autoridades competentes deberán implementar mecanismos fisicos o digitales de verificación institucional que permitan al Servicio de Rentas Internas y demás entidades de control constatar la vigencia de las autorizaciones otorgadas a las personas naturales o jurídicas autorizadas para la fabricación, importación, almacenamiento, comercialización o distribución de uniformes, equipamiento, indumentaria, insignias, distintivos institucionales, credenciales, denominaciones o cualquier otro elemento de identificación regulados por esta
+
+Ley, conforme a la normativa aplicable.
