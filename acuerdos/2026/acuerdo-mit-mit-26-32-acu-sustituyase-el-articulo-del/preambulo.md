@@ -1,0 +1,103 @@
+MINISTRO DE INFRAESTRUCTURA Y TRANSPORTE
+
+Considerando:
+
+Que el numeral 1 del artículo 154 de la Constitución de la República del Ecuador dispone: “A las ministras y ministros de Estado, además de las atribuciones establecidas en la ley, les corresponde: 1. Ejercer la rectoría de las políticas públicas del área a su cargo y expedir los acuerdos y resoluciones administrativas que requiera su gestión”;
+
+Que el artículo 226 de la Constitución de la República del Ecuador ordena: “Las instituciones del Estado, sus organismos, dependencias, las servidoras o servidores públicos y las personas que actúen en virtud de una potestad estatal ejercerán solamente las competencias y facultades que les sean atribuidas en la Constitución y la ley”;
+
+Que el artículo 227 de la Constitución de la República del Ecuador manda: “La administración pública constituye un servicio a la colectividad que se rige por los principios de eficacia, eficiencia, calidad, jerarquía, desconcentración, descentralización, coordinación, participación, planificación, transparencia y evaluación”;
+
+Que el artículo 394 de la Constitución de la República del Ecuador dispone: “El Estado garantizará la libertad de transporte terrestre, aéreo, marítimo y fluvial dentro del territorio nacional, sin privilegios de ninguna naturaleza. La promoción del transporte público masivo y la adopción de una política de tarifas diferenciadas de transporte serán prioritarias. El Estado regulará el transporte terrestre, aéreo y acuático y las actividades aeroportuarias y portuarias”;
+
+Que el artículo 7 del Código Orgánico Administrativo al referirse al principio de desconcentración, establece: “La función administrativa se desarrolla bajo el criterio de entre los órganos de una misma administración pública, para descongestionar y acercar las administraciones a las personas”;
+
+Que el artículo 14 del Código Orgánico Administrativo establece el principio de juridicidad que dice: “La actuación administrativa se somete a la Constitución, a los instrumentos internacionales, a la ley, a los principios, a la jurisprudencia aplicable y al presente Código.”;
+
+Que el artículo 47 del Código Orgánico Administrativo preceptúa: “La máxima autoridad administrativa de la correspondiente entidad pública ejerce su representación para intervenir en todos los actos, contratos y relaciones jurídicas sujetas a su competencia”;
+
+Que el artículo 3 de la Ley Orgánica de Transporte Terrestre, Tránsito y Seguridad Vial prevé:
+
+“El Estado garantizará que la prestación del servicio de transporte público se ajuste a los principios de seguridad, eficiencia, responsabilidad, universalidad, accesibilidad, continuidad y calidad, con tarifas socialmente justas”;
+
+Que el artículo 15 de la Ley Orgánica de Transporte Terrestre, Tránsito y Seguridad Vial establece: “El Ministerio del sector será el responsable de la rectoría y control general del Sistema Nacional de Transporte Terrestre, Tránsito y Seguridad Vial a través de la Agencia Nacional de Regulación y Control del Transporte Terrestre, Tránsito y Seguridad Vial en coordinación con los Gobiernos Autónomos Descentralizados; expedirá el Plan Nacional de Movilidad y Logística del Transporte y Seguridad Vial y supervisará y evaluará su implementación y ejecución”;
+
+Que el artículo 16 de la Ley Orgánica de Transporte Terrestre, Tránsito y Seguridad Vial preceptúa: “La Agencia Nacional de Regulación y Control del Transporte Terrestre, Tránsito y Seguridad Vial es el ente encargado de la regulación y planificación del transporte terrestre, tránsito y seguridad vial en el territorio nacional, dentro del ámbito de sus competencias, con sujeción a las políticas emanadas del Ministerio del sector (…)”;
+
+Que el artículo 20 de la Ley Orgánica de Transporte Terrestre, Tránsito y Seguridad Vial señala entre las atribuciones del Directorio de la Agencia Nacional de Regulación y Control del Transporte Terrestre, Tránsito y Seguridad Vial: “(…) 12. Establecer y fijar las tarifas en cada uno de los servicios de transporte terrestre en el ámbito de su competencia, según los análisis técnicos de los costos reales de operación”;
+
+Que el artículo 29 de la Ley Orgánica de Transporte Terrestre, Tránsito y Seguridad Vial determina, entre las atribuciones del Director Ejecutivo de la Agencia Nacional de Regulación y Control del Transporte Terrestre, Tránsito y Seguridad Vial: “(…) 5. Realizar en el ámbito de su competencia los estudios relacionados con la regulación de tarifas de los servicios de transporte terrestre, en sus diferentes clases, los cuales deberán considerar e incluir análisis técnicos de los costos de operación, que serán puestos a consideración del Directorio de la Agencia Nacional de Regulación y Control del Transporte Terrestre, Tránsito y Seguridad Vial para su aprobación, reforma o delegación”;
+
+Que el artículo 47 de la Ley Orgánica de Transporte Terrestre, Tránsito y Seguridad Vial establece: “El transporte terrestre de personas, animales o bienes responderá a las condiciones de responsabilidad, universalidad, accesibilidad, comodidad, continuidad, seguridad, calidad, y tarifas equitativas.
+
+La Agencia Nacional de Regulación y Control del Transporte Terrestre, Tránsito y Seguridad Vial y los Gobiernos Autónomos Descentralizados, dentro del ámbito de su competencia, realizarán los estudios de costos reales de mercado, que permitirán establecer los ajustes tarifarios correspondientes cada dos años a esta actividad económica estratégica del Estado”;
+
+Que el artículo 48 de la Ley Orgánica de Transporte Terrestre, Tránsito y Seguridad Vial dispone: “(…) Se establecerá un sistema de tarifas diferenciadas en beneficio de niñas, niños y adolescentes, personas con discapacidad, adultas y adultos mayores de 65 años de edad (…).
+
+La Agencia Nacional de Regulación y Control del Transporte Terrestre, Tránsito y Seguridad Vial, y los Gobiernos Autónomos Descentralizados dentro del ámbito de su competencia, establecerán los mecanismos de compensación a la transportación terrestre relacionados con las tarifas diferenciadas, las mismas que no serán subsidiadas por la administración pública, sino que se deberán incluir dentro de los estudios tarifarios correspondientes a cada modalidad (…)”;
+
+Que el artículo 54 de la Ley Orgánica de Transporte Terrestre, Tránsito y Seguridad Vial establece, entre los aspectos de atención en la prestación del servicio de transporte terrestre:
+
+“e) Tarifas técnicas, justas y equitativas para la ciudadanía y las operadoras de transporte público y comercial”;
+
+Que el artículo 56.a de la Ley Orgánica de Transporte Terrestre, Tránsito y Seguridad Vial prevé: “De los tipos de Transporte Público de Pasajeros. - El servicio de transporte terrestre público de pasajeros, puede ser de los siguientes tipos: 1. Transporte colectivo. - Destinado al traslado colectivo de personas, que pueden tener estructura exclusiva y operen sujetos a itinerario, horario, niveles de servicio y política tarifaria. 2. Transporte masivo. - Destinado al traslado masivo de personas sobre infraestructuras exclusivas a nivel, elevada o subterránea, creada específica y únicamente para el servicio; que operen sujetos a itinerario, horario, niveles de servicio y política tarifaria. El transporte público de pasajeros, se hará en rutas definidas por un origen, un destino y puntos intermedios, resultantes de un análisis técnico y un proyecto sustentado, sujetos a una tarifa”;
+
+Que el artículo 201 de la Ley Orgánica de Transporte Terrestre, Tránsito y Seguridad Vial reconoce que los usuarios del servicio de transporte público de pasajeros tienen derecho a: “a) Ser transportados con un adecuado nivel de servicio, pagando la tarifa correspondiente; (…)
+
+e) Que se respete las tarifas aprobadas, en especial la de los niños, estudiantes, adultos mayores de 65 años de edad y personas con discapacidad”;
+
+Que la Disposición Transitoria Cuadragésima Séptima de la Ley Orgánica de Transporte Terrestre, Tránsito y Seguridad Vial dispone: “Dentro del término de doscientos cuarenta (240) días siguientes a la entrada en vigencia de esta Ley, el ministerio rector del Transporte, actualizará la metodología para la fijación de las tarifas del servicio de transporte público y comercial a nivel nacional, e incluirá en los costos operativos las tarifas diferenciadas determinadas en la presente Ley”;
+
+Que el artículo 16 del Reglamento de la Ley Orgánica de Transporte Terrestre, Tránsito y Seguridad Vial, establece: “(…) Además de las competencias atribuidas en el artículo 29 de la Ley Orgánica de Transporte, compete al Director Ejecutivo de la ANT las siguientes:
+
+(...) 7. Preparar las propuestas de ajuste de las tarifas del servicio de transporte terrestre que le corresponda en el ámbito de sus competencias, en sus distintas modalidades, y someterlas a consideración del Directorio para su aprobación; (…)”;
+
+Que mediante Decreto Ejecutivo Nro. 102 de 15 de agosto de 2025, el Presidente Constitucional de la República decretó la fusión por absorción al Ministerio de Transporte y Obras Públicas del Ministerio de Infraestructura y Vivienda y de la Secretaría de Inversiones Público-Privadas; y dispuso que, concluido el proceso de fusión por absorción, se modifique la denominación del Ministerio de Transporte y Obras Públicas por la de Ministerio de Infraestructura y Transporte;
+
+Que mediante Decreto Ejecutivo Nro. 137 de 16 de septiembre de 2025, el Presidente Constitucional de la República designó al Ministro de Infraestructura y Transporte;
+
+Que mediante Acuerdo Ministerial Nro. MTOP-MTOP-23-31-ACU de 21 de agosto de 2023, se expidió la “Metodología para la definición de tarifas de las rutas de transporte terrestre público de pasajeros interprovincial e intraprovincial en el Ecuador”;
+
+Que mediante oficio Nro. MIT-STTF-26-456-OF de 18 de mayo de 2026, la Subsecretaría de Transporte Terrestre y Ferroviario del Ministerio de Infraestructura y Transporte solicitó a la Dirección Ejecutiva de la Agencia Nacional de Regulación y Control del Transporte Terrestre, Tránsito y Seguridad Vial, informar el estado actual de los mecanismos de actualización normativa, estudios técnicos, acciones administrativas y demás gestiones relacionadas con la definición y actualización tarifaria del transporte terrestre público de pasajeros interprovincial e intraprovincial;
+
+Que mediante oficio Nro. ANT-CGRTTTSV-2026-0612-OF de 18 de mayo de 2026, el Coordinador General de Regulación del Transporte Terrestre, Tránsito y Seguridad Vial de la Agencia Nacional de Regulación y Control de Transporte Terrestre, Tránsito y Seguridad Vial, solicitó a esta Cartera de Estado, lo siguiente:
+
+“De acuerdo con el análisis realizado sobre el registro nacional de oferta de transporte terrestre público interprovincial e intraprovincial, actualmente existen 8.769 rutas habilitadas a nivel nacional, de las cuales únicamente una parte cuenta con validación tarifaria consolidada. Del total de 2.222 rutas tarifadas registradas en las Resoluciones 050-DIR-2021-ANT y 055-DIR-2021-ANT, únicamente se pudieron validar 768 rutas considerando el análisis origen-destino, manteniéndose 1.454 rutas pendientes de depuración.
+
+Adicionalmente, existen más de 5.000 rutas que requieren validación y análisis tarifario.
+
+(…).
+
+En este contexto, considerando el alcance nacional del proceso, el volumen de información pendiente de levantamiento, validación y depuración, así como la complejidad técnica que implica la actualización de variables operativas y económicas del transporte público interprovincial e intraprovincial, se considera necesario contar con el acompañamiento del Ministerio de Infraestructura y Transporte, en su calidad de ente rector del sector. Para el efecto, se solicita que, dentro del ámbito de sus competencias, se articulen los mecanismos de cooperación interinstitucional, asistencia técnica y apoyo operativo que permitan viabilizar el desarrollo del estudio tarifario y de las actividades complementarias que resulten necesarias, considerando que su ejecución a escala nacional requiere un contingente técnico, tecnológico, operativo y de talento humano especializado superior a la capacidad actualmente disponible en la Agencia”;
+
+Que mediante oficio Nro. MIT-STTF-26-471-OF de 27 de mayo de 2026, la Subsecretaría de Transporte Terrestre y Ferroviario del Ministerio de Infraestructura y Transporte solicitó a la Coordinación General de Regulación del Transporte Terrestre, Tránsito y Seguridad Vial de la Agencia Nacional de Regulación y Control del Transporte Terrestre, Tránsito y Seguridad Vial realizar las gestiones correspondientes, dentro del ámbito de sus competencias, para ejecutar la actualización de la metodología relativa a la definición y ajuste tarifario del transporte terrestre público de pasajeros interprovincial e intraprovincial;
+
+Que mediante informe técnico Nro. 024-DEP-CC-2026-ANT de 05 de junio de 2026, aprobado por el Director de Estudios y Proyectos de la ANT, se realizó una justificación técnica referente a la propuesta de metodología orientado a la realización de estudios de costos reales de mercado para el transporte terrestre público de pasajeros en las modalidades interprovincial e intraprovincial, en observancia de lo dispuesto en el artículo 47 de la Ley Orgánica de Transporte Terrestre, Tránsito y Seguridad Vial, el mismo que concluyó:
+
+“(…) La metodología establece un procedimiento técnico para el análisis de los costos operativos asociados a la prestación del servicio de transporte terrestre público de pasajeros en las modalidades interprovincial e intraprovincial, mediante la identificación, clasificación y evaluación de los componentes que conforman su estructura de costos. - La metodología ha sido estructurada sobre la base de criterios económicos, financieros, estadísticos y matemáticos, a fin de que permita analizar las variaciones registradas en los costos operativos a partir de información obtenida de fuentes oficiales, actores del sector y demás fuentes de información consideradas pertinentes para el desarrollo del análisis”.
+
+Y recomendó: “Poner en conocimiento de la autoridad competente el contenido del presente informe y su anexo, para su análisis y consideración dentro del ámbito de sus atribuciones y competencias, observando que su incorporación normativa tiene por finalidad fortalecer los mecanismos técnicos para la realización de estudios de costos reales de mercado, previstos en el artículo 47 de la Ley Orgánica de Transporte Terrestre, Tránsito y Seguridad Vial, manteniéndose vigente y aplicable la metodología para la definición de tarifas expedida mediante Acuerdo Ministerial Nro. MTOP-MTOP-23-31-ACU de 21 de agosto de 2023”;
+
+Que mediante oficio Nro. ANT-CGRTTTSV-2026-0642-OF de 8 de junio de 2026, el Coordinador General de Regulación del Transporte Terrestre, Tránsito y Seguridad Vial de la Agencia Nacional de Regulación y Control del Transporte Terrestre, Tránsito y Seguridad Vial, puso en consideración de esta Cartera de Estado la “Metodología para el análisis técnico de los ajustes tarifarios del transporte terrestre público de pasajeros interprovincial e intraprovincial en el Ecuador”, a fin de que sea considerada como Anexo 2 del acto administrativo correspondiente;
+
+Que mediante informe técnico Nro. MIT-DTTTSV-2026-74-IN de 10 de junio de 2026, aprobado por la Subsecretaría de Transporte Terrestre y Ferroviario, concluyó lo siguiente:
+
+“Con base en el análisis realizado, se concluye que la “Metodológica para el análisis técnico de los ajustes tarifarios del Transporte Terrestre Público de Pasajeros Interprovincial e Intraprovincial en Ecuador”, propuesta por la Agencia Nacional de Regulación y Control del Transporte Terrestre, Tránsito y Seguridad Vial, constituye un insumo técnico necesario para fortalecer y complementar el marco metodológico vigente establecido en el ACUERDO MINISTERIAL Nro. MTOP-MTOP-23-31-ACU, al incorporar variables técnicas que permitan evaluar de manera objetiva las condiciones reales de prestación de servicio. Su aplicación contribuirá a que los procesos de revisión y ajuste tarifario se sustente en criterios técnicos, ya que las articulaciones de ambas metodologías permitirán establecer mecanismos integrales para la determinación y actualización de tarifas, constituyéndose en herramientas de aplicación obligatoria para la Agencia Nacional de Regulación y Control del Transporte Terrestre, Tránsito y Seguridad Vial en el ejercicio de sus competencias”. Y recomendó: “Por lo expuesto en los literales de análisis y conclusión, se recomienda: Solicitar a la Coordinación General de Asesoría Jurídica que conforme a sus atribuciones establecidas en el Estatuto Orgánico por Procesos elabore el acto administrativo correspondiente para reformar el Acuerdo Ministerial Nro. MTOP-MTOP-23-31-ACU con la finalidad de incorporar la "Propuesta metodológica para el análisis técnico de los ajustes tarifarios del transporte terrestre público de pasajeros interprovincial e intraprovincial en Ecuador" propuesta por la Agencia Nacional de Tránsito como entidad encargada de la regulación y planificación del transporte terrestre, tránsito y seguridad vial en el territorio nacional, ya que la misma cumple con los parámetros técnicos correspondientes y se alinea con las políticas establecida por esta cartera de Estado”;
+
+Que mediante memorando Nro. MIT-STTF-2026-890-ME de 11 de junio de 2026, el Subsecretario de Transporte Terrestre y Ferroviario pone en conocimiento del Viceministro de Servicios y Transporte, el Informe Técnico Nro. Nro. MIT-DTTTSV-2026-74-IN y sus anexos, con el cual motivó la necesidad de actualizar determinados criterios técnicos, a fin de que reflejen adecuadamente las condiciones actuales de operación referente a tarifas del transporte público de pasajeros interprovincial e intraprovincial, solicitando la reforma el Acuerdo Ministerial Nro. MTOP-MTOP-23-31-ACU;
+
+Que mediante sumilla inserta en el memorando Nro. MIT-STTF-2026-890-ME, el Viceministro de Servicios y Transporte dispuso a esta Coordinación General de Asesoría Jurídica lo siguiente: “Estimado Sr. Coordinador: (...) solicito gentilmente se elabore el pronunciamiento respectivo y toda tramitología que sea menester. Proceder conforme lo establece la normativa legal vigente”;
+
+Que mediante memorando Nro. MIT-CGJ-2026-558-ME de 16 de junio de 2026, la Coordinación General de Asesoría Jurídica del Ministerio de Infraestructura y Transporte concluyó que, en atención al requerimiento formulado por la Subsecretaría de Transporte Terrestre y Ferroviario, mismo que ha sido debidamente revisado por dicha Coordinación General, resulta jurídicamente viable la suscripción del instrumento legal que reforma el Acuerdo Ministerial Nro. MTOP-MTOP-23-31-ACU de 21 de agosto de 2023;
+
+Que la metodología de ajuste tarifario propuesta establece un procedimiento técnico para evaluar las variaciones de los costos operativos del transporte terrestre público de pasajeros, a partir del análisis de costos fijos, variables, administrativos, de amortización, de seguridad vial, de calidad del servicio y de accesibilidad, incorporando las tarifas diferenciadas dentro de la estructura de costos operativos, de conformidad con el artículo 47 y la Disposición Transitoria Cuadragésima Séptima de la Ley Orgánica de Transporte Terrestre, Tránsito y Seguridad Vial;
+
+Que resulta necesario reformar el instrumento legal mediante el cual se expidió la Metodología para la definición de tarifas de las rutas de transporte terrestre público de pasajeros, tanto interprovincial como intraprovincial en Ecuador, a fin de: i) precisar expresamente la finalidad del Anexo 1, relativo a la definición de tarifas aplicable a rutas nuevas o sin tarifa previamente fijada; y, ii) incorporar el Anexo 2, referente al análisis técnico para el ajuste tarifario de rutas o servicios con tarifa vigente; todo ello, garantizando la preservación de la competencia del Directorio de la Agencia Nacional de Regulación y Control del Transporte Terrestre, Tránsito y Seguridad Vial para fijar o ajustar las tarifas, de conformidad con la normativa legal aplicable;
+
+En ejercicio de las atribuciones y obligaciones que me concede el numeral 1 del artículo 154 de la Constitución de la República; el artículo 47 del Código Orgánico Administrativo y artículo 30.5, literal h) de la Ley Orgánica de Transporte Terrestre, Tránsito y Seguridad Vial;
+
+ACUERDA:
+
+REFORMAR EL ACUERDO MINISTERIAL Nro. MTOP-MTOP-23-31-ACU QUE
+
+EXPIDE LA METODOLOGÍA PARA LA DEFINICIÓN DE TARIFAS DE LAS RUTAS DE TRANSPORTE TERRESTRE PÚBLICO DE PASAJEROS INTERPROVINCIAL E INTRAPROVINCIAL EN EL ECUADOR
