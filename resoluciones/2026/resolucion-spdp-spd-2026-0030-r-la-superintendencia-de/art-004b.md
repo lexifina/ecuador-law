@@ -1,0 +1,3 @@
+Art. 4.- Objetivos estratégicos institucionales.
+
+CAPÍTULO II DEL COMITÉ DE GESTIÓN DE LA CALIDAD DEL SERVICIO Y DESARROLLO INSTITUCIONAL
