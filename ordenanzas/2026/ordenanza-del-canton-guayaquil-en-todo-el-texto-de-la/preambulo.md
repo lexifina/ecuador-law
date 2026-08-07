@@ -1,0 +1,35 @@
+EL M.I. CONCEJO MUNICIPAL DE GUAYAQUIL
+
+Considerando:
+
+QUE, la Constitución de la República del Ecuador en su artículo 83 numerales 4 y 7, establece como deberes y responsabilidades de los ecuatorianos y ecuatorianas colaborar en el mantenimiento de la paz y la seguridad, así como promover el bien común y anteponer el interés general al interés particular;
+
+QUE, la Constitución de la República del Ecuador en su artículo 85 numeral 1, establece que las políticas públicas y la prestación de bienes y servicios públicos se orientarán a hacer efectivos el buen vivir y se formularán bajo el principio de solidaridad;
+
+QUE, el artículo 227 de la Constitución de la República del Ecuador establece que la administración pública constituye un servicio a la colectividad que se rige por los principios de eficacia, eficiencia, calidad, jerarquía, desconcentración, descentralización, coordinación, participación, planificación, transparencia y evaluación;
+
+QUE, el artículo 238 de la Constitución de la República del Ecuador, prescribe que: “Los gobiernos autónomos descentralizados gozarán de autonomía política, administrativa y financiera, y se regirán por los principios de solidaridad, subsidiariedad, equidad interterritorial, integración y participación ciudadana. En ningún caso el ejercicio de la autonomía permitirá la secesión del territorio nacional. Constituyen gobiernos autónomos descentralizados las juntas parroquiales rurales, los concejos municipales, los concejos metropolitanos, los consejos provinciales y los consejos regionales.”;
+
+QUE, el artículo 239 de la Constitución de la República del Ecuador, establece que régimen de gobiernos autónomos descentralizados se regirá por la ley correspondiente, que establecerá un sistema nacional de competencias de carácter obligatorio y progresivo y definirá las políticas y mecanismos para compensar los desequilibrios territoriales en el proceso de desarrollo;
+
+QUE, el artículo 240 de la Constitución de la República del Ecuador determina que: “Los gobiernos autónomos descentralizados de las regiones, distritos metropolitanos, provincias y cantones tendrán facultades legislativas en el ámbito de sus competencias y jurisdicciones territoriales (…) Todos los gobiernos autónomos descentralizados ejercerán facultades ejecutivas en el ámbito de sus competencias y jurisdicciones territoriales.”;
+
+QUE, el artículo 393 de la Constitución de la República del Ecuador indica que el Estado garantizará la seguridad humana a través de políticas y acciones integradas, para asegurar la convivencia pacífica de las personas, promover una cultura de paz y prevenir las formas de violencia y discriminación y la comisión de infracciones y delitos. La planificación y aplicación de estas políticas se encargará a órganos especializados en los diferentes niveles de gobierno;
+
+QUE, el primer inciso del artículo 7 del Código Orgánico de Organización Territorial, Autonomía y Descentralización, establece que: “(…) se reconoce a los consejos regionales y provinciales concejos metropolitanos y municipales, la capacidad para dictar normas de carácter general a través de ordenanzas, acuerdos y resoluciones, aplicables dentro de su circunscripción territorial. (…)”;
+
+QUE, el artículo 53 del Código Orgánico de Organización Territorial, Autonomía y Descentralización, señala que: “(…) Los gobiernos autónomos descentralizados municipales son personas jurídicas de derecho público, con autonomía política, administrativa y financiera. Estarán integrados por las funciones de participación ciudadana; legislación y fiscalización; y, ejecutivas previstas en este Código, para el ejercicio de las funciones y competencias que le corresponden. (…)”;
+
+QUE, los literales a) y t) del artículo 57 del Código Orgánico de Organización Territorial, Autonomía y Descentralización, prescriben que -entre otras- atribuciones del concejo municipal se encuentran: “a) El ejercicio de la facultad normativa en las materias de competencia del gobierno autónomo descentralizado municipal, mediante la expedición de ordenanzas cantonales, acuerdos y resoluciones;
+
+(…) t) Conocer y resolver los asuntos que le sean sometidos a su conocimiento por parte del alcalde (…)”;
+
+QUE, el artículo 322 del Código Orgánico de Organización Territorial, Autonomía y Descentralización prescribe que, “Los consejos regionales y provinciales y los concejos metropolitanos y municipales aprobarán ordenanzas regionales, provinciales, metropolitanas y municipales, respectivamente, con el voto conforme de la mayoría de sus miembros. Los proyectos de ordenanzas, según corresponda a cada nivel de gobierno, deberán referirse a una sola materia y serán presentados con la exposición de motivos, el articulado que se proponga y la expresión clara de los artículos que se deroguen o reformen con la nueva ordenanza. Los proyectos que no reúnan estos requisitos no serán tramitados.
+
+El proyecto de ordenanza será sometido a dos debates para su aprobación, realizados en días distintos. Una vez aprobada la norma, por secretaría se la remitirá al ejecutivo del gobierno autónomo descentralizado correspondiente para que en el plazo de ocho días la sancione o la observe en los casos en que se haya violentado el trámite legal o que dicha normativa no esté acorde con la Constitución o las leyes. El legislativo podrá allanarse a las observaciones o insistir en el texto aprobado. En el caso de insistencia, se requerirá el voto favorable de las dos terceras partes de sus integrantes para su aprobación. Si dentro del plazo de ocho días no se observa o se manda a ejecutar la ordenanza, se considerará sancionada por el ministerio de la ley.” QUE, mediante la Ordenanza que Regula la Ocupación del Espacio o Vía Pública mediante la Instalación de Elementos de Seguridad en el Cantón Guayaquil, publicada en el Registro Oficial, Edición Especial No. 1300, de 19 de enero de 2024, y reformada mediante la Primera Reforma, publicada en el Registro Oficial, Edición Especial No. 1689, de 23 de julio de 2024, y la Segunda Reforma, publicada en el Registro Oficial, Edición Especial No. 529, de 26 de agosto de 2025, el Gobierno Autónomo Descentralizado Municipal de Guayaquil, estableció como objeto el autorizar, regularizar, controlar y sancionar la ocupación del espacio o vía pública en el cantón Guayaquil, mediante la instalación de elementos de seguridad, estableciendo los procedimientos administrativos para la obtención y renovación del permiso temporal que se requerirá para su instalación o para regularizar los elementos de seguridad que ya se encuentren instalados, e iniciar los procedimientos administrativos sancionadores correspondientes en caso de su incumplimiento.
+
+En ejercicio de las facultades que le confiere el artículo 240 de la Constitución de la República, en concordancia con lo establecido en los artículos 7, 57 literal a) y 322 del Código Orgánico de Organización Territorial, Autonomía y Descentralización;
+
+EXPIDE:
+
+LA TERCERA REFORMA A LA ORDENANZA QUE REGULA LA OCUPACIÓN DEL ESPACIO O VÍA PÚBLICA MEDIANTE LA INSTALACIÓN DE ELEMENTOS DE SEGURIDAD EN EL CANTÓN GUAYAQUIL
