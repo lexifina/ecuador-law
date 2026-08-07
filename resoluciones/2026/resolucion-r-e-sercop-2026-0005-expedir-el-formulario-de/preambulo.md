@@ -1,0 +1,45 @@
+LA DIRECTORA GENERAL SERVICIO NACIONAL DE CONTRATACIÓN PÚBLICA
+
+Considerando:
+
+Que, el artículo 82 de la Constitución de la República del Ecuador, prescribe: “El derecho a la seguridad jurídica se fundamenta en el respeto a la Constitución y en la existencia de normas jurídicas previas, claras, públicas y aplicadas por las autoridades competentes”;
+
+Que, el artículo 226 de la Constitución de la República del Ecuador, prescribe: “Las instituciones del Estado, sus organismos, dependencias, las servidoras o servidores públicos y las personas que actúen en virtud de una potestad estatal ejercerán solamente las competencias y facultades que les sean atribuidas en la Constitución y la ley. Tendrán el deber de coordinar acciones para el cumplimiento de sus fines y hacer efectivo el goce y ejercicio de los derechos reconocidos en la Constitución”;
+
+Que, el artículo 227 de la Constitución de la República del Ecuador prescribe: “La administración pública constituye un servicio a la colectividad que se rige por los principios de eficacia, eficiencia, calidad, jerarquía, desconcentración, descentralización, coordinación, participación, planificación, transparencia y evaluación”;
+
+Que, el artículo 288 de la Constitución de la República del Ecuador prescribe: “Las compras públicas cumplirán con criterios de eficiencia, transparencia, calidad, responsabilidad ambiental y social. Se priorizarán los productos y servicios nacionales, en particular los provenientes de la economía popular y solidaria, y de las micro, pequeñas y medianas unidades productivas”;
+
+Que, el primer inciso del artículo 67 del Código Orgánico Administrativo prescribe:
+
+“Alcance de las competencias atribuidas. El ejercicio de las competencias asignadas a los órganos o entidades administrativas incluye, no solo lo expresamente definido en la ley, sino todo aquello que sea necesario para el cumplimiento de sus funciones (…)”;
+
+Que, el artículo 128 del Código Orgánico Administrativo dispone: “Acto normativo de carácter administrativo. Es toda declaración unilateral efectuada en ejercicio de una competencia administrativa que produce efectos jurídicos generales, que no se agota con su cumplimiento y de forma directa”;
+
+Que, en el Registro Oficial Suplemento Nro. 395 de 4 de agosto de 2008, se publicó la Ley Orgánica del Sistema Nacional de Contratación Pública (en adelante LOSNCP); reformada a través de la Ley Orgánica Reformatoria a la Ley Orgánica del Sistema Nacional de Contratación Pública, publicada en el Registro Oficial Cuarto Suplemento Nro. 140, el 07 de octubre de 2025;
+
+Que, el artículo 3 de la Ley Orgánica del Sistema Nacional de Contratación Pública, prescribe: “Principios. - Para la aplicación de esta Ley, y priorizando el interés público por encima del privado respetando el marco constitucional y legal, se vigilará la integridad de los procedimientos y contratos que de ella se deriven, en estricto cumplimiento de la normativa. Se observarán especialmente los principios de legalidad, trato justo, participación nacional, seguridad jurídica, concurrencia, igualdad, sostenibilidad, simplificación, transparencia, integridad, del resultado; y, mejor valor por dinero; sin perjuicio de los establecidos en el Código Orgánico Administrativo y en otra normativa que fuere aplicable (…)”;
+
+Que, el artículo 6 de la Ley Orgánica del Sistema Nacional de Contratación Pública, prescribe: “El Sistema Nacional de Contratación Pública (SNCP) es el conjunto de principios, normas, procedimientos, mecanismos, actores y relaciones organizadas orientadas al planeamiento, programación, presupuestos, control, administración y ejecución de las contrataciones realizadas por las entidades contratantes. Forman parte del SNCP las entidades y proveedores sujetos al ámbito de esta Ley”;
+
+Que, los numerales 1, 2, 3, 4 y 7, primer inciso, del artículo 8 de la Ley Orgánica del Sistema Nacional de Contratación Pública, prescribe: “Son objetivos prioritarios del Estado en materia de contratación pública, los siguientes: 1. Garantizar la calidad del gasto público y su ejecución en concordancia con el Plan Nacional de Desarrollo y con los derivados de la aplicación de regímenes especiales territoriales regulados por la correspondiente Ley; 2. Garantizar la ejecución plena de los contratos y la aplicación efectiva de las normas contractuales; 3. Garantizar que la ciudadanía reciba servicios públicos de calidad, a través de la contratación pública oportuna, eficiente y de calidad; 4.
+
+Garantizar la transparencia y evitar la arbitrariedad en la contratación pública, así como garantizar la permanencia y efectividad de los sistemas de control de gestión y transparencia del gasto público; (...) 7. Agilitar, modernizar, innovar, simplificar y adecuar los procesos de adquisición a las distintas necesidades de las políticas públicas y a su ejecución oportuna, incluyendo la implementación del mejor valor por dinero, concepto que será desarrollado en el Reglamento General (…)”;
+
+Que, los numerales 1 y 6 del artículo 9 de la Ley Orgánica del Sistema Nacional de Contratación Pública establecen entre las atribuciones del Servicio Nacional de Contratación Pública: “(…)1. Asegurar y exigir el cumplimiento de los objetivos prioritarios del Sistema Nacional de Contratación Pública; y, promover y ejecutar la política de contratación pública dictada por el Directorio; (…) 6. Expedir modelos obligatorios de documentos precontractuales y contractuales; así como emitir manuales de las herramientas informáticas, instructivos, metodologías, y normativa para el funcionamiento del SERCOP, conforme lo previsto en el Reglamento a esta Ley. El SERCOP no podrá emitir normativa secundaria para regular el Sistema Nacional de Contratación Pública (…)”;
+
+Que, mediante Decreto Ejecutivo Nro. 193 de 28 de octubre de 2025, publicado en el Registro Oficial Noveno Suplemento Nro. 153 de 30 de octubre de 2025, el Presidente de la República expidió el Reglamento General de la Ley Orgánica del Sistema Nacional de Contratación Pública; cuya fe de erratas consta publicada en el Registro Oficial Séptimo Suplemento Nro. 155 de 30 de octubre del 2025;
+
+Que, mediante Decreto Ejecutivo Nro. 461, publicado en el Tercer Suplemento del Registro Oficial Nro. 337 de 30 de julio de 2026, el Presidente de la República expidió las Reformas al Reglamento General de la Ley Orgánica del Sistema Nacional de Contratación Pública;
+
+Que, el artículo 99 del Reglamento General de la Ley Orgánica del Sistema Nacional de Contratación Pública, conforme el texto vigente introducido por las reformas del 30 de julio de 2026, prescribe: “Integridad de la oferta. - Una vez realizada la apertura de las ofertas, la entidad contratante deberá verificar su integridad, con el fin de identificar la existencia de errores susceptibles de convalidación o de aquellos que, por su naturaleza, no lo admitan. Se verificará que la oferta contenga: 1) el formulario único de la oferta; 2) los documentos y requisitos mínimos solicitados en el pliego; y, 3) la presentación del formulario de perfil de integridad del proveedor”;
+
+Que, el artículo 102 del Reglamento General de la Ley Orgánica del Sistema Nacional de Contratación Pública, conforme el texto vigente introducido por las reformas del 30 de julio de 2026, prescribe: “Errores no convalidables, sustanciales o de fondo. - Son errores no convalidables, sustanciales o de fondo los siguientes: (…) (/) 3. Falta de presentación del formulario de perfil de integridad del proveedor, o presentarlo con errores, omisiones o sin la suscripción debida (…)”;
+
+Que, el artículo 104 del Reglamento General de la Ley Orgánica del Sistema Nacional de Contratación Pública, conforme el texto vigente introducido por las reformas del 30 de julio de 2026, prescribe: “Causas de rechazo del oferente y descalificación de las ofertas. - Son causas de rechazo del oferente: (…). 3. No presentar el formulario de perfil de integridad del proveedor o presentarlo con errores, omisiones o sin la suscripción debida (…)”;
+
+Que, el artículo 343 del Reglamento General de la Ley Orgánica del Sistema Nacional de Contratación Pública, conforme el texto vigente introducido por las reformas del 30 de julio de 2026, prescribe: “Requisitos previos a la suscripción del contrato. - Además de lo exigido en el artículo 79 de la Ley Orgánica del Sistema Nacional de Contratación Pública, para suscribir el contrato se requiere: (…) 3. Presentar la declaración juramentada de integridad del proveedor la misma que será realizada ante notario público (…)”;
+
+Que, mediante Decreto Ejecutivo Nro. 407, de 5 de junio de 2026, el Presidente Constitucional de la República del Ecuador, designó a Nataly Patricia Avilés Pastás, como Directora General del Servicio Nacional de Contratación Pública;
+
+En ejercicio de las atribuciones conferidas en el numeral 6 del artículo 9 de la Ley Orgánica del Sistema Nacional de Contratación Pública, en concordancia con los artículos 67 y 128 del Código Orgánico Administrativo, RESUELVO:
