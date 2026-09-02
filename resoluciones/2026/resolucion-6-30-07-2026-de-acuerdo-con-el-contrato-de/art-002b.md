@@ -1,0 +1,1 @@
+Art. 2.- Sistematización del proceso de crítica.- La Empresa desarrollará e implementará el proceso de crítica interna de la facturación, el cual deberá ser ágil, eficiente y efectivo en sus procedimientos para el logro de una correcta sistematización y automatización informática de los parámetros que se detallarán en el presente instructivo.
