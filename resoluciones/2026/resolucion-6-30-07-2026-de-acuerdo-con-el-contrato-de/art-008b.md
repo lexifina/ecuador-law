@@ -1,0 +1,21 @@
+Art. 8.- Procedimiento.- Detectado un incremento extraordinario en el consumo, conforme se detalla en el artículo 7 del presente instructivo:
+
+a) La Empresa estará en la obligación de cumplir con la ejecución de una prueba de exactitud, la cual no tendrá ningún costo para el usuario; y permitirá establecer que el medidor cumple con las normas respectivas y se encuentra en buen estado externo. Esta prueba deberá ejecutarse hasta 15 días previos al siguiente periodo de facturación. Si el medidor se encuentra instalado en un sitio accesible, se procederá con la respectiva prueba. En caso de que el medidor no se encuentre en un lugar accesible, la Empresa deberá programar con el usuario la prueba en un lapso no mayor a (5) cinco días. La falta de facilidades será causa para la finalización de esta orden de trabajo, y de requerirse posteriormente su ejecución, únicamente mediante presentación de reclamo, la prueba de exactitud será ejecutada sin costo al usuario siempre que la falta de acceso no sea atribuible al cliente.
+
+b) La empresa una vez realizada la prueba de exactitud deberá notificar al usuario sobre el incremento de consumo, en formato acordado por EMAPAG EP, y dejar constancia de esta entrega que será el único documento válido para determinar el debido proceso aplicado por la Empresa, la notificación debe quedar en un lugar visible, y con una evidencia fotográfica, excepto en los casos identificados como sectores peligrosos.
+
+En el caso de predios multifuncionales se deberá notificar a cada unidad habitacional que comprenda el inmueble siempre y cuando existan facilidades de acceso por parte del usuario.
+
+La notificación sobre el incremento de consumo deberá ser realizada al tiempo de ejecutar la prueba de exactitud del medidor detallada en el literal anterior.
+
+c) En caso de que se notifique por otros canales habilitados por la Empresa y aceptados por el usuario sean físicos o digitales, deberá guardarse constancia o certificación de la recepción de dicha notificación.
+
+d) La notificación sobre el incremento de consumo emitido por la Empresa deberá contener información que permita alertar al usuario de forma preventiva para que tenga la oportunidad de revisar las instalaciones internas que son de su responsabilidad y promover un mayor control del consumo. El formato y texto de la notificación deberá ser acordado y aprobado por EMAPAG EP. La notificación deberá contener información sobre el servicio de detección de fugas que brinda la Empresa como opción disponible para el usuario, no obstante de que el usuario siendo responsable de sus instalaciones internas, puede optar por servicios brindados por terceros para la detección de fugas. Deberán incluirse los medios y canales disponibles (call center, página web y otros) para que el usuario pueda solicitar y agendar la inspección en caso de requerirlo, dentro de las siguientes cuarenta y ocho (48) horas de recibida la notificación.
+
+Dicha revisión será a costo del usuario de acuerdo a lo establecido en el Anexo III del Reglamento de Servicios.
+
+e) Si el cliente solicita en el plazo indicado en el literal anterior, una inspección interna de sus instalaciones a su costo y de estas revisiones se determinara la existencia de fugas no perceptibles, la Empresa deberá comunicar al usuario la existencia de las fugas y ofrecer los servicios de una prueba con equipos de alta precisión para su localización (geófono) que deberá ser cancelada por el cliente o cargada a sus próximas facturas. El cliente podrá optar por contratación de terceros calificados que brinden este tipo de servicios.
+
+Si luego de ejecutarse el proceso de crítica, el cliente estuviera inconforme con los consumos facturados deberá cumplir con la presentación del reclamo en los términos y formalidades establecidos en el artículo 89 del presente reglamento. En caso de determinarse que el origen del incremento de consumo es por causa de responsabilidad de la Empresa se reliquidarán las facturas que se hubieran emitido a partir de la generación del incremento de consumo hasta que se ejecuten las correcciones respectivas. Si el incremento obedece a una fuga no perceptible aplicará lo establecido en el artículo 90.
+
+f) Si se detecta que la responsabilidad corresponde a un error de la Empresa, ésta deberá ejecutar las correcciones previas a la siguiente facturación.
