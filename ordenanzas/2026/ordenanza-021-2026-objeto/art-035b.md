@@ -1,0 +1,1 @@
+Artículo 35. Funciones de los Comités Comunitarios de Gestión de Riesgos. – Cada CCGR tendrá la responsabilidad de elaborar, con asesoría de la JGIR, su respectivo Mapa de Riesgos Barrial y su Plan Comunitario de Gestión de Riesgos (Plan de Resiliencia Barrial), así como activar la primera respuesta comunitaria ante eventos adversos.

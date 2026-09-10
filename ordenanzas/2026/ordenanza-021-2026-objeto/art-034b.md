@@ -1,0 +1,3 @@
+Artículo 34. Definición y estructura de los Comités Comunitarios de Gestión de Riesgos (CCGR).- Se reconoce a los CCGR como la unidad básica de organización social y participación ciudadana para la resiliencia en barrios, comunidades y sectores del cantón Riobamba.
+
+Los CCGR se conformarán mediante asamblea ciudadana barrial o comunitaria, con la presencia de un delegado de la Jefatura de Gestión Integral de Riesgos (JGIR) y de la Jefatura de Participación Ciudadana y Control Social del Gobierno Autónomo Descentralizado Municipal del Cantón Riobamba, quienes actuarán como observadores y facilitadores.

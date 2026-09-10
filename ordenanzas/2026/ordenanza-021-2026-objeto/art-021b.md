@@ -1,0 +1,1 @@
+Artículo 21. Composición y estructura del Comité Territorial para la GIRD. – El Comité Territorial para la Gestión Integral de Riesgo de Desastres, se compone por la plenaria, las mesas técnicas y la comisión de articulación comunitaria y corresponsabilidad.

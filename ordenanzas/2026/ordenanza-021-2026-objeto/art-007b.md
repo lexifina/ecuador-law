@@ -1,0 +1,1 @@
+Artículo 7. Autoridad Municipal de Gestión de Riesgos. - La Jefatura de Gestión Integral de Riesgos, es la entidad técnica del Gobierno Autónomo Descentralizado Municipal del cantón Riobamba responsable de la formulación y coordinación de políticas, planificación, regulación técnica, control y gestión de riesgos en el cantón Riobamba.
