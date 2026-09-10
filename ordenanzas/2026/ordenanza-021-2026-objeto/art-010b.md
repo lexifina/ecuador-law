@@ -1,0 +1,3 @@
+Artículo 10. Plan de Gestión Integral del Riesgo de Desastres del cantón Riobamba. – El Plan Cantonal de Gestión Integral de Riesgos constituye el instrumento técnico de planificación que establecerá las políticas, estrategias, programas, proyectos, metas y acciones para reducir los riesgos existentes, evitar la generación de nuevos riesgos y fortalecer las capacidades de preparación, respuesta y recuperación en el cantón.
+
+Este plan deberá articularse como insumo del Plan de Desarrollo y Ordenamiento Territorial, el Plan de Uso y Gestión del Suelo, los planes sectoriales y demás instrumentos de planificación territorial.
