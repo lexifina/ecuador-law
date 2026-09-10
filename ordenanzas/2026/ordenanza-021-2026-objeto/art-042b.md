@@ -1,0 +1,1 @@
+Artículo 42. Asignación presupuestaria para Gestión Integral de Riesgos. - El Gobierno Autónomo Descentralizado Municipal del Cantón Riobamba destinará el 1.5% del presupuesto de ingresos corrientes por cobro de tasas e impuestos, para la gestión del riesgo, actividades de prevención y cuidado de la naturaleza.
