@@ -1,0 +1,1 @@
+Artículo 37. Capacitación Obligatoria a los Comités Comunitarios de Gestión de Riesgos. - El Gobierno Autónomo Descentralizado Municipal del Cantón Riobamba, en cumplimiento del Art. 39 de la LOGIRD, garantizará programas permanentes de capacitación para estos comités en temas de Gestión de riesgos.
