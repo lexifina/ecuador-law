@@ -1,0 +1,3 @@
+Artículo Único. - Expedir el procedimiento documentado denominado:
+
+SENAE-MEE-2-02-054-V1 MANUAL ESPECÍFICO PARA LA APLICACIÓN DEL PROCESO DE DUDA RAZONABLE SOBRE MERCANCÍAS DE IMPORTACIÓN”.
