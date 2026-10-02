@@ -1,0 +1,3 @@
+PRIMERA. - Los permisos de operación, certificados de explotador, licencias del personal aeronáutico, certificados de aeronavegabilidad, autorizaciones y demás títulos habilitantes otorgados al amparo de la Codificación de la Ley de Aviación Civil y de la Codificación del Código Aeronáutico, mantendrán su vigencia hasta el vencimiento del plazo para el que fueron concedidos, sin perjuicio de la obligación de sus titulares de adecuarse a las disposiciones de la presente Ley y su Reglamento General de Aplicación, en el término de ciento ochenta (180) días
+
+contado desde la publicación de dicho Reglamento en el Registro Oficial.
