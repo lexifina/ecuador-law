@@ -1,0 +1,3 @@
+Cuarta. - En el plazo máximo de noventa (90) días, contado a partir de la publicación de la presente Ley en el Registro Oficial, el Consejo de la Judicatura, a través de la Escuela de la Función Judicial, elaborará y planificará la implementación de un programa de fortalecimiento de capacidades para la prevención y erradicación del reclutamiento, uso o utilización de niñas, niños y adolescentes. El programa estará dirigido prioritariamente a jueces, fiscales, defensores públicos y equipos técnicos de las unidades judiciales competentes en materia de adolescentes infractores, así como de aquellas especializadas en delitos
+
+de corrupción y crimen organizado.
