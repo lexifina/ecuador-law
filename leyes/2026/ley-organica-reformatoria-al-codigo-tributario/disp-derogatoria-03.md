@@ -1,0 +1,1 @@
+TERCERA. - Deróguense del Capítulo III Del trámite de las excepciones, del Título II de la Sustanciación ante el Tribunal Distrital de lo Fiscal, del Libro III del Procedimiento Contencioso del Código Tributario, los artículos 280 al 285.
