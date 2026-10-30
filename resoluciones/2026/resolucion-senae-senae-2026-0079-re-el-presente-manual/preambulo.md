@@ -1,0 +1,39 @@
+SERVICIO NACIONAL DE ADUANA DEL ECUADOR
+
+Considerando:
+
+Que, el artículo 82 de la Constitución de la República del Ecuador garantiza “El derecho a la seguridad jurídica, se fundamenta en el respeto a la Constitución y en la existencia de normas jurídicas previas, claras, públicas y aplicadas por las autoridades competentes”.
+
+Que, el artículo 226 de la norma ibídem, determina que: “Las instituciones del Estado, sus organismos, dependencias, las servidoras o servidores públicos y las personas que actúen en virtud de una potestad estatal ejercerán solamente las competencias y facultades que les sean atribuidas en la Constitución y la ley. (…)”.
+
+Que, el artículo 227 de la norma ibídem, menciona que: “La administración pública constituye un servicio a la colectividad que se rige por los principios de eficacia, eficiencia, calidad, jerarquía, desconcentración, descentralización, coordinación, participación, planificación, transparencia y evaluación.”.
+
+Que, el artículo 424 de la norma ibídem, señala que: “La Constitución es la norma suprema y prevalece sobre cualquier otra del ordenamiento jurídico. Las normas y los actos del poder público deberán mantener conformidad con las disposiciones constitucionales; en caso contrario carecerán de eficacia jurídica (...)”.
+
+Que, el artículo 425 de la norma ibídem, determina que: “El orden jerárquico de aplicación de las normas será el siguiente: La Constitución; los tratados y convenios internacionales; las leyes orgánicas; las leyes ordinarias; las normas regionales y las ordenanzas distritales; los decretos y reglamentos; las ordenanzas; los acuerdos y las resoluciones; y los demás actos y decisiones de los poderes públicos (...)”.
+
+Que, la Comisión de la Comunidad Andina, emitió la Decisión No. 848, publicada en la Gaceta Oficial No. 3699, de fecha 26 de julio de 2019, estatuye: “Artículo 56.- Vehículo de uso privado del turista 1. El ingreso, permanencia y salida del vehículo de uso privado del turista se rigen por disposiciones contempladas en la legislación nacional, comunitaria y por los convenios internacionales. 2. La forma y condiciones para el ingreso, permanencia y salida del vehículo de uso privado del turista al territorio aduanero comunitario se efectuarán de acuerdo a lo establecido por la norma comunitaria, los convenios internacionales y la legislación nacional.”.
+
+Que, la Comisión de la Comunidad Andina, emitió la Decisión No. 968, publicada en la Gaceta Oficial No. 5807, de fecha 01 de octubre de 2026, que sustituye la Decisión 884 – Ingreso, Permanencia y Salida Temporal del Vehículo de Uso Privado de Turista.
+
+Que, se estableció el “Convenio entre Ecuador y Perú sobre Tránsito de Personas, Vehículos, Embarcaciones Fluviales y Marítimas y Aeronaves”, mismo que se encuentra publicado en el Registro Oficial Suplemento N°. 137 del 26 de febrero de 1999 y el “Convenio entre Ecuador y Colombia sobre tránsito de Personas, vehículos, Embarcaciones Fluviales y Marítimas y Aeronaves”, publicado en el Registro Oficial N°. 169 del 16 de enero del 2012.
+
+Que, el artículo 104 del Código Orgánico de la Producción, Comercio e Inversiones, publicado en el Registro Oficial Suplemento No. 351 del 29 de diciembre de 2010, establece: “Art. 104.- Principios Fundamentales.- A más de los establecidos en la Constitución de la República, serán principios fundamentales de esta normativa los siguientes: a. Facilitación al Comercio Exterior.- Los procesos aduaneros serán rápidos, simplificados, expeditos y electrónicos, procurando el aseguramiento de la cadena logística a fin de incentivar la productividad y la competitividad nacional. (…) e.
+
+Publicidad.- Toda disposición de carácter general emitida por el Servicio Nacional de Aduana del Ecuador será pública. f. Aplicación de buenas prácticas internacionales.- Se aplicarán las mejores prácticas aduaneras para alcanzar estándares internacionales de calidad del servicio”.
+
+Que, el literal e) del artículo 123 de la norma ibídem, determina: “Art. 123.- Decomiso administrativo.- El decomiso administrativo es la pérdida de la propiedad de las mercancías por declaratoria de la servidora o el servidor a cargo de la dirección distrital correspondiente, en resolución firme o ejecutoriada, dictada en los siguientes casos: (…) e) Medios de transporte que hayan ingresado al territorio nacional eludiendo el control aduanero, que hayan sido aprehendidos y que, una vez notificado el hecho al Estado del cual se presume su procedencia a través del Ministerio de Relaciones Exteriores y Movilidad Humana u organismos internacionales competentes, no hubieren sido reclamados dentro del plazo de noventa (90) días contados a partir de la notificación.”.
+
+Que, el literal e) del artículo 143 de la norma ibídem, establece: “Art. 143.- Abandono definitivo. - La servidora o el servidor a cargo de la dirección distrital declarará el abandono definitivo de las mercancías que se adecuen a una de las causales siguientes:
+
+(…) e) En los casos del régimen de vehículo de uso privado del turista cuando se incumpla con el plazo máximo de permanencia permitido, y no se hubiere justificado dicho incumplimiento conforme a las disposiciones que expida para el efecto la Directora o el Director General, se ejecutará su retención. Si, transcurrido un (1) mes contado a partir de la fecha de retención no se hubiere presentado acción alguna para su recuperación o regularización, se declarará el abandono definitivo del vehículo.”.
+
+Que, el artículo 167 de la norma ibídem, estatuye al régimen aduanero de vehículo de uso privado del turista como: “Art. 167.- Vehículo de uso privado del turista.- Es el régimen por el cual se permite el ingreso, permanencia y salida del vehículo de uso privado del turista libre del pago de tributos dentro de los plazos y condiciones previstos en este Código, su reglamento y la normativa adoptada por el Ecuador en virtud de convenios o acuerdos internacionales”.
+
+Que, el artículo 211 de la norma ibídem, establece: “Art. 211.- Atribuciones de la Aduana.- Son atribuciones de la Aduana, ejercidas en la forma y circunstancias que determine el Reglamento, las siguientes: (…) i. Regular y reglamentar las operaciones aduaneras derivadas del desarrollo del comercio internacional y de los regímenes aduaneros aun cuando no estén expresamente determinadas en este Código o su reglamento. (…)”.
+
+Que, el artículo 216 de la norma ibídem, señala: “Art. 216.- Competencias.- La Directora o el Director General tendrá las siguientes atribuciones y competencias: (…)
+
+l) Expedir, mediante resolución los reglamentos, manuales, instructivos, oficios circulares necesarios para la aplicación de aspectos operativos, administrativos, procedimentales, de valoración en aduana y para la creación, supresión y regulación de las tasas por servicios aduaneros, así como las regulaciones necesarias para el buen funcionamiento de la administración aduanera y aquellos aspectos operativos no contemplados en este Código y su reglamento;".
+
+Que, los artículos 219 hasta el 225 del Reglamento al Título de la Facilitación Aduanera para el Comercio, del Libro V del Código Orgánico de la Producción, Comercio e Inversiones, constituyen el marco normativo del régimen aduanero de vehículo de uso privado del turista, destacando entre otras cosas lo siguiente: “Art. 219.- Vehículo de uso privado del turista.- Es el régimen aduanero que permite el ingreso, permanencia y salida del vehículo de uso privado del turista o del ciudadano ecuatoriano con residencia habitual en otro país, libre del pago de tributos, dentro de los plazos y condiciones previstos en la normativa adoptada por el Ecuador en virtud de convenios o acuerdos internacionales, el Código Orgánico de la Producción, Comercio e Inversiones, este reglamento y las disposiciones normativas que expida la administración aduanera. (...)
