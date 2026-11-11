@@ -1,0 +1,3 @@
+CUARTA. - Los bienes incautados que, a la fecha de entrada en vigencia de esta Ley, se encuentren bajo administración o custodia del ente encargado de la administración y gestión inmobiliaria del sector público, hayan permanecido incautados por más de cinco (5) años y respecto de los cuales, pese a las gestiones de verificación realizadas, no haya sido posible identificar el proceso judicial de origen 0, aun identificado este, no haya podido determinarse la autoridad judicial competente, se sujetarán al procedimiento previsto para los bienes incautados no
+
+reclamados en el Código Orgánico Integral Penal.
