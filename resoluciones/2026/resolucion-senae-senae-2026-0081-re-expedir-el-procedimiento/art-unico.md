@@ -1,0 +1,3 @@
+Artículo Único.- Expedir el procedimiento documentado denominado:
+
+SENAE-ISEE-2-2-013-V3 “INSTRUCTIVO DE SISTEMAS PARA EL REGISTRO DE LA DECLARACIÓN SIMPLIFICADA DE EXPORTACIÓN".
