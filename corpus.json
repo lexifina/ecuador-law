@@ -1,0 +1,21 @@
+{
+ "corpus": "ec/national/acts",
+ "path": "ecuador/national/acts",
+ "acts": 8,
+ "future_branch": "futuro",
+ "publisher": "Registro Oficial del Ecuador",
+ "name": "Ecuador",
+ "code": "EC",
+ "language": "es",
+ "coverage": "8 acts, 85 dated versions from 2005-06-24 to 2026-08-07",
+ "history": "in-force",
+ "history_from": "2005-06-24",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Registro Oficial del Ecuador.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
