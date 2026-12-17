@@ -1,0 +1,14 @@
+{
+"layout": "law folders inside their kind folder",
+"since": "2026-12-17",
+"note": "Law folders that sat at the top of the repository until 2026-12-17 moved into their kind folder then; paths maps each old top-level folder (the act id) to its folder now. Every other folder kept its path.",
+"paths": {
+"codigo-civil": "leyes/2005/codigo-civil",
+"coip": "leyes/2014/coip",
+"ley-competencia-desleal": "leyes/2025/ley-competencia-desleal",
+"ley-inteligencia": "leyes/2025/ley-inteligencia",
+"ley-personas-discapacidad": "leyes/2025/ley-personas-discapacidad",
+"ley-transformacion-digital": "leyes/2023/ley-transformacion-digital",
+"lotaip": "leyes/2023/lotaip"
+}
+}
